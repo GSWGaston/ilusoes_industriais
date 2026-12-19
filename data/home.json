@@ -921,32 +921,58 @@
       ]
     },
     {
-      "nome": "Boardgames",
-      "url": "./#outros"
+      "nome": "Geek",
+      "cor": "#14B8A6",
+      "colunas": [
+        {
+          "titulo": "Produtos geek",
+          "links": [
+            {
+              "nome": "Boardgames",
+              "url": "./#outros"
+            },
+            {
+              "nome": "Funko Pops",
+              "url": "./#outros"
+            },
+            {
+              "nome": "Mangás",
+              "url": "./#outros"
+            },
+            {
+              "nome": "Action figures",
+              "url": "./#outros"
+            }
+          ]
+        }
+      ]
     },
     {
-      "nome": "Funko Pops",
-      "url": "./#outros"
-    },
-    {
-      "nome": "Estoque",
-      "url": "estoque.html",
-      "destaque": true
-    },
-    {
-      "nome": "Pré-vendas",
-      "url": "./#lancamentos",
-      "destaque": true
-    },
-    {
-      "nome": "Torneios",
-      "url": "./#agenda",
-      "destaque": true
-    },
-    {
-      "nome": "Venda suas cartas",
-      "url": "./#buylist",
-      "destaque": true
+      "nome": "Loja",
+      "cor": "#F4C04E",
+      "colunas": [
+        {
+          "titulo": "Na loja",
+          "links": [
+            {
+              "nome": "Estoque de cartas",
+              "url": "estoque.html"
+            },
+            {
+              "nome": "Pré-vendas",
+              "url": "./#lancamentos"
+            },
+            {
+              "nome": "Torneios e eventos",
+              "url": "./#agenda"
+            },
+            {
+              "nome": "Venda suas cartas",
+              "url": "./#buylist"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

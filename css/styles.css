@@ -379,8 +379,8 @@ section[id], [id] { scroll-margin-top: 8.5rem; }
 
 /* Barra principal cabe inteira a partir de 960px. */
 @media (min-width: 960px) {
-  .menu-in { justify-content: space-between; }
-  .menu .menu-in > li > a, .menu .menu-btn { padding-inline: .45rem; gap: .3rem; font-size: .82rem; }
+  .menu-in { gap: .5rem; }
+  .menu .menu-in > li > a, .menu .menu-btn { padding-inline: .7rem; gap: .3rem; font-size: .9rem; }
 }
 
 /* =================== Página de estoque =================== */
