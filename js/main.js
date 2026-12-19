@@ -52,15 +52,26 @@ function renderAgenda(filtro = 'todos') {
     const acao = s.classe === 'esgotado'
       ? `<a class="btn btn-sec" href="${esc(e.url)}" aria-label="Entrar na lista de espera: ${esc(e.titulo)}, ${quando}">Lista de espera</a>`
       : `<a class="btn" href="${esc(e.url)}" aria-label="${e.tipo === 'livre' ? 'Saiba mais' : 'Inscrever-se'}: ${esc(e.titulo)}, ${quando}">${e.tipo === 'livre' ? 'Saiba mais' : 'Inscrever-se'}</a>`;
+    // Sem foto do evento: fundo na cor do jogo com o ícone dele (img/icones/<jogo>.svg).
+    const icone = ['pokemon', 'magic', 'yugioh', 'lorcana'].includes(e.jogo) ? `<img class="ev-icone" src="img/icones/${e.jogo}.svg" alt="">` : '';
     return `<li class="ev" ${cor(j)}>
-      <time class="ev-data" datetime="${esc(e.data)}"><span>${diaCurto(d)}</span><b>${ddmm(d)}</b><span>${hora(d)}</span></time>
-      <div class="ev-info">${tag(j)}<h3>${esc(e.titulo)}</h3><p>${esc(e.formato)}</p></div>
-      <p class="ev-preco">${brl(e.preco)}</p>
-      <div class="ev-vagas st-${s.classe}">
-        <span>${esc(s.rotulo)}</span>
-        ${e.vagasTotal ? `<span class="barra" aria-hidden="true"><span style="width:${ocupacao}%"></span></span>` : ''}
+      <div class="ev-arte">
+        ${e.imagem ? `<img src="${esc(e.imagem)}" alt="" loading="lazy" decoding="async">` : icone}
+        <time class="ev-data" datetime="${esc(e.data)}">${ddmm(d)} · ${diaCurto(d)} · ${hora(d)}</time>
+        ${tag(j)}
       </div>
-      ${acao}
+      <div class="ev-corpo">
+        <h3>${esc(e.titulo)}</h3>
+        <p class="ev-formato">${e.tipo === 'livre' ? esc(e.formato) : `Formato: ${esc(e.formato)}`}</p>
+        <div class="ev-vagas st-${s.classe}">
+          <span>${esc(s.rotulo)}</span>
+          ${e.vagasTotal ? `<span class="barra" aria-hidden="true"><span style="width:${ocupacao}%"></span></span>` : ''}
+        </div>
+        <div class="ev-pe">
+          <p class="ev-preco">${e.preco ? brl(e.preco) : 'Grátis'}</p>
+          ${acao}
+        </div>
+      </div>
     </li>`;
   }).join('') || '<li class="vazio">Nenhum evento deste jogo marcado. Veja a agenda completa.</li>';
 }

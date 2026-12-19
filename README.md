@@ -75,3 +75,7 @@ O carrinho funciona só no navegador: adicionar, mudar quantidade e remover iten
 ## Banners do topo da home
 
 O carrossel do topo da home lê a lista `banners` do `data/home.json`: `imagem`, `url` e `alt` (texto que descreve o banner, inclusive o que está escrito nele). A proporção é 10:3, por exemplo 1500×450. Os três banners em `img/banners/` são exemplos.
+
+## Fotos dos eventos
+
+Cada evento em `eventos` (no `data/home.json`) pode ter um campo `imagem` com a foto do card na agenda (proporção 16:7, por exemplo 800×350). Sem foto, o card mostra um fundo na cor do jogo com o ícone dele.
