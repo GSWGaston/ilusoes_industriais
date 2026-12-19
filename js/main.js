@@ -154,7 +154,7 @@ $('#cartas-mais').addEventListener('click', () => {
 // ---------- Outros produtos ----------
 $('#outros-lista').innerHTML = D.outros.map((o) => `
   <li class="outro">
-    ${imagem(o.imagem, '', 'outro-img')}
+    ${imagem(o.imagem, '', o.inteira ? 'outro-img inteira' : 'outro-img').replace('<img', o.foco ? `<img style="object-position:${esc(o.foco)}"` : '<img')}
     <div><a href="${esc(o.url)}">${esc(o.nome)}</a><p>${esc(o.descricao)}</p></div>
   </li>`).join('');
 

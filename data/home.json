@@ -492,14 +492,14 @@
       "id": "sleeves",
       "nome": "Sleeves",
       "descricao": "Protetores para todos os tamanhos",
-      "imagem": "",
+      "imagem": "img/outros/sleeves.webp",
       "url": "#"
     },
     {
       "id": "playmats",
       "nome": "Playmats",
       "descricao": "Tapetes de jogo oficiais e temáticos",
-      "imagem": "",
+      "imagem": "img/outros/playmats.webp",
       "url": "#"
     },
     {
@@ -513,22 +513,25 @@
       "id": "funko",
       "nome": "Funko Pops",
       "descricao": "Pops de anime, games e filmes",
-      "imagem": "",
-      "url": "#"
+      "imagem": "img/outros/funko.webp",
+      "url": "#",
+      "inteira": true
     },
     {
       "id": "manga",
       "nome": "Mangás",
       "descricao": "Volumes avulsos e coleções",
-      "imagem": "",
-      "url": "#"
+      "imagem": "img/outros/manga.webp",
+      "url": "#",
+      "foco": "50% 0%"
     },
     {
       "id": "figures",
       "nome": "Figures",
       "descricao": "Action figures e estátuas",
-      "imagem": "",
-      "url": "#"
+      "imagem": "img/outros/figures.webp",
+      "url": "#",
+      "foco": "50% 8%"
     }
   ],
   "menu": [

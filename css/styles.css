@@ -286,6 +286,8 @@ section[id], [id] { scroll-margin-top: 8.5rem; }
 .outros { grid-auto-columns: 70%; }
 .outro { position: relative; border-radius: var(--raio); overflow: hidden; border: 1px solid var(--borda); background: var(--superficie); }
 .outro-img { aspect-ratio: 16 / 9; width: 100%; object-fit: cover; border: 0; }
+/* Foto de produto vertical ou em fundo branco: aparece inteira, sem corte. */
+.outro-img.inteira { object-fit: contain; background: #fff; padding: .4rem; }
 .outro div { padding: .7rem .8rem; }
 .outro a { font-family: var(--titulo); font-weight: 800; font-size: 1.3rem; text-decoration: none; }
 .outro a::after { content: ""; position: absolute; inset: 0; }

@@ -79,3 +79,10 @@ O carrossel do topo da home lê a lista `banners` do `data/home.json`: `imagem`,
 ## Fotos dos eventos
 
 Cada evento em `eventos` (no `data/home.json`) pode ter um campo `imagem` com a foto do card na agenda (proporção 16:7, por exemplo 800×350). Sem foto, o card mostra um fundo na cor do jogo com o ícone dele.
+
+## Fotos de "Outros produtos"
+
+Em `outros` (no `data/home.json`), cada item tem `imagem` e, se precisar, dois ajustes:
+
+- `inteira: true` mostra a foto inteira em fundo branco, sem corte. Serve para produto em fundo branco ou foto vertical, como o Funko.
+- `foco` diz qual parte da foto fica visível quando ela é cortada, por exemplo `"50% 8%"` para manter o topo.
