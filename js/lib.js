@@ -98,7 +98,7 @@ export function totais(lista, { sleeve = 0, frete = 0 } = {}) {
 }
 
 // ---------- Boardgames ----------
-// Filtros: busca (nome ou editora), categoria, editora, jogadores (quantos vão jogar), estoque e ordem.
+// Filtros: busca (nome ou editora), categoria, editora, jogadores (quantos vão jogar), estoque, mini (só itens com mini:true) e ordem.
 export function filtrarTabuleiro(jogos, f = {}) {
   const t = normal((f.busca ?? '').trim());
   const n = Number(f.jogadores) || 0;
@@ -107,6 +107,7 @@ export function filtrarTabuleiro(jogos, f = {}) {
     .filter((j) => !f.editora || f.editora === 'todos' || j.editora === f.editora)
     .filter((j) => !n || (j.jogadoresMin <= n && n <= j.jogadoresMax))
     .filter((j) => !f.estoque || j.quantidade > 0)
+    .filter((j) => !f.mini || j.mini)
     .filter((j) => !t || normal(`${j.nome} ${j.editora}`).includes(t))
     .sort(ORDENS[f.ordem ?? 'az']);
 }

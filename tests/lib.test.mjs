@@ -77,6 +77,7 @@ test('boardgames: jogadores, categoria, busca, estoque e ordem', () => {
   ];
   assert.deepEqual(filtrarTabuleiro(j, { jogadores: 2 }).map((x) => x.nome), ['Azul']);
   assert.deepEqual(filtrarTabuleiro(j, { jogadores: 6 }).map((x) => x.nome), ['Dixit']);
+  assert.deepEqual(filtrarTabuleiro([{ nome: 'DS', mini: true, quantidade: 1 }, { nome: 'DP', quantidade: 1 }], { mini: '1' }).map((x) => x.nome), ['DS']);
   assert.deepEqual(filtrarTabuleiro(j, { busca: 'galapagos', estoque: true }).map((x) => x.nome), ['Azul']);
   assert.deepEqual(filtrarTabuleiro(j, { ordem: 'menor' }).map((x) => x.nome), ['Dixit', 'Azul', 'Catan']);
   assert.equal(filtrarTabuleiro(j, { categoria: 'Party' }).length, 1);

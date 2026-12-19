@@ -11,7 +11,7 @@ const grade = $('#bg-grade');
 const navs = document.querySelectorAll('.paginacao');
 
 // Estado no endereço (?categoria=Party&jogadores=4), para compartilhar a busca.
-const PADRAO = { categoria: 'todos', busca: '', ordem: 'az', jogadores: '', editora: 'todos', porPagina: '30', estoque: '', pagina: '1' };
+const PADRAO = { categoria: 'todos', busca: '', ordem: 'az', jogadores: '', editora: 'todos', porPagina: '30', estoque: '', mini: '', pagina: '1' };
 const url = new URLSearchParams(location.search);
 const f = Object.fromEntries(Object.entries(PADRAO).map(([k, v]) => [k, url.get(k) ?? v]));
 const semanaAtras = new Date(agora); semanaAtras.setDate(semanaAtras.getDate() - 7);
@@ -43,6 +43,7 @@ form.elements.editora.innerHTML = `<option value="todos">${esc(cfg.todas ?? 'Tod
 function preencherForm() {
   for (const k of ['busca', 'ordem', 'jogadores', 'editora', 'porPagina']) if (form.elements[k]) form.elements[k].value = f[k];
   form.elements.estoque.checked = !!f.estoque;
+  if (form.elements.mini) form.elements.mini.checked = !!f.mini;
 }
 form.addEventListener('input', (e) => {
   const el = e.target;

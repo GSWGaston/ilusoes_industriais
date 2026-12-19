@@ -229,7 +229,8 @@
       "id": "a16",
       "nome": "Dragon Shield Mini Matte - Yellow",
       "editora": "Dragon Shield",
-      "categoria": "Dragon Shield Mini",
+      "categoria": "Dragon Shield",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -244,7 +245,8 @@
       "id": "a17",
       "nome": "Dragon Shield Mini Matte - Sky Blue",
       "editora": "Dragon Shield",
-      "categoria": "Dragon Shield Mini",
+      "categoria": "Dragon Shield",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -259,7 +261,8 @@
       "id": "a18",
       "nome": "Dragon Shield Mini Matte - Night Blue",
       "editora": "Dragon Shield",
-      "categoria": "Dragon Shield Mini",
+      "categoria": "Dragon Shield",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -274,7 +277,8 @@
       "id": "a19",
       "nome": "Dragon Shield Mini Matte - Crimson",
       "editora": "Dragon Shield",
-      "categoria": "Dragon Shield Mini",
+      "categoria": "Dragon Shield",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
