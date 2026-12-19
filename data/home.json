@@ -1,14 +1,13 @@
 {
   "loja": {
     "nome": "Ilusões Industriais",
-    "endereco": "Rua Exemplo, 123 – Centro Histórico",
-    "cidade": "Porto Alegre – RS",
-    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Ilus%C3%B5es+Industriais+Porto+Alegre",
-    "telefone": "(51) 0000-0000",
-    "whatsapp": "https://wa.me/5551000000000",
-    "instagram": "https://www.instagram.com/",
-    "discord": "https://discord.com/",
-    "email": "contato@exemplo.com.br",
+    "endereco": "Rua Riachuelo, 1334, loja 06 – Centro",
+    "cidade": "Porto Alegre – RS, CEP 90010-273",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Rua+Riachuelo+1334+Porto+Alegre",
+    "telefone": "(51) 3212-7657",
+    "whatsapp": "https://wa.me/555132127657",
+    "instagram": "https://www.instagram.com/ilusoesindustriais/",
+    "email": "site@lojailusoes.com.br",
     "horarios": [
       {
         "dia": 0,
@@ -17,36 +16,38 @@
       },
       {
         "dia": 1,
-        "abre": null,
-        "fecha": null
+        "abre": "11:00",
+        "fecha": "19:00"
       },
       {
         "dia": 2,
-        "abre": "13:00",
-        "fecha": "20:00"
+        "abre": "11:00",
+        "fecha": "19:00"
       },
       {
         "dia": 3,
-        "abre": "13:00",
-        "fecha": "20:00"
+        "abre": "11:00",
+        "fecha": "21:00"
       },
       {
         "dia": 4,
-        "abre": "13:00",
-        "fecha": "22:00"
+        "abre": "11:00",
+        "fecha": "21:00"
       },
       {
         "dia": 5,
-        "abre": "13:00",
-        "fecha": "23:00"
+        "abre": "11:00",
+        "fecha": "21:00"
       },
       {
         "dia": 6,
-        "abre": "10:00",
-        "fecha": "20:00"
+        "abre": "11:00",
+        "fecha": "21:00"
       }
     ],
-    "sleevePreco": 1.0
+    "sleevePreco": 1.0,
+    "facebook": "https://www.facebook.com/lojailusoes",
+    "cnpj": "17.153.587/0001-71"
   },
   "jogos": [
     {
@@ -682,31 +683,31 @@
           "links": [
             {
               "nome": "Boosters",
-              "url": "#"
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=Boosters"
             },
             {
               "nome": "Caixas de boosters",
-              "url": "#"
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=Caixas+de+boosters"
             },
             {
               "nome": "Caixas e coleções especiais",
-              "url": "#"
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=Caixas+e+cole%C3%A7%C3%B5es+especiais"
             },
             {
               "nome": "Decks",
-              "url": "#"
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=Decks"
             },
             {
               "nome": "Triple/Quad Packs",
-              "url": "#"
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=Triple%2FQuad+Packs"
             },
             {
               "nome": "Coleção Treinador Avançado",
-              "url": "#"
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=Cole%C3%A7%C3%A3o+Treinador+Avan%C3%A7ado"
             },
             {
               "nome": "Kits de lançamento",
-              "url": "#"
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=Kits+de+lan%C3%A7amento"
             }
           ]
         }
@@ -758,27 +759,27 @@
           "links": [
             {
               "nome": "Bundles (Fat Packs)",
-              "url": "#"
+              "url": "selados.html?categoria=Magic&editora=Bundles+%28Fat+Packs%29"
             },
             {
               "nome": "Decks",
-              "url": "#"
+              "url": "selados.html?categoria=Magic&editora=Decks"
             },
             {
               "nome": "Caixas de boosters",
-              "url": "#"
+              "url": "selados.html?categoria=Magic&editora=Caixas+de+boosters"
             },
             {
               "nome": "Boosters",
-              "url": "#"
+              "url": "selados.html?categoria=Magic&editora=Boosters"
             },
             {
               "nome": "Kits de prerelease",
-              "url": "#"
+              "url": "selados.html?categoria=Magic&editora=Kits+de+prerelease"
             },
             {
               "nome": "Coleções especiais",
-              "url": "#"
+              "url": "selados.html?categoria=Magic&editora=Cole%C3%A7%C3%B5es+especiais"
             }
           ]
         }
@@ -830,23 +831,23 @@
           "links": [
             {
               "nome": "Decks",
-              "url": "#"
+              "url": "selados.html?categoria=Yu-Gi-Oh%21&editora=Decks"
             },
             {
               "nome": "Boosters",
-              "url": "#"
+              "url": "selados.html?categoria=Yu-Gi-Oh%21&editora=Boosters"
             },
             {
               "nome": "Caixas de boosters",
-              "url": "#"
+              "url": "selados.html?categoria=Yu-Gi-Oh%21&editora=Caixas+de+boosters"
             },
             {
               "nome": "Latas",
-              "url": "#"
+              "url": "selados.html?categoria=Yu-Gi-Oh%21&editora=Latas"
             },
             {
               "nome": "Edições especiais",
-              "url": "#"
+              "url": "selados.html?categoria=Yu-Gi-Oh%21&editora=Edi%C3%A7%C3%B5es+especiais"
             }
           ]
         }
@@ -898,35 +899,35 @@
           "links": [
             {
               "nome": "Booster Box",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Booster+Box"
             },
             {
               "nome": "Booster",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Booster"
             },
             {
               "nome": "Decks",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Decks"
             },
             {
               "nome": "Deck Box",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Deck+Box"
             },
             {
               "nome": "Playmat",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Playmat"
             },
             {
               "nome": "Sleeve",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Sleeve"
             },
             {
               "nome": "Pastas",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Pastas"
             },
             {
               "nome": "Produtos especiais",
-              "url": "#"
+              "url": "selados.html?categoria=Lorcana&editora=Produtos+especiais"
             }
           ]
         }
@@ -966,15 +967,15 @@
           "links": [
             {
               "nome": "Confronto Aracnídeo – Deck",
-              "url": "#"
+              "url": "selados.html?categoria=Battle+Scenes&editora=Confronto+Aracn%C3%ADdeo+%E2%80%93+Deck"
             },
             {
               "nome": "Master Box – Confronto Aracnídeo",
-              "url": "#"
+              "url": "selados.html?categoria=Battle+Scenes&editora=Master+Box+%E2%80%93+Confronto+Aracn%C3%ADdeo"
             },
             {
               "nome": "Master Box – Forças Estelares",
-              "url": "#"
+              "url": "selados.html?categoria=Battle+Scenes&editora=Master+Box+%E2%80%93+For%C3%A7as+Estelares"
             }
           ]
         }

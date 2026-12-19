@@ -1,0 +1,589 @@
+{
+  "itens": [
+    {
+      "id": "s1",
+      "nome": "Booster avulso – Reinado Delta",
+      "editora": "Boosters",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 29.9,
+      "quantidade": 6,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s2",
+      "nome": "Booster – coleção anterior – Escuridão Absoluta",
+      "editora": "Boosters",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 24.9,
+      "quantidade": 3,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s3",
+      "nome": "Booster Box – Reinado Delta",
+      "editora": "Caixas de boosters",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 899.9,
+      "quantidade": 7,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s4",
+      "nome": "Coleção Especial Premium – Reinado Delta",
+      "editora": "Caixas e coleções especiais",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 299.9,
+      "quantidade": 11,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s5",
+      "nome": "Coleção com Broche – Escuridão Absoluta",
+      "editora": "Caixas e coleções especiais",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 159.9,
+      "quantidade": 1,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s6",
+      "nome": "Deck pronto para jogar – Reinado Delta",
+      "editora": "Decks",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 89.9,
+      "quantidade": 0,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s7",
+      "nome": "Deck de batalha – Escuridão Absoluta",
+      "editora": "Decks",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 249.9,
+      "quantidade": 2,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s8",
+      "nome": "Triple Pack com carta promo – Reinado Delta",
+      "editora": "Triple/Quad Packs",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 79.9,
+      "quantidade": 9,
+      "entrada": "2026-12-16",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s9",
+      "nome": "Elite Trainer Box – Reinado Delta",
+      "editora": "Coleção Treinador Avançado",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 399.9,
+      "quantidade": 2,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s10",
+      "nome": "Lata colecionável – Escuridão Absoluta",
+      "editora": "Coleção Treinador Avançado",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 119.9,
+      "quantidade": 6,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s11",
+      "nome": "Kit de Pré-release – Reinado Delta",
+      "editora": "Kits de lançamento",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 199.9,
+      "quantidade": 10,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s12",
+      "nome": "Bundle – Star Trek",
+      "editora": "Bundles (Fat Packs)",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 399.9,
+      "quantidade": 0,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s13",
+      "nome": "Deck pronto para jogar – Star Trek",
+      "editora": "Decks",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 89.9,
+      "quantidade": 1,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s14",
+      "nome": "Deck de batalha – Foundations",
+      "editora": "Decks",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 249.9,
+      "quantidade": 9,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s15",
+      "nome": "Booster Box – Star Trek",
+      "editora": "Caixas de boosters",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 899.9,
+      "quantidade": 4,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s16",
+      "nome": "Booster avulso – Star Trek",
+      "editora": "Boosters",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 29.9,
+      "quantidade": 1,
+      "entrada": "2026-12-16",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s17",
+      "nome": "Booster – coleção anterior – Foundations",
+      "editora": "Boosters",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 24.9,
+      "quantidade": 2,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s18",
+      "nome": "Kit de Prerelease – Star Trek",
+      "editora": "Kits de prerelease",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 229.9,
+      "quantidade": 0,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s19",
+      "nome": "Secret Lair – Star Trek",
+      "editora": "Coleções especiais",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 499.9,
+      "quantidade": 7,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s20",
+      "nome": "Collector Booster – Foundations",
+      "editora": "Coleções especiais",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Wizards of the Coast"
+      ],
+      "preco": 189.9,
+      "quantidade": 7,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s21",
+      "nome": "Deck pronto para jogar – Vencedores Gloriosos",
+      "editora": "Decks",
+      "categoria": "Yu-Gi-Oh!",
+      "detalhes": [
+        "Lacrado",
+        "Konami"
+      ],
+      "preco": 89.9,
+      "quantidade": 2,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s22",
+      "nome": "Deck de batalha – Maestros Magníficos",
+      "editora": "Decks",
+      "categoria": "Yu-Gi-Oh!",
+      "detalhes": [
+        "Lacrado",
+        "Konami"
+      ],
+      "preco": 249.9,
+      "quantidade": 4,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s23",
+      "nome": "Booster avulso – Vencedores Gloriosos",
+      "editora": "Boosters",
+      "categoria": "Yu-Gi-Oh!",
+      "detalhes": [
+        "Lacrado",
+        "Konami"
+      ],
+      "preco": 29.9,
+      "quantidade": 2,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s24",
+      "nome": "Booster – coleção anterior – Maestros Magníficos",
+      "editora": "Boosters",
+      "categoria": "Yu-Gi-Oh!",
+      "detalhes": [
+        "Lacrado",
+        "Konami"
+      ],
+      "preco": 24.9,
+      "quantidade": 0,
+      "entrada": "2026-12-16",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s25",
+      "nome": "Booster Box – Vencedores Gloriosos",
+      "editora": "Caixas de boosters",
+      "categoria": "Yu-Gi-Oh!",
+      "detalhes": [
+        "Lacrado",
+        "Konami"
+      ],
+      "preco": 899.9,
+      "quantidade": 9,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s26",
+      "nome": "Lata 25º Aniversário – Vencedores Gloriosos",
+      "editora": "Latas",
+      "categoria": "Yu-Gi-Oh!",
+      "detalhes": [
+        "Lacrado",
+        "Konami"
+      ],
+      "preco": 249.9,
+      "quantidade": 7,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s27",
+      "nome": "Edição Especial com promo – Vencedores Gloriosos",
+      "editora": "Edições especiais",
+      "categoria": "Yu-Gi-Oh!",
+      "detalhes": [
+        "Lacrado",
+        "Konami"
+      ],
+      "preco": 129.9,
+      "quantidade": 1,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s28",
+      "nome": "Booster Box – Hyperia City",
+      "editora": "Booster Box",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 899.9,
+      "quantidade": 10,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s29",
+      "nome": "Booster avulso – Hyperia City",
+      "editora": "Booster",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 34.9,
+      "quantidade": 2,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s30",
+      "nome": "Deck pronto para jogar – Hyperia City",
+      "editora": "Decks",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 89.9,
+      "quantidade": 0,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s31",
+      "nome": "Deck de batalha – Winterspell",
+      "editora": "Decks",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 249.9,
+      "quantidade": 4,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s32",
+      "nome": "Deck Box oficial – Hyperia City",
+      "editora": "Deck Box",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 79.9,
+      "quantidade": 11,
+      "entrada": "2026-12-16",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s33",
+      "nome": "Playmat oficial – Hyperia City",
+      "editora": "Playmat",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 159.9,
+      "quantidade": 11,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s34",
+      "nome": "Sleeves oficiais (65 un.) – Hyperia City",
+      "editora": "Sleeve",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 69.9,
+      "quantidade": 10,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s35",
+      "nome": "Pasta oficial 9 bolsos – Hyperia City",
+      "editora": "Pastas",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 149.9,
+      "quantidade": 1,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s36",
+      "nome": "Gift Set – Hyperia City",
+      "editora": "Produtos especiais",
+      "categoria": "Lorcana",
+      "detalhes": [
+        "Lacrado",
+        "Ravensburger"
+      ],
+      "preco": 349.9,
+      "quantidade": 0,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s37",
+      "nome": "Deck Confronto Aracnídeo",
+      "editora": "Confronto Aracnídeo – Deck",
+      "categoria": "Battle Scenes",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 69.9,
+      "quantidade": 10,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s38",
+      "nome": "Master Box Confronto Aracnídeo",
+      "editora": "Master Box – Confronto Aracnídeo",
+      "categoria": "Battle Scenes",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 229.9,
+      "quantidade": 10,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s39",
+      "nome": "Master Box Forças Estelares",
+      "editora": "Master Box – Forças Estelares",
+      "categoria": "Battle Scenes",
+      "detalhes": [
+        "Lacrado",
+        "Copag"
+      ],
+      "preco": 229.9,
+      "quantidade": 7,
+      "entrada": "2026-11-01",
+      "imagem": "",
+      "url": "#"
+    }
+  ]
+}

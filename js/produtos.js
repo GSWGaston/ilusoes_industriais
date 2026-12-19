@@ -16,7 +16,6 @@ const url = new URLSearchParams(location.search);
 const f = Object.fromEntries(Object.entries(PADRAO).map(([k, v]) => [k, url.get(k) ?? v]));
 const semanaAtras = new Date(agora); semanaAtras.setDate(semanaAtras.getDate() - 7);
 const categorias = [...new Set(jogos.map((j) => j.categoria))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
-const editoras = [...new Set(jogos.map((j) => j.editora))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 
 function salvarNoEndereco() {
   const q = new URLSearchParams();
@@ -35,12 +34,20 @@ $('#bg-categorias').addEventListener('click', (e) => {
   const b = e.target.closest('[data-categoria]');
   if (!b) return;
   Object.assign(f, { categoria: b.dataset.categoria, pagina: '1' });
-  renderAbas(); render();
+  renderAbas(); preencherEditoras(); render();
 });
 
 // ---------- Filtros ----------
-form.elements.editora.innerHTML = `<option value="todos">${esc(cfg.todas ?? 'Todas')}</option>` + editoras.map((e) => `<option>${esc(e)}</option>`).join('');
+// Opções de editora/marca/tipo só da aba atual, para não oferecer combinação vazia.
+function preencherEditoras() {
+  const daAba = jogos.filter((j) => f.categoria === 'todos' || j.categoria === f.categoria);
+  const editoras = [...new Set(daAba.map((j) => j.editora))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  if (!editoras.includes(f.editora)) f.editora = 'todos';
+  form.elements.editora.innerHTML = `<option value="todos">${esc(cfg.todas ?? 'Todas')}</option>` + editoras.map((e) => `<option>${esc(e)}</option>`).join('');
+  form.elements.editora.value = f.editora;
+}
 function preencherForm() {
+  preencherEditoras();
   for (const k of ['busca', 'ordem', 'jogadores', 'editora', 'porPagina']) if (form.elements[k]) form.elements[k].value = f[k];
   form.elements.estoque.checked = !!f.estoque;
   if (form.elements.mini) form.elements.mini.checked = !!f.mini;

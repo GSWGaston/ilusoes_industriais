@@ -26,7 +26,7 @@ const jogo = Object.fromEntries(D.jogos.map((j) => [j.id, j]));
 
 // ---------- Loja: endereço, contato, horário ----------
 const L = D.loja;
-const links = { mapa: L.mapaUrl, whatsapp: L.whatsapp, instagram: L.instagram, discord: L.discord,
+const links = { mapa: L.mapaUrl, whatsapp: L.whatsapp, instagram: L.instagram, facebook: L.facebook,
   telefone: 'tel:' + L.telefone.replace(/\D/g, ''), email: 'mailto:' + L.email };
 document.querySelectorAll('[data-loja]').forEach((el) => {
   const k = el.dataset.loja;
@@ -37,7 +37,7 @@ const st = statusLoja(L.horarios, agora);
 $('#status-loja').textContent = st.texto;
 $('#status-loja').classList.toggle('aberta', st.aberta);
 const NOMES_DIA = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado'];
-$('#horarios').innerHTML = [2, 3, 4, 5, 6, 0, 1].map((d) => {
+$('#horarios').innerHTML = [1, 2, 3, 4, 5, 6, 0].map((d) => {
   const h = L.horarios.find((x) => x.dia === d);
   const atual = d === agora.getDay() ? ' class="hoje"' : '';
   return `<tr${atual}><th scope="row">${NOMES_DIA[d]}</th><td>${h?.abre ? `${h.abre}–${h.fecha}` : 'Fechado'}</td></tr>`;
