@@ -661,3 +661,27 @@ body:has(.pagina-carrinho) .mini { display: none !important; }
   .carrossel-ctrl { position: static; translate: none; justify-content: center; background: var(--superficie); border-radius: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .carrossel-trilho { transition: none; } }
+
+/* ---------- Página de boardgames ---------- */
+.bg-intro { color: var(--texto2); margin: -.4rem 0 1rem; }
+.aba-sem-cor::before { display: none; }
+.bg-grade { display: grid; gap: .9rem; grid-template-columns: repeat(2, 1fr); margin-top: .5rem; }
+.bg { display: flex; flex-direction: column; background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio); overflow: hidden; transition: border-color .2s; }
+.bg:hover { border-color: #55555F; }
+.bg-img-caixa { position: relative; background: #fff; }
+.bg-img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; padding: .6rem; }
+.bg-img-caixa .ph { background: var(--superficie2); border: 0; place-items: center; padding-top: 0; }
+.bg-img-caixa .nova { top: .5rem; left: auto; right: .5rem; }
+.bg-txt { display: flex; flex-direction: column; gap: .3rem; padding: .7rem .8rem .8rem; flex: 1; }
+.bg-cat { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--ouro); }
+.bg-txt h2 { font-family: inherit; font-size: .95rem; font-weight: 700; line-height: 1.3; text-transform: none; letter-spacing: 0; }
+.bg-txt h2 a { text-decoration: none; }
+.bg-txt h2 a:hover { text-decoration: underline; }
+.bg-editora { font-size: .8rem; color: var(--texto2); }
+.bg-meta { display: flex; flex-wrap: wrap; gap: .3rem; margin: .2rem 0; }
+.bg-meta li { font-size: .75rem; padding: .1rem .45rem; border: 1px solid var(--borda); border-radius: 4px; background: var(--superficie2); }
+.bg .disp { align-self: flex-start; margin-top: auto; }
+.bg .preco { font-size: 1.15rem; }
+.bg .btn { width: 100%; }
+@media (min-width: 640px) { .bg-grade { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 960px) { .bg-grade { grid-template-columns: repeat(5, 1fr); } }

@@ -516,7 +516,7 @@
       "nome": "Boardgames",
       "descricao": "Jogos de tabuleiro e expansões",
       "imagem": "img/jogos/boardgames.webp",
-      "url": "#"
+      "url": "boardgames.html"
     },
     {
       "id": "funko",
@@ -941,7 +941,7 @@
           "links": [
             {
               "nome": "Boardgames",
-              "url": "./#outros"
+              "url": "boardgames.html"
             },
             {
               "nome": "Funko Pops",

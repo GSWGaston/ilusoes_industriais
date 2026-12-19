@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, paginas, data, adicionar, mudarQtd, totais } from '../js/lib.js';
+import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, paginas, data, adicionar, mudarQtd, totais, filtrarTabuleiro } from '../js/lib.js';
 
 const dados = JSON.parse(readFileSync(new URL('../data/home.json', import.meta.url)));
 const { horarios } = dados.loja;
@@ -67,4 +67,17 @@ test('carrinho: soma, limita ao estoque, remove e totaliza', () => {
   assert.deepEqual(totais(c, { sleeve: 1, frete: 20 }), { itens: 4, subtotal: 80, cartas: 3, sleeves: 3, total: 103 });
   assert.equal(mudarQtd(c, 'e1', 9)[0].qtd, 3);
   assert.equal(mudarQtd(c, 'e1', 0).length, 1);
+});
+
+test('boardgames: jogadores, categoria, busca, estoque e ordem', () => {
+  const j = [
+    { nome: 'Catan', editora: 'Devir', categoria: 'Estratégia', jogadoresMin: 3, jogadoresMax: 4, quantidade: 2, preco: 300 },
+    { nome: 'Dixit', editora: 'Galápagos', categoria: 'Party', jogadoresMin: 3, jogadoresMax: 8, quantidade: 0, preco: 160 },
+    { nome: 'Azul', editora: 'Galápagos', categoria: 'Abstrato', jogadoresMin: 2, jogadoresMax: 4, quantidade: 1, preco: 280 },
+  ];
+  assert.deepEqual(filtrarTabuleiro(j, { jogadores: 2 }).map((x) => x.nome), ['Azul']);
+  assert.deepEqual(filtrarTabuleiro(j, { jogadores: 6 }).map((x) => x.nome), ['Dixit']);
+  assert.deepEqual(filtrarTabuleiro(j, { busca: 'galapagos', estoque: true }).map((x) => x.nome), ['Azul']);
+  assert.deepEqual(filtrarTabuleiro(j, { ordem: 'menor' }).map((x) => x.nome), ['Dixit', 'Azul', 'Catan']);
+  assert.equal(filtrarTabuleiro(j, { categoria: 'Party' }).length, 1);
 });
