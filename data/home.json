@@ -502,14 +502,14 @@
       "nome": "Sleeves",
       "descricao": "Protetores para todos os tamanhos",
       "imagem": "img/outros/sleeves.webp",
-      "url": "#"
+      "url": "acessorios.html?categoria=Sleeves+padr%C3%A3o"
     },
     {
       "id": "playmats",
       "nome": "Playmats",
       "descricao": "Tapetes de jogo oficiais e temáticos",
       "imagem": "img/outros/playmats.webp",
-      "url": "#"
+      "url": "acessorios.html?categoria=Playmats"
     },
     {
       "id": "boardgames",
@@ -893,19 +893,19 @@
           "links": [
             {
               "nome": "Sleeves tamanho small (Yu-Gi-Oh!)",
-              "url": "#"
+              "url": "acessorios.html?categoria=Sleeves+small"
             },
             {
               "nome": "Sleeves e protetores (Magic e Pokémon)",
-              "url": "#"
+              "url": "acessorios.html?categoria=Sleeves+padr%C3%A3o"
             },
             {
               "nome": "Dragon Shield standard (Magic e Pokémon)",
-              "url": "#"
+              "url": "acessorios.html?categoria=Dragon+Shield"
             },
             {
               "nome": "Dragon Shield Mini (Yu-Gi-Oh!, Vanguard)",
-              "url": "#"
+              "url": "acessorios.html?categoria=Dragon+Shield+Mini"
             }
           ]
         },
@@ -914,19 +914,19 @@
           "links": [
             {
               "nome": "Deck boxes",
-              "url": "#"
+              "url": "acessorios.html?categoria=Deck+boxes"
             },
             {
               "nome": "Pastas, fichários e folhas",
-              "url": "#"
+              "url": "acessorios.html?categoria=Fich%C3%A1rios+e+pastas"
             },
             {
               "nome": "Dados e marcadores",
-              "url": "#"
+              "url": "acessorios.html?categoria=Dados+e+marcadores"
             },
             {
               "nome": "Playmats",
-              "url": "#"
+              "url": "acessorios.html?categoria=Playmats"
             }
           ]
         }

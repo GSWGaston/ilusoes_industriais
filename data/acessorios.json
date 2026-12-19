@@ -1,0 +1,588 @@
+{
+  "itens": [
+    {
+      "id": "a1",
+      "nome": "Shield Central Mini - Roxo",
+      "editora": "Central",
+      "categoria": "Sleeves small",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 14.9,
+      "quantidade": 4,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a2",
+      "nome": "Just Sleeves Japanese Size - Amarelo",
+      "editora": "Gamegenic",
+      "categoria": "Sleeves small",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 19.9,
+      "quantidade": 7,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a3",
+      "nome": "Just Sleeves Japanese Size - Azul",
+      "editora": "Gamegenic",
+      "categoria": "Sleeves small",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 19.9,
+      "quantidade": 10,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a4",
+      "nome": "Prime Japanese Size - Amarelo",
+      "editora": "Gamegenic",
+      "categoria": "Sleeves small",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 34.9,
+      "quantidade": 2,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a5",
+      "nome": "Prime Japanese Size - Azul",
+      "editora": "Gamegenic",
+      "categoria": "Sleeves small",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 34.9,
+      "quantidade": 5,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a6",
+      "nome": "Central Shield Básico",
+      "editora": "Central",
+      "categoria": "Sleeves padrão",
+      "detalhes": [
+        "65 unidades",
+        "66×91 mm"
+      ],
+      "preco": 12.9,
+      "quantidade": 8,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a7",
+      "nome": "Central Fit Padrão - Side Loading",
+      "editora": "Central",
+      "categoria": "Sleeves padrão",
+      "detalhes": [
+        "100 unidades",
+        "Perfect fit"
+      ],
+      "preco": 16.9,
+      "quantidade": 0,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a8",
+      "nome": "PROTEcards Padrão",
+      "editora": "PROTEcards",
+      "categoria": "Sleeves padrão",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 15.9,
+      "quantidade": 3,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a9",
+      "nome": "Shield Central Matte Padrão - Verde",
+      "editora": "Central",
+      "categoria": "Sleeves padrão",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 24.9,
+      "quantidade": 6,
+      "entrada": "2026-12-17",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a10",
+      "nome": "Shield Central Matte Padrão - Vermelho",
+      "editora": "Central",
+      "categoria": "Sleeves padrão",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 24.9,
+      "quantidade": 9,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a11",
+      "nome": "Dragon Shield Matte - Apple Green",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 79.9,
+      "quantidade": 1,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a12",
+      "nome": "Dragon Shield Matte - White",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 79.9,
+      "quantidade": 4,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a13",
+      "nome": "Dragon Shield Matte - Copper",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 79.9,
+      "quantidade": 7,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a14",
+      "nome": "Dragon Shield Matte - Crimson",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 79.9,
+      "quantidade": 0,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a15",
+      "nome": "Dragon Shield Matte - Emerald",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield",
+      "detalhes": [
+        "100 unidades",
+        "66×91 mm"
+      ],
+      "preco": 79.9,
+      "quantidade": 2,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a16",
+      "nome": "Dragon Shield Mini Matte - Yellow",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield Mini",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 59.9,
+      "quantidade": 5,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a17",
+      "nome": "Dragon Shield Mini Matte - Sky Blue",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield Mini",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 59.9,
+      "quantidade": 8,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a18",
+      "nome": "Dragon Shield Mini Matte - Night Blue",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield Mini",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 59.9,
+      "quantidade": 11,
+      "entrada": "2026-12-17",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a19",
+      "nome": "Dragon Shield Mini Matte - Crimson",
+      "editora": "Dragon Shield",
+      "categoria": "Dragon Shield Mini",
+      "detalhes": [
+        "60 unidades",
+        "62×89 mm"
+      ],
+      "preco": 59.9,
+      "quantidade": 3,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a20",
+      "nome": "Central Forte 100+ - Azul",
+      "editora": "Central",
+      "categoria": "Deck boxes",
+      "detalhes": [
+        "Até 100 cartas",
+        "Com divisória"
+      ],
+      "preco": 89.9,
+      "quantidade": 6,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a21",
+      "nome": "Central Forte 100+ - Rosa",
+      "editora": "Central",
+      "categoria": "Deck boxes",
+      "detalhes": [
+        "Até 100 cartas",
+        "Com divisória"
+      ],
+      "preco": 89.9,
+      "quantidade": 0,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a22",
+      "nome": "Central Torre 200+ - Preta",
+      "editora": "Central",
+      "categoria": "Deck boxes",
+      "detalhes": [
+        "Até 200 cartas",
+        "Duas gavetas"
+      ],
+      "preco": 139.9,
+      "quantidade": 1,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a23",
+      "nome": "Deck Box Central Box - Azul",
+      "editora": "Central",
+      "categoria": "Deck boxes",
+      "detalhes": [
+        "Até 80 cartas"
+      ],
+      "preco": 29.9,
+      "quantidade": 4,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a24",
+      "nome": "Deck Box Yu-Gi-Oh! 25º Aniversário",
+      "editora": "Konami",
+      "categoria": "Deck boxes",
+      "detalhes": [
+        "Até 70 cartas",
+        "Oficial"
+      ],
+      "preco": 49.9,
+      "quantidade": 7,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a25",
+      "nome": "Central Album Color 2×2 - Preto",
+      "editora": "Central",
+      "categoria": "Fichários e pastas",
+      "detalhes": [
+        "160 cartas",
+        "4 por folha"
+      ],
+      "preco": 69.9,
+      "quantidade": 10,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a26",
+      "nome": "Fichário Demon Slayer - Kimetsu",
+      "editora": "Central",
+      "categoria": "Fichários e pastas",
+      "detalhes": [
+        "360 cartas",
+        "9 por folha"
+      ],
+      "preco": 119.9,
+      "quantidade": 2,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a27",
+      "nome": "Fichário Fixo Central 3×3 - Azul",
+      "editora": "Central",
+      "categoria": "Fichários e pastas",
+      "detalhes": [
+        "360 cartas",
+        "9 por folha"
+      ],
+      "preco": 99.9,
+      "quantidade": 5,
+      "entrada": "2026-12-17",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a28",
+      "nome": "Fichário Fixo Central 4×3 - Preto",
+      "editora": "Central",
+      "categoria": "Fichários e pastas",
+      "detalhes": [
+        "480 cartas",
+        "12 por folha"
+      ],
+      "preco": 129.9,
+      "quantidade": 0,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a29",
+      "nome": "Fichário Gamegenic Casual - Amarelo",
+      "editora": "Gamegenic",
+      "categoria": "Fichários e pastas",
+      "detalhes": [
+        "360 cartas",
+        "9 por folha"
+      ],
+      "preco": 149.9,
+      "quantidade": 11,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a30",
+      "nome": "Conjunto com sete dados de vida",
+      "editora": "Central",
+      "categoria": "Dados e marcadores",
+      "detalhes": [
+        "7 dados",
+        "Marcadores de PV"
+      ],
+      "preco": 39.9,
+      "quantidade": 3,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a31",
+      "nome": "Conjunto de 36 dados D6 - Verde",
+      "editora": "Central",
+      "categoria": "Dados e marcadores",
+      "detalhes": [
+        "36 dados",
+        "12 mm"
+      ],
+      "preco": 49.9,
+      "quantidade": 6,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a32",
+      "nome": "Conjunto de 36 dados D6 - Vermelho",
+      "editora": "Central",
+      "categoria": "Dados e marcadores",
+      "detalhes": [
+        "36 dados",
+        "12 mm"
+      ],
+      "preco": 49.9,
+      "quantidade": 9,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a33",
+      "nome": "Conjunto de 36 dados D6 - Roxo",
+      "editora": "Central",
+      "categoria": "Dados e marcadores",
+      "detalhes": [
+        "36 dados",
+        "12 mm"
+      ],
+      "preco": 49.9,
+      "quantidade": 1,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a34",
+      "nome": "Dado D6 - Arquétipo Ally",
+      "editora": "Konami",
+      "categoria": "Dados e marcadores",
+      "detalhes": [
+        "1 dado",
+        "Oficial"
+      ],
+      "preco": 14.9,
+      "quantidade": 4,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a35",
+      "nome": "Playmat 25º Aniversário Yu-Gi-Oh!",
+      "editora": "Konami",
+      "categoria": "Playmats",
+      "detalhes": [
+        "60×35 cm",
+        "Oficial"
+      ],
+      "preco": 149.9,
+      "quantidade": 0,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a36",
+      "nome": "Playmat Ash Blossom",
+      "editora": "Konami",
+      "categoria": "Playmats",
+      "detalhes": [
+        "60×35 cm",
+        "Oficial"
+      ],
+      "preco": 149.9,
+      "quantidade": 10,
+      "entrada": "2026-12-17",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a37",
+      "nome": "Playmat Elemental HERO",
+      "editora": "Konami",
+      "categoria": "Playmats",
+      "detalhes": [
+        "60×35 cm",
+        "Oficial"
+      ],
+      "preco": 149.9,
+      "quantidade": 2,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a38",
+      "nome": "Playmat Central Mats - Dragão Verde",
+      "editora": "Central",
+      "categoria": "Playmats",
+      "detalhes": [
+        "60×35 cm",
+        "Borda costurada"
+      ],
+      "preco": 119.9,
+      "quantidade": 5,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "a39",
+      "nome": "Playmat Central Mats - Dragão de Gelo",
+      "editora": "Central",
+      "categoria": "Playmats",
+      "detalhes": [
+        "60×35 cm",
+        "Borda costurada"
+      ],
+      "preco": 119.9,
+      "quantidade": 8,
+      "entrada": "2026-10-01",
+      "imagem": "",
+      "url": "#"
+    }
+  ]
+}
