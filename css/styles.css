@@ -458,9 +458,9 @@ section[id], [id] { scroll-margin-top: 8.5rem; }
 
 @media (hover: hover) and (pointer: fine) {
   .ecarta-in { transition: transform .18s ease, box-shadow .18s ease; }
-  .est-grade:not(.est-lista) .ecarta:hover, .est-grade:not(.est-lista) .ecarta:focus-within { z-index: 5; }
+  .est-grade:not(.est-lista) .ecarta:hover, .est-grade:not(.est-lista) .ecarta:has(:focus-visible) { z-index: 5; }
   .est-grade:not(.est-lista) .ecarta:hover .ecarta-in,
-  .est-grade:not(.est-lista) .ecarta:focus-within .ecarta-in {
+  .est-grade:not(.est-lista) .ecarta:has(:focus-visible) .ecarta-in {
     transform: scale(1.15); border-color: var(--c); box-shadow: 0 18px 50px rgb(0 0 0 / .7);
   }
 }
