@@ -1,0 +1,74 @@
+{
+  "loja": {
+    "nome": "Ilusões Industriais",
+    "endereco": "Rua Exemplo, 123 – Centro Histórico",
+    "cidade": "Porto Alegre – RS",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Ilus%C3%B5es+Industriais+Porto+Alegre",
+    "telefone": "(51) 0000-0000",
+    "whatsapp": "https://wa.me/5551000000000",
+    "instagram": "https://www.instagram.com/",
+    "discord": "https://discord.com/",
+    "email": "contato@exemplo.com.br",
+    "horarios": [
+      { "dia": 0, "abre": null, "fecha": null },
+      { "dia": 1, "abre": null, "fecha": null },
+      { "dia": 2, "abre": "13:00", "fecha": "20:00" },
+      { "dia": 3, "abre": "13:00", "fecha": "20:00" },
+      { "dia": 4, "abre": "13:00", "fecha": "22:00" },
+      { "dia": 5, "abre": "13:00", "fecha": "23:00" },
+      { "dia": 6, "abre": "10:00", "fecha": "20:00" }
+    ]
+  },
+
+  "jogos": [
+    { "id": "pokemon", "nome": "Pokémon", "cor": "#F2B705", "corTexto": "#2B2100", "url": "#pokemon" },
+    { "id": "magic", "nome": "Magic", "cor": "#C2410C", "corTexto": "#FFFFFF", "url": "#magic" },
+    { "id": "yugioh", "nome": "Yu-Gi-Oh!", "cor": "#7C3AED", "corTexto": "#FFFFFF", "url": "#yugioh" },
+    { "id": "lorcana", "nome": "Lorcana", "cor": "#2563EB", "corTexto": "#FFFFFF", "url": "#lorcana" },
+    { "id": "outros", "nome": "Outros", "cor": "#15803D", "corTexto": "#FFFFFF", "url": "#outros" }
+  ],
+
+  "eventos": [
+    { "id": "ev1", "tipo": "torneio", "jogo": "pokemon", "titulo": "Liga Pokémon – Desafio de Liga", "formato": "Standard", "data": "2026-12-19T14:00", "preco": 30, "vagasTotal": 38, "vagasRestantes": 6, "url": "#" },
+    { "id": "ev2", "tipo": "torneio", "jogo": "yugioh", "titulo": "Torneio Semanal OTS", "formato": "Advanced", "data": "2026-12-20T15:00", "preco": 25, "vagasTotal": 32, "vagasRestantes": 0, "url": "#" },
+    { "id": "ev3", "tipo": "livre", "jogo": "outros", "titulo": "Partidas livres – mesas abertas", "formato": "Todos os jogos", "data": "2026-12-23T13:00", "preco": 0, "vagasTotal": null, "vagasRestantes": null, "url": "#" },
+    { "id": "ev4", "tipo": "torneio", "jogo": "magic", "titulo": "Commander Night", "formato": "Commander", "data": "2026-12-23T19:00", "preco": 20, "vagasTotal": 24, "vagasRestantes": 15, "url": "#" },
+    { "id": "ev5", "tipo": "torneio", "jogo": "lorcana", "titulo": "Lorcana – Torneio da Loja", "formato": "Core Constructed", "data": "2026-12-26T15:00", "preco": 30, "vagasTotal": 24, "vagasRestantes": 11, "url": "#" },
+    { "id": "ev6", "tipo": "torneio", "jogo": "magic", "titulo": "Friday Night Magic", "formato": "Pioneer", "data": "2027-01-02T19:30", "preco": 25, "vagasTotal": 32, "vagasRestantes": 27, "url": "#" },
+    { "id": "ev7", "tipo": "torneio", "jogo": "pokemon", "titulo": "Pré-release – nova coleção", "formato": "Selado", "data": "2027-01-09T14:00", "preco": 160, "vagasTotal": 40, "vagasRestantes": 3, "url": "#" },
+    { "id": "ev8", "tipo": "torneio", "jogo": "yugioh", "titulo": "Torneio Semanal OTS", "formato": "Advanced", "data": "2027-01-10T15:00", "preco": 25, "vagasTotal": 32, "vagasRestantes": 32, "url": "#" }
+  ],
+
+  "lancamentos": [
+    { "id": "l1", "jogo": "pokemon", "nome": "Mini Latas Celebrações (10 modelos)", "data": "2027-01-16", "status": "pre-venda", "preco": 69.9, "ultimas": false, "imagem": "", "url": "#" },
+    { "id": "l2", "jogo": "pokemon", "nome": "Booster Box – nova coleção (36 pacotes)", "data": "2027-01-30", "status": "pre-venda", "preco": 999.9, "ultimas": false, "imagem": "", "url": "#" },
+    { "id": "l3", "jogo": "pokemon", "nome": "Coleção Premium – Treinador Avançado", "data": "2026-12-05", "status": "lancado", "preco": 349.9, "ultimas": true, "imagem": "", "url": "#" },
+    { "id": "l4", "jogo": "magic", "nome": "Star Trek – Commander Deck", "data": "2027-01-23", "status": "pre-venda", "preco": 389.9, "ultimas": false, "imagem": "", "url": "#" },
+    { "id": "l5", "jogo": "magic", "nome": "Play Booster Box – coleção atual", "data": "2026-11-14", "status": "lancado", "preco": 1199.9, "ultimas": false, "imagem": "", "url": "#" },
+    { "id": "l6", "jogo": "yugioh", "nome": "Booster Box – nova expansão", "data": "2027-01-21", "status": "pre-venda", "preco": 599.9, "ultimas": false, "imagem": "", "url": "#" },
+    { "id": "l7", "jogo": "lorcana", "nome": "Booster Display – capítulo 9", "data": "2027-02-13", "status": "pre-venda", "preco": 749.9, "ultimas": false, "imagem": "", "url": "#" },
+    { "id": "l8", "jogo": "lorcana", "nome": "Starter Deck – capítulo 8", "data": "2026-11-28", "status": "lancado", "preco": 89.9, "ultimas": true, "imagem": "", "url": "#" }
+  ],
+
+  "cartas": [
+    { "id": "c1", "jogo": "pokemon", "nome": "Charizard ex", "edicao": "Obsidiana em Chamas", "numero": "223/197", "raridade": "Special Illustration Rare", "condicao": "NM", "idioma": "PT", "foil": true, "quantidade": 1, "preco": 1999.9, "entrada": "2026-12-17", "imagem": "", "url": "#" },
+    { "id": "c2", "jogo": "pokemon", "nome": "Pikachu ex", "edicao": "Faíscas Impetuosas", "numero": "238/191", "raridade": "Special Illustration Rare", "condicao": "NM", "idioma": "EN", "foil": true, "quantidade": 2, "preco": 1249.9, "entrada": "2026-12-12", "imagem": "", "url": "#" },
+    { "id": "c3", "jogo": "pokemon", "nome": "Gardevoir ex", "edicao": "Escarlate e Violeta", "numero": "245/198", "raridade": "Special Illustration Rare", "condicao": "SP", "idioma": "JP", "foil": true, "quantidade": 1, "preco": 189.9, "entrada": "2026-12-02", "imagem": "", "url": "#" },
+    { "id": "c4", "jogo": "magic", "nome": "Sheoldred, the Apocalypse", "edicao": "Dominaria United", "numero": "107", "raridade": "Mythic Rare", "condicao": "NM", "idioma": "EN", "foil": false, "quantidade": 3, "preco": 389.9, "entrada": "2026-12-16", "imagem": "", "url": "#" },
+    { "id": "c5", "jogo": "magic", "nome": "The One Ring", "edicao": "The Lord of the Rings", "numero": "246", "raridade": "Mythic Rare", "condicao": "NM", "idioma": "PT", "foil": true, "quantidade": 1, "preco": 899.9, "entrada": "2026-12-10", "imagem": "", "url": "#" },
+    { "id": "c6", "jogo": "magic", "nome": "Orcish Bowmasters", "edicao": "The Lord of the Rings", "numero": "103", "raridade": "Rare", "condicao": "SP", "idioma": "EN", "foil": false, "quantidade": 4, "preco": 219.9, "entrada": "2026-11-30", "imagem": "", "url": "#" },
+    { "id": "c7", "jogo": "yugioh", "nome": "Blue-Eyes White Dragon", "edicao": "Legend of Blue Eyes", "numero": "LOB-001", "raridade": "Ultra Rare", "condicao": "MP", "idioma": "EN", "foil": true, "quantidade": 1, "preco": 649.9, "entrada": "2026-12-14", "imagem": "", "url": "#" },
+    { "id": "c8", "jogo": "yugioh", "nome": "Ash Blossom & Joyous Spring", "edicao": "Maximum Crisis", "numero": "MACR-EN036", "raridade": "Secret Rare", "condicao": "NM", "idioma": "EN", "foil": true, "quantidade": 3, "preco": 149.9, "entrada": "2026-12-18", "imagem": "", "url": "#" },
+    { "id": "c9", "jogo": "yugioh", "nome": "Mago Negro", "edicao": "Rarity Collection", "numero": "RA01-PT006", "raridade": "Quarter Century Secret Rare", "condicao": "NM", "idioma": "PT", "foil": true, "quantidade": 1, "preco": 459.9, "entrada": "2026-12-06", "imagem": "", "url": "#" },
+    { "id": "c10", "jogo": "lorcana", "nome": "Elsa – Spirit of Winter", "edicao": "The First Chapter", "numero": "207/204", "raridade": "Enchanted", "condicao": "NM", "idioma": "EN", "foil": true, "quantidade": 1, "preco": 1499.9, "entrada": "2026-12-15", "imagem": "", "url": "#" },
+    { "id": "c11", "jogo": "lorcana", "nome": "Mickey Mouse – Wayward Sorcerer", "edicao": "The First Chapter", "numero": "51/204", "raridade": "Legendary", "condicao": "NM", "idioma": "EN", "foil": false, "quantidade": 2, "preco": 129.9, "entrada": "2026-12-08", "imagem": "", "url": "#" },
+    { "id": "c12", "jogo": "lorcana", "nome": "Stitch – Rock Star", "edicao": "The First Chapter", "numero": "23/204", "raridade": "Super Rare", "condicao": "SP", "idioma": "EN", "foil": true, "quantidade": 1, "preco": 99.9, "entrada": "2026-11-25", "imagem": "", "url": "#" }
+  ],
+
+  "outros": [
+    { "id": "manga", "nome": "Mangás", "descricao": "Volumes avulsos e coleções completas", "imagem": "", "url": "#" },
+    { "id": "figures", "nome": "Figures", "descricao": "Action figures e estátuas", "imagem": "", "url": "#" },
+    { "id": "boardgames", "nome": "Boardgames", "descricao": "Jogos de tabuleiro e expansões", "imagem": "", "url": "#" },
+    { "id": "funko", "nome": "Funko Pops", "descricao": "Pops de anime, games e filmes", "imagem": "", "url": "#" }
+  ]
+}

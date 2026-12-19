@@ -1,0 +1,63 @@
+// Funções puras (sem DOM), testadas em tests/lib.test.mjs.
+
+const DIAS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+
+export const brl = (n) =>
+  n === 0 ? 'Grátis' : n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+// "2027-01-16" sem hora seria lido como UTC; com "T00:00" vira hora local.
+export const data = (s) => new Date(s.length === 10 ? s + 'T00:00' : s);
+
+export const diaCurto = (d) => DIAS[d.getDay()];
+export const ddmm = (d) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+export const hora = (d) => d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }).replace(':00', 'h').replace(':', 'h');
+
+export function statusVagas(ev) {
+  if (ev.vagasTotal == null) return { rotulo: 'Entrada livre', classe: 'livre' };
+  if (ev.vagasRestantes <= 0) return { rotulo: 'Esgotado', classe: 'esgotado' };
+  const texto = `${ev.vagasRestantes} de ${ev.vagasTotal} vagas`;
+  if (ev.vagasRestantes / ev.vagasTotal <= 0.2) return { rotulo: `Lotando · ${texto}`, classe: 'lotando' };
+  return { rotulo: texto, classe: 'aberto' };
+}
+
+const minutos = (hhmm) => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
+const hhmmCurto = (hhmm) => hhmm.replace(':00', 'h').replace(':', 'h');
+
+export function statusLoja(horarios, agora) {
+  const hoje = horarios.find((h) => h.dia === agora.getDay());
+  const min = agora.getHours() * 60 + agora.getMinutes();
+  if (hoje?.abre && min >= minutos(hoje.abre) && min < minutos(hoje.fecha)) {
+    return { aberta: true, texto: `Aberto agora · até ${hhmmCurto(hoje.fecha)}` };
+  }
+  // Próxima abertura: hoje mais tarde ou num dos próximos 7 dias.
+  for (let i = 0; i < 8; i++) {
+    const dia = (agora.getDay() + i) % 7;
+    const h = horarios.find((x) => x.dia === dia);
+    if (!h?.abre || (i === 0 && min >= minutos(h.abre))) continue;
+    const quando = i === 0 ? 'hoje' : i === 1 ? 'amanhã' : DIAS[dia];
+    return { aberta: false, texto: `Fechado · abre ${quando} às ${hhmmCurto(h.abre)}` };
+  }
+  return { aberta: false, texto: 'Fechado' };
+}
+
+export const futuros = (eventos, hoje) =>
+  eventos.filter((e) => data(e.data) >= hoje).sort((a, b) => data(a.data) - data(b.data));
+
+const normal = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+export function buscar(cartas, termo, limite = 6) {
+  const t = normal(termo.trim());
+  if (t.length < 2) return [];
+  return cartas.filter((c) => normal(`${c.nome} ${c.edicao}`).includes(t)).slice(0, limite);
+}
+
+export function filtrarCartas(cartas, { jogo = 'todos', idioma = 'todos', ordem = 'valor' } = {}) {
+  const ordens = {
+    valor: (a, b) => b.preco - a.preco,
+    novas: (a, b) => data(b.entrada) - data(a.entrada),
+    menor: (a, b) => a.preco - b.preco,
+  };
+  return cartas
+    .filter((c) => (jogo === 'todos' || c.jogo === jogo) && (idioma === 'todos' || c.idioma === idioma))
+    .sort(ordens[ordem]);
+}
