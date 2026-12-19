@@ -29,12 +29,13 @@ node --test
 | `js/lib.js` | Funções puras: status de vagas, loja aberta/fechada, busca, filtros |
 | `js/main.js` | Lê o JSON e monta cada seção, os filtros e o autocomplete da busca |
 | `data/home.json` | **Todos os dados de exemplo.** É o arquivo para trocar pelos dados reais |
+| `fonts/` | Barlow Condensed 700 e 800 (só caracteres latinos), usada nos títulos. Licença SIL Open Font License 1.1 |
 
 ## Dados (`data/home.json`)
 
 - `loja`: endereço, contatos e `horarios` (`dia`: 0 = domingo … 6 = sábado; `abre`/`fecha` como `null` = fechado).
 - `jogos`: id, nome, `cor` (fundo) e `corTexto` (texto sobre a cor). A cor de cada jogo vem daqui.
-- `eventos`: `tipo` (`torneio` ou `livre`), `jogo`, `titulo`, `formato`, `data` (`AAAA-MM-DDTHH:MM`), `preco`, `vagasTotal` e `vagasRestantes`.
+- `eventos`: o evento com `"destaque": true` (e `descricao`) aparece no cartão dourado do topo. Campos: `tipo` (`torneio` ou `livre`), `jogo`, `titulo`, `formato`, `data` (`AAAA-MM-DDTHH:MM`), `preco`, `vagasTotal` e `vagasRestantes`.
   Com 20% ou menos das vagas restando o evento aparece como “Lotando”; com 0, como “Esgotado”, com o botão de lista de espera.
 - `lancamentos`: `status` (`pre-venda` ou `lancado`), `data`, `ultimas` (true mostra “Últimas unidades”).
 - `cartas`: `edicao`, `numero`, `raridade`, `condicao` (NM, SP, MP, HP, D), `idioma` (PT, EN, JP), `foil`, `quantidade`, `entrada`
@@ -49,5 +50,7 @@ Os textos do JSON passam por escape antes de virar HTML, então dá para ligar u
 ## O que é placeholder
 
 - Logo, endereço, telefone, e-mail, WhatsApp, Instagram e Discord são de exemplo.
-- Todas as imagens (logo, produtos, cartas, mapa).
+- Todas as imagens: logo, arte de fundo do topo (`.hero-arte` no CSS), arte de cada jogo (`imagem` em `jogos`), produtos e cartas.
+- O botão “Adicionar ao carrinho” só conta itens no ícone do carrinho; o carrinho de verdade vem da plataforma da loja.
+- CNPJ e formas de pagamento do rodapé.
 - Todos os links (`#`) para páginas internas, carrinho e conta.

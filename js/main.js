@@ -11,9 +11,9 @@ const cor = (j) => `style="--c:${esc(j.cor)};--ct:${esc(j.corTexto)}"`;
 const tag = (j) => `<span class="tag" ${cor(j)}>${esc(j.nome)}</span>`;
 
 // Imagem real quando houver; senão, um espaço reservado do mesmo tamanho.
-const imagem = (src, alt, classe) => src
+const imagem = (src, alt, classe, rotulo = 'imagem') => src
   ? `<img class="${classe}" src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">`
-  : `<div class="${classe} ph" aria-hidden="true">imagem</div>`;
+  : `<div class="${classe} ph" aria-hidden="true">${rotulo}</div>`;
 
 const CONDICAO = { NM: 'Near Mint', SP: 'Slightly Played', MP: 'Moderately Played', HP: 'Heavily Played', D: 'Danificada' };
 const IDIOMA = { PT: 'Português', EN: 'Inglês', JP: 'Japonês' };
@@ -41,6 +41,23 @@ $('#horarios').innerHTML = [2, 3, 4, 5, 6, 0, 1].map((d) => {
   return `<tr${atual}><th scope="row">${NOMES_DIA[d]}</th><td>${h?.abre ? `${h.abre}–${h.fecha}` : 'Fechado'}</td></tr>`;
 }).join('');
 
+// ---------- Carrinho (só o contador; o carrinho de verdade é da plataforma) ----------
+let itensCarrinho = 0;
+const avisoCarrinho = Object.assign(document.createElement('p'), { className: 'sr', role: 'status' });
+document.body.append(avisoCarrinho);
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-add]');
+  if (!b) return;
+  itensCarrinho++;
+  $('#carrinho-qtd').hidden = false;
+  $('#carrinho-qtd').textContent = itensCarrinho;
+  avisoCarrinho.textContent = `${b.dataset.add} adicionado ao carrinho. ${itensCarrinho} ${itensCarrinho === 1 ? 'item' : 'itens'} no carrinho.`;
+  b.textContent = 'Adicionado ✓';
+  setTimeout(() => { b.textContent = b.dataset.rotulo; }, 1500);
+});
+const botaoAdd = (nome, rotulo = 'Adicionar ao carrinho') =>
+  `<button type="button" class="btn btn-add" data-add="${esc(nome)}" data-rotulo="${rotulo}" aria-label="${rotulo}: ${esc(nome)}">${rotulo}</button>`;
+
 // ---------- Chips de filtro por jogo ----------
 function chips(nome, aoMudar) {
   const box = $(`[data-filtro="${nome}"]`);
@@ -55,17 +72,24 @@ function chips(nome, aoMudar) {
   });
 }
 
-// ---------- Hero: esta semana ----------
+// ---------- Hero: evento em destaque ----------
 const proximos = futuros(D.eventos, agora);
-const fimSemana = new Date(agora); fimSemana.setDate(fimSemana.getDate() + 7);
-const semana = proximos.filter((e) => data(e.data) < fimSemana);
-$('#semana-lista').innerHTML = (semana.length ? semana : proximos.slice(0, 3)).slice(0, 5).map((e) => {
-  const d = data(e.data), j = jogo[e.jogo], s = statusVagas(e);
-  return `<li class="sem-item" ${cor(j)}>
-    <time datetime="${esc(e.data)}"><b>${diaCurto(d)}</b> ${hora(d)}</time>
-    <span class="sem-txt"><span>${esc(e.titulo)}</span><small class="st-${s.classe}">${esc(s.rotulo)}</small></span>
-  </li>`;
-}).join('') || '<li>Nenhum evento marcado.</li>';
+const dest = proximos.find((e) => e.destaque) ?? proximos[0];
+if (dest) {
+  const d = data(dest.data), s = statusVagas(dest);
+  $('#destaque').innerHTML = `
+    <p class="destaque-rotulo">Evento em destaque</p>
+    <h2>${esc(dest.titulo)}</h2>
+    <p class="destaque-quando"><time datetime="${esc(dest.data)}">${diaCurto(d)}, ${ddmm(d)} às ${hora(d)}</time> · ${esc(dest.formato)} · ${brl(dest.preco)}</p>
+    ${dest.descricao ? `<p class="destaque-desc">${esc(dest.descricao)}</p>` : ''}
+    <div class="destaque-pe">
+      ${imagem(dest.imagem, dest.titulo, 'destaque-img', 'arte do evento')}
+      <div>
+        <p class="st-${s.classe}">${esc(s.rotulo)}</p>
+        <a class="btn" href="${esc(dest.url)}" aria-label="Inscrever-se: ${esc(dest.titulo)}">Inscrever-se</a>
+      </div>
+    </div>`;
+} else $('#destaque').remove();
 
 // ---------- Agenda ----------
 function renderAgenda(filtro = 'todos') {
@@ -92,37 +116,32 @@ function renderAgenda(filtro = 'todos') {
 renderAgenda();
 chips('agenda', renderAgenda);
 
-// ---------- Atalhos por jogo ----------
-$('#jogos-lista').innerHTML = D.jogos.filter((j) => j.id !== 'outros').map((j) => `
+// ---------- Atalhos por jogo (+ boardgames) ----------
+const bg = D.outros.find((o) => o.id === 'boardgames');
+const atalhos = [...D.jogos.filter((j) => j.id !== 'outros'),
+  ...(bg ? [{ ...jogo.outros, id: 'atalho-boardgames', nome: bg.nome, url: bg.url, imagem: bg.imagem }] : [])];
+$('#jogos-lista').innerHTML = atalhos.map((j) => `
   <li class="jogo" ${cor(j)} id="${esc(j.id)}">
-    <h3><a href="${esc(j.url)}">${esc(j.nome)}</a></h3>
-    <ul>
-      <li><a href="${esc(j.url)}">Cartas avulsas</a></li>
-      <li><a href="${esc(j.url)}">Selados</a></li>
-      <li><a href="#agenda">Torneios</a></li>
-    </ul>
+    ${imagem(j.imagem, '', 'jogo-img', 'arte do jogo')}
+    <a href="${esc(j.url)}">${esc(j.nome)}</a>
   </li>`).join('');
 
-// ---------- Lançamentos por jogo ----------
+// ---------- Lançamentos e pré-vendas ----------
 const porData = (a, b) => (a.status === b.status ? data(a.data) - data(b.data) : a.status === 'pre-venda' ? -1 : 1);
-$('#lanc-grupos').innerHTML = D.jogos.map((j) => {
-  const itens = D.lancamentos.filter((l) => l.jogo === j.id).sort(porData);
-  if (!itens.length) return '';
-  return `<article class="lanc-grupo" ${cor(j)}>
-    <h3>${esc(j.nome)}</h3>
-    <ul>${itens.map((l) => {
-      const d = ddmm(data(l.data));
-      const quando = l.status === 'pre-venda' ? `Pré-venda · chega ${d}` : `Lançado em ${d}`;
-      return `<li class="lanc">
-        ${imagem(l.imagem, l.nome, 'lanc-img')}
-        <div class="lanc-txt">
-          <a href="${esc(l.url)}">${esc(l.nome)}</a>
-          <span class="selos"><span class="selo ${l.status === 'pre-venda' ? 'selo-pre' : ''}">${quando}</span>${l.ultimas ? '<span class="selo selo-alerta">Últimas unidades</span>' : ''}</span>
-        </div>
+$('#lanc-lista').innerHTML = [...D.lancamentos].sort(porData).slice(0, 6).map((l) => {
+  const j = jogo[l.jogo], d = ddmm(data(l.data)), pre = l.status === 'pre-venda';
+  return `<li class="produto">
+    ${imagem(l.imagem, l.nome, 'produto-img')}
+    <div class="produto-txt">
+      <span class="selos">${tag(j)}${pre ? '<span class="selo selo-pre">Pré-venda</span>' : ''}${l.ultimas ? '<span class="selo selo-alerta">Últimas unidades</span>' : ''}</span>
+      <h3><a href="${esc(l.url)}">${esc(l.nome)}</a></h3>
+      <p class="produto-data">${pre ? `Chega em ${d}` : `Lançado em ${d}`}</p>
+      <div class="produto-pe">
         <p class="preco">${brl(l.preco)}</p>
-      </li>`;
-    }).join('')}</ul>
-  </article>`;
+        ${botaoAdd(l.nome, pre ? 'Reservar' : 'Adicionar')}
+      </div>
+    </div>
+  </li>`;
 }).join('');
 
 // ---------- Cartas em destaque ----------
@@ -138,21 +157,22 @@ function renderCartas() {
     const j = jogo[c.jogo];
     const nova = data(c.entrada) >= semanaAtras;
     return `<li class="carta" ${cor(j)}>
-      <div class="carta-img-box">${imagem(c.imagem, `${c.nome} – ${c.edicao}`, 'carta-img')}${nova ? '<span class="nova">Nova</span>' : ''}</div>
+      <div class="carta-img-box">${imagem(c.imagem, `${c.nome} – ${c.edicao}`, 'carta-img', 'imagem da carta')}${nova ? '<span class="nova">Nova</span>' : ''}</div>
       <div class="carta-txt">
-        ${tag(j)}
-        <h3><a href="${esc(c.url)}">${esc(c.nome)}</a></h3>
-        <p class="carta-ed">${esc(c.edicao)} · ${esc(c.numero)}</p>
         <ul class="atributos">
+          <li class="tag" ${cor(j)}>${esc(j.nome)}</li>
           <li><abbr title="${esc(CONDICAO[c.condicao] ?? c.condicao)}">${esc(c.condicao)}</abbr></li>
           <li><abbr title="${esc(IDIOMA[c.idioma] ?? c.idioma)}">${esc(c.idioma)}</abbr></li>
-          ${c.foil ? '<li>Foil</li>' : ''}
-          <li class="raridade">${esc(c.raridade)}</li>
+          ${c.foil ? '<li class="foil">Foil</li>' : ''}
         </ul>
+        <h3><a href="${esc(c.url)}">${esc(c.nome)}</a></h3>
+        <p class="carta-ed">${esc(c.edicao)} · ${esc(c.numero)}</p>
+        <p class="carta-ed raridade">${esc(c.raridade)}</p>
         <div class="carta-pe">
           <p class="preco">${brl(c.preco)}</p>
           <p class="estoque">${c.quantidade === 1 ? 'Última unidade' : `${c.quantidade} em estoque`}</p>
         </div>
+        ${botaoAdd(c.nome)}
       </div>
     </li>`;
   }).join('') || '<li class="vazio">Nenhuma carta com esses filtros.</li>';
@@ -172,10 +192,30 @@ $('#cartas-mais').addEventListener('click', () => {
 // ---------- Outros produtos ----------
 $('#outros-lista').innerHTML = D.outros.map((o) => `
   <li class="outro">
-    ${imagem(o.imagem, o.nome, 'outro-img')}
-    <a href="${esc(o.url)}">${esc(o.nome)}</a>
-    <p>${esc(o.descricao)}</p>
+    ${imagem(o.imagem, '', 'outro-img')}
+    <div><a href="${esc(o.url)}">${esc(o.nome)}</a><p>${esc(o.descricao)}</p></div>
   </li>`).join('');
+
+// ---------- Faixas que rolam de lado: setas só quando há o que rolar ----------
+document.querySelectorAll('.trilho').forEach((t) => {
+  const lista = t.querySelector('.rolagem');
+  const nome = t.closest('section').querySelector('h2').textContent;
+  const seta = (dir, rotulo) => {
+    const b = Object.assign(document.createElement('button'), { type: 'button', className: `seta seta-${dir}`, innerHTML: dir === 'ant' ? '‹' : '›' });
+    b.setAttribute('aria-label', `${rotulo}: ${nome}`);
+    b.addEventListener('click', () => lista.scrollBy({ left: (dir === 'ant' ? -1 : 1) * lista.clientWidth * 0.8, behavior: 'smooth' }));
+    t.append(b);
+    return b;
+  };
+  const ant = seta('ant', 'Anterior'), prox = seta('prox', 'Próximo');
+  const atualizar = () => {
+    ant.hidden = lista.scrollLeft < 4;
+    prox.hidden = lista.scrollLeft + lista.clientWidth >= lista.scrollWidth - 4;
+  };
+  lista.addEventListener('scroll', atualizar, { passive: true });
+  addEventListener('resize', atualizar);
+  atualizar();
+});
 
 // ---------- Busca com autocomplete (combobox ARIA) ----------
 const input = $('#busca'), caixa = $('#busca-lista');

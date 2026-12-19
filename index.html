@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ilusões Industriais – cartas, torneios e geek em Porto Alegre</title>
-  <meta name="description" content="Loja geek em Porto Alegre: cartas avulsas e selados de Pokémon, Magic, Yu-Gi-Oh! e Lorcana, torneios semanais, buylist, mangás, figures e boardgames.">
-  <meta name="theme-color" content="#C8102E">
+  <meta name="description" content="Loja geek em Porto Alegre: cartas avulsas e selados de Pokémon, Magic, Yu-Gi-Oh! e Lorcana, torneios, buylist, acessórios, boardgames e Funko Pops.">
+  <meta name="theme-color" content="#B00E28">
+  <link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="data/home.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script type="module" src="js/main.js"></script>
@@ -13,16 +14,14 @@
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- 1. Topo enxuto: endereço e horário, busca em destaque, menu sem duplicados -->
-  <aside class="infobar" aria-label="Endereço e horário">
-    <div class="container infobar-in">
-      <a class="infobar-end" data-loja="mapa" href="#">
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
-        <span data-loja="endereco"></span>
-      </a>
-      <span class="infobar-status" id="status-loja"></span>
-      <a class="infobar-zap" data-loja="whatsapp" href="#">WhatsApp</a>
-    </div>
+  <!-- 1. Topo: avisos, endereço e horário, busca em destaque -->
+  <aside class="infobar" aria-label="Contato e horário">
+    <ul class="container infobar-in">
+      <li><a data-loja="whatsapp" href="#"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/></svg>WhatsApp <span data-loja="telefone"></span></a></li>
+      <li><a data-loja="mapa" href="#">Retirada na loja: <span data-loja="endereco"></span></a></li>
+      <li id="status-loja" class="status-loja"></li>
+      <li class="so-desktop">Frete para todo o Brasil</li>
+    </ul>
   </aside>
 
   <header class="topo">
@@ -34,57 +33,66 @@
 
       <form class="busca" role="search" action="#" autocomplete="off">
         <label class="sr" for="busca">Buscar cartas e produtos</label>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
         <input id="busca" type="search" placeholder="Buscar carta, edição ou produto"
                role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="busca-lista">
-        <button type="submit" aria-label="Buscar">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
-        </button>
         <ul id="busca-lista" class="busca-lista" role="listbox" aria-label="Sugestões" hidden></ul>
       </form>
 
       <nav class="acoes" aria-label="Conta">
-        <a href="#" class="acao"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm-8 9a8 8 0 0 1 16 0"/></svg><span>Entrar</span></a>
-        <a href="#" class="acao"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2M9 20.5h.01M17 20.5h.01"/></svg><span>Carrinho</span></a>
+        <a href="#" class="acao"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm-8 9a8 8 0 0 1 16 0"/></svg><span>Minha conta</span></a>
+        <a href="#" class="acao"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2M9 20.5h.01M17 20.5h.01"/></svg><span>Carrinho</span><b id="carrinho-qtd" class="qtd" hidden></b></a>
+        <a href="#" class="acao so-tablet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><span>Favoritos</span></a>
       </nav>
     </div>
-  </header>
 
-  <nav class="menu" aria-label="Principal">
-    <ul class="container menu-in">
-      <li><a href="#pokemon">Pokémon</a></li>
-      <li><a href="#magic">Magic</a></li>
-      <li><a href="#yugioh">Yu-Gi-Oh!</a></li>
-      <li><a href="#lorcana">Lorcana</a></li>
-      <li><a href="#outros">Mangás</a></li>
-      <li><a href="#outros">Figures</a></li>
-      <li><a href="#outros">Boardgames</a></li>
-      <li><a href="#outros">Funko Pops</a></li>
-      <li class="menu-destaque"><a href="#agenda">Torneios</a></li>
-      <li class="menu-destaque"><a href="#buylist">Vender cartas</a></li>
-    </ul>
-  </nav>
+    <nav class="menu" aria-label="Principal">
+      <ul class="container menu-in">
+        <li><a href="#pokemon" style="--c:#F2B705">Pokémon</a></li>
+        <li><a href="#magic" style="--c:#E8590C">Magic: The Gathering</a></li>
+        <li><a href="#yugioh" style="--c:#8B5CF6">Yu-Gi-Oh!</a></li>
+        <li><a href="#lorcana" style="--c:#3B82F6">Lorcana</a></li>
+        <li><a href="#outros" style="--c:#22C55E">Boardgames</a></li>
+        <li><a href="#outros" style="--c:#22C55E">Acessórios</a></li>
+        <li class="menu-destaque"><a href="#agenda">Torneios</a></li>
+        <li class="menu-destaque"><a href="#buylist">Venda suas cartas</a></li>
+      </ul>
+    </nav>
+  </header>
 
   <main id="conteudo">
     <noscript><p class="container aviso">Ative o JavaScript para ver a agenda, os lançamentos e as cartas.</p></noscript>
 
-    <!-- 2. Hero curto: atalhos por intenção + agenda da semana -->
-    <section class="hero">
-      <div class="container hero-in">
-        <div class="hero-txt">
-          <h1>Cartas, torneios e mesa livre no centro de Porto Alegre</h1>
-          <p>Pokémon, Magic, Yu-Gi-Oh! e Lorcana: compre, venda e jogue na loja.</p>
-          <ul class="intencoes">
-            <li><a href="#agenda"><strong>Jogar</strong><span>Torneios e partidas livres</span></a></li>
-            <li><a href="#cartas"><strong>Comprar cartas</strong><span>Avulsas e seladas</span></a></li>
-            <li><a href="#buylist"><strong>Vender cartas</strong><span>Buylist em dinheiro ou crédito</span></a></li>
-            <li><a href="#outros"><strong>Presentear</strong><span>Mangás, figures e jogos</span></a></li>
-          </ul>
+    <!-- 2. Hero: chamada + evento em destaque + atalhos por intenção -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-arte" aria-hidden="true"><span>arte do hero</span></div>
+      <div class="container">
+        <div class="hero-in">
+          <div class="hero-txt">
+            <h1 id="hero-titulo">O maior ponto de encontro de TCG no centro de Porto Alegre</h1>
+            <p>Cartas, torneios toda semana, mesas livres e comunidade.</p>
+            <div class="hero-botoes">
+              <a class="btn" href="#agenda">Ver agenda de torneios</a>
+              <a class="btn btn-sec" href="#cartas">Comprar cartas</a>
+            </div>
+          </div>
+          <article id="destaque" class="destaque" aria-label="Evento em destaque"></article>
         </div>
-        <aside class="semana" aria-labelledby="semana-titulo">
-          <h2 id="semana-titulo">Esta semana na loja</h2>
-          <ol id="semana-lista" class="semana-lista"></ol>
-          <a class="link-seta" href="#agenda">Agenda completa</a>
-        </aside>
+
+        <ul class="intencoes">
+          <li><a href="#agenda">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/></svg>
+            <span><strong>Jogar na loja</strong><small>Torneios e mesas livres</small></span></a></li>
+          <li><a href="#cartas">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="7" y="3" width="12" height="17" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h9"/></svg>
+            <span><strong>Comprar cartas avulsas</strong><small>Com edição, condição e idioma</small></span></a></li>
+          <li><a href="#buylist">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg>
+            <span><strong>Vender suas cartas</strong><small>Dinheiro ou crédito na loja</small></span></a></li>
+          <li><a href="#agenda">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            <span><strong>Agenda de eventos</strong><small>Datas, formatos e vagas</small></span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -93,7 +101,7 @@
       <div class="container">
         <div class="secao-topo">
           <h2 id="agenda-titulo">Agenda de eventos</h2>
-          <a class="link-seta" href="#">Ver todos os eventos</a>
+          <a class="link-seta" href="#">Ver todos os torneios</a>
         </div>
         <div class="chips" role="group" aria-label="Filtrar eventos por jogo" data-filtro="agenda"></div>
         <ol id="agenda-lista" class="agenda-lista" aria-live="polite"></ol>
@@ -101,30 +109,34 @@
     </section>
 
     <!-- 4. Atalhos por jogo -->
-    <section class="secao secao-cinza" aria-labelledby="jogos-titulo">
+    <section class="secao" aria-labelledby="jogos-titulo">
       <div class="container">
-        <h2 id="jogos-titulo">Navegue por jogo</h2>
-        <ul id="jogos-lista" class="jogos"></ul>
+        <div class="secao-topo">
+          <h2 id="jogos-titulo">Navegue por jogo</h2>
+        </div>
+        <div class="trilho">
+          <ul id="jogos-lista" class="jogos rolagem"></ul>
+        </div>
       </div>
     </section>
 
-    <!-- 5. Lançamentos e pré-vendas por jogo -->
+    <!-- 5. Lançamentos e pré-vendas -->
     <section id="lancamentos" class="secao" aria-labelledby="lanc-titulo">
       <div class="container">
         <div class="secao-topo">
           <h2 id="lanc-titulo">Lançamentos e pré-vendas</h2>
           <a class="link-seta" href="#">Ver todos</a>
         </div>
-        <div id="lanc-grupos" class="lanc-grupos"></div>
+        <ul id="lanc-lista" class="produtos"></ul>
       </div>
     </section>
 
     <!-- 6. Cartas em destaque com filtros -->
-    <section id="cartas" class="secao secao-cinza" aria-labelledby="cartas-titulo">
+    <section id="cartas" class="secao" aria-labelledby="cartas-titulo">
       <div class="container">
         <div class="secao-topo">
           <h2 id="cartas-titulo">Cartas em destaque</h2>
-          <a class="link-seta" href="#">Todo o estoque</a>
+          <a class="link-seta" href="#">Ir ao catálogo</a>
         </div>
         <div class="filtros">
           <div class="chips" role="group" aria-label="Filtrar cartas por jogo" data-filtro="cartas"></div>
@@ -152,80 +164,86 @@
       </div>
     </section>
 
-    <!-- 7. Buylist e outros produtos -->
-    <section class="secao" aria-label="Buylist e outros produtos">
-      <div class="container duas-col">
+    <!-- 7. Buylist -->
+    <section class="secao" aria-labelledby="buylist-titulo">
+      <div class="container">
         <div id="buylist" class="buylist">
-          <h2>Venda suas cartas</h2>
-          <p>A buylist é a lista de cartas que a loja compra. Pokémon, Magic, Yu-Gi-Oh! e Lorcana.</p>
+          <div class="buylist-txt">
+            <h2 id="buylist-titulo">Venda suas cartas para a Ilusões</h2>
+            <p>A buylist é a lista de cartas que compramos, com o preço de hoje. Pokémon, Magic, Yu-Gi-Oh! e Lorcana.</p>
+            <a class="btn btn-claro" href="#">Ver cotação e enviar lista</a>
+          </div>
           <ol class="passos">
-            <li><strong>Consulte a lista</strong> com os preços que pagamos hoje.</li>
-            <li><strong>Traga as cartas</strong> à loja para avaliação, sem agendamento.</li>
-            <li><strong>Receba</strong> em dinheiro ou em crédito na loja (o crédito vale mais).</li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><strong>Consulte a lista</strong><small>Veja quanto pagamos por carta</small></li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="7" y="3" width="12" height="17" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h9"/></svg><strong>Separe as cartas</strong><small>Envie a lista pelo site</small></li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9h18v11H3zM9 20v-6h6v6"/></svg><strong>Traga à loja</strong><small>Avaliação na hora, sem agendar</small></li>
+            <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg><strong>Receba</strong><small>Dinheiro ou crédito (vale mais)</small></li>
           </ol>
-          <a class="btn" href="#">Ver a buylist</a>
         </div>
+      </div>
+    </section>
 
-        <div id="outros" class="outros">
-          <h2>Além das cartas</h2>
-          <ul id="outros-lista" class="outros-lista"></ul>
+    <!-- 7b. Outros produtos -->
+    <section id="outros" class="secao" aria-labelledby="outros-titulo">
+      <div class="container">
+        <div class="secao-topo">
+          <h2 id="outros-titulo">Além das cartas &amp; acessórios</h2>
+        </div>
+        <div class="trilho">
+          <ul id="outros-lista" class="outros rolagem"></ul>
         </div>
       </div>
     </section>
 
     <section class="secao servicos" aria-label="Como funciona">
       <ul class="container servicos-in">
-        <li>
-          <h3>Retire na loja</h3>
-          <p>Compre pelo site e retire no balcão, sem frete. Avisamos pelo WhatsApp quando estiver separado.</p>
-        </li>
-        <li>
-          <h3>Espaço de jogo</h3>
-          <p>Mesas livres nos horários da loja para jogar com a comunidade, mesmo sem torneio.</p>
-        </li>
-        <li>
-          <h3>Comunidade</h3>
-          <p>Resultados, listas e avisos de torneio:
-            <a data-loja="instagram" href="#">Instagram</a>,
-            <a data-loja="discord" href="#">Discord</a> e
-            <a data-loja="whatsapp" href="#">WhatsApp</a>.</p>
-        </li>
+        <li><h3>Retire na loja</h3><p>Compre pelo site e retire no balcão, sem frete. Avisamos pelo WhatsApp quando estiver separado.</p></li>
+        <li><h3>Espaço de jogo</h3><p>Mesas livres nos horários da loja para jogar com a comunidade, mesmo sem torneio.</p></li>
+        <li><h3>Comunidade</h3><p>Resultados, listas e avisos de torneio no Instagram, no Discord e no WhatsApp.</p></li>
       </ul>
     </section>
   </main>
 
-  <!-- 8. Rodapé com contato e mapa -->
+  <!-- 8. Rodapé com contato, horário e como chegar -->
   <footer class="rodape">
     <div class="container rodape-in">
+      <div class="rodape-marca">
+        <span class="logo-ph" aria-hidden="true">logo</span>
+        <p class="logo-nome">Ilusões<br>Industriais</p>
+        <p>Cartas, torneios e cultura geek no centro de Porto Alegre.</p>
+      </div>
+      <nav aria-labelledby="rod-atend">
+        <h2 id="rod-atend">Atendimento</h2>
+        <ul>
+          <li><a href="#">Como comprar</a></li>
+          <li><a href="#">Retirada e entrega</a></li>
+          <li><a href="#">Trocas e devoluções</a></li>
+          <li><a href="#">Privacidade e cookies</a></li>
+        </ul>
+      </nav>
       <div>
-        <p class="rodape-marca">Ilusões Industriais</p>
+        <h2>Contato</h2>
         <address>
-          <span data-loja="endereco"></span><br>
-          <span data-loja="cidade"></span><br>
-          <a data-loja="telefone" href="#"></a><br>
+          <a data-loja="mapa" href="#"><span data-loja="endereco"></span>, <span data-loja="cidade"></span> <span class="link-seta">Como chegar</span></a>
+          <a data-loja="telefone" href="#"></a>
           <a data-loja="email" href="#"></a>
         </address>
       </div>
       <div>
-        <h2>Horário</h2>
+        <h2>Horário de funcionamento</h2>
         <table class="horarios"><tbody id="horarios"></tbody></table>
-      </div>
-      <div>
-        <h2>Como chegar</h2>
-        <a class="mapa-ph" data-loja="mapa" href="#">
-          <span>Mapa</span>
-          <span class="link-seta">Abrir no Google Maps</span>
-        </a>
-      </div>
-      <nav aria-label="Rodapé">
-        <h2>Loja</h2>
-        <ul>
-          <li><a href="#agenda">Torneios</a></li>
-          <li><a href="#buylist">Buylist</a></li>
-          <li><a href="#">Política de trocas</a></li>
-          <li><a href="#">Privacidade e cookies</a></li>
+        <ul class="redes">
+          <li><a data-loja="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a data-loja="whatsapp" href="#" aria-label="WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/></svg></a></li>
+          <li><a data-loja="discord" href="#" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7.5a14 14 0 0 1 10 0M7 16.5a14 14 0 0 0 10 0M6 7.5C4 11 3.6 14 4 17.5c1.5 1.1 3 1.7 4.5 2l1-2M18 7.5c2 3.5 2.4 6.5 2 10-1.5 1.1-3 1.7-4.5 2l-1-2M9.5 13h.01M14.5 13h.01"/></svg></a></li>
         </ul>
-      </nav>
+      </div>
+    </div>
+    <div class="container rodape-pe">
+      <p>© Ilusões Industriais · CNPJ 00.000.000/0001-00</p>
+      <ul class="pagamentos" aria-label="Formas de pagamento">
+        <li>Pix</li><li>Visa</li><li>Mastercard</li><li>Elo</li><li>Boleto</li>
+      </ul>
     </div>
   </footer>
 </body>
