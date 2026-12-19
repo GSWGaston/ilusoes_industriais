@@ -111,3 +111,12 @@ export function filtrarTabuleiro(jogos, f = {}) {
     .filter((j) => !t || normal(`${j.nome} ${j.editora}`).includes(t))
     .sort(ORDENS[f.ordem ?? 'az']);
 }
+
+// ---------- Buylist ----------
+// Oferta de compra: % do preço de venda em dinheiro; crédito na loja vale +15%.
+// shortcut: percentual fixo de exemplo, trocar pela tabela real da loja (por jogo/raridade) quando existir.
+export const BUYLIST = { dinheiro: 0.5, bonusCredito: 0.15 };
+export function oferta(preco) {
+  const dinheiro = Math.round(preco * BUYLIST.dinheiro * 100) / 100;
+  return { dinheiro, credito: Math.round(dinheiro * (1 + BUYLIST.bonusCredito) * 100) / 100 };
+}

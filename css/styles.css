@@ -692,3 +692,58 @@ body:has(.pagina-carrinho) .mini { display: none !important; }
 .tr-mes { margin-top: 1.8rem; }
 .tr-mes h2 { font-size: 1.5rem; margin-bottom: .8rem; }
 .bg-lanc { font-size: .85rem; font-weight: 600; color: var(--ouro); margin: .2rem 0; }
+
+/* ---------- Venda suas cartas (buylist) ---------- */
+.pagina-venda { padding-block: 1.5rem 3rem; }
+.pagina-venda h1 { font-family: var(--titulo); font-size: clamp(2rem, 1.5rem + 2vw, 2.8rem); line-height: 1.05; margin-bottom: .5rem; }
+.venda-passos { margin: 1.2rem 0 2rem; padding: 1.2rem; background: var(--superficie); border: 1px solid var(--borda); border-radius: 12px; }
+.venda-passos h2 { font-size: 1.3rem; margin-bottom: .9rem; }
+.venda-passos ol { list-style: none; counter-reset: p; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.venda-passos li { counter-increment: p; display: grid; grid-template-columns: 2.4rem 1fr; column-gap: .7rem; }
+.venda-passos li::before { content: counter(p) "."; grid-row: span 2; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: #3A2A12; color: var(--ouro); font-weight: 800; }
+.venda-passos small { color: var(--texto2); }
+.venda-grade { display: grid; gap: 1.5rem; align-items: start; }
+.venda-grade > * { min-width: 0; }
+.venda-filtros { display: grid; gap: .7rem; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); padding: 1rem; background: var(--superficie); border: 1px solid var(--borda); border-radius: 12px; }
+.venda-filtros label { display: grid; gap: .3rem; font-size: .85rem; color: var(--texto2); }
+.venda-filtros .campo-busca { grid-column: 1 / -1; }
+.venda-filtros input, .venda-filtros select { min-height: 44px; padding: .5rem .7rem; border-radius: 8px; border: 1px solid var(--borda); background: var(--fundo); color: var(--texto); font: inherit; }
+.venda-sub { font-size: 1.3rem; margin: 1.5rem 0 .8rem; display: flex; align-items: center; gap: .6rem; }
+.venda-lista { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: .7rem; }
+.venda-carta { display: grid; grid-template-columns: 64px 1fr; gap: .9rem; padding: .9rem; background: var(--superficie); border: 1px solid var(--borda); border-radius: 12px; }
+.venda-img { width: 64px; aspect-ratio: 63 / 88; object-fit: cover; border-radius: 4px; display: grid; place-items: center; background: var(--superficie2); font-size: .6rem; color: var(--texto2); text-align: center; }
+.venda-info h3 { font-size: 1rem; }
+.venda-info h3 small { color: var(--texto2); font-weight: 500; }
+.venda-det { color: var(--texto2); font-size: .82rem; margin: .2rem 0 .5rem; }
+.venda-precos { display: flex; gap: 1.5rem; margin: 0; }
+.venda-precos dt { font-size: .75rem; color: var(--texto2); }
+.venda-precos dd { margin: 0; color: var(--ouro); font-weight: 800; font-size: 1.05rem; }
+.venda-precos small { font-weight: 600; font-size: .75rem; }
+.venda-acao { grid-column: 1 / -1; display: flex; gap: .6rem; align-items: center; justify-content: flex-end; }
+.venda-acao input { width: 4.2rem; min-height: 44px; text-align: center; border-radius: 8px; border: 1px solid var(--borda); background: var(--fundo); color: var(--texto); font: inherit; }
+.venda-resumo h2 { font-size: 1.35rem; margin-bottom: .8rem; }
+.venda-itens { list-style: none; margin: 0 0 1rem; padding: 0; }
+.venda-itens li { display: flex; justify-content: space-between; gap: .6rem; padding: .7rem 0; border-bottom: 1px solid #5A1A25; }
+.venda-itens li div { display: grid; gap: .15rem; }
+.venda-itens small { color: var(--texto2); font-size: .8rem; }
+.venda-itens .vazio { color: var(--texto2); }
+.venda-pag { border: 0; padding: 0; margin: 0 0 1rem; display: grid; gap: .5rem; }
+.venda-pag legend { font-weight: 700; margin-bottom: .4rem; }
+.venda-pag b { margin-left: auto; }
+.venda-pag .radio { display: flex; gap: .5rem; align-items: center; }
+.venda-pag .radio small { color: var(--ouro); }
+.venda-total-linha { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #5A1A25; padding-top: .9rem; font-weight: 700; }
+.venda-total-linha strong { font-size: 1.5rem; }
+.venda-resumo .btn { width: 100%; margin-top: .8rem; }
+.venda-msg { color: var(--ok); font-size: .9rem; margin: .6rem 0 0; }
+.venda-msg:empty { display: none; }
+.venda-nota { color: var(--texto2); font-size: .8rem; text-align: center; margin-top: .7rem; }
+@media (min-width: 720px) {
+  .venda-carta { grid-template-columns: 72px 1fr auto; align-items: center; }
+  .venda-img { width: 72px; }
+  .venda-acao { grid-column: auto; flex-direction: column; align-items: stretch; }
+}
+@media (min-width: 1100px) {
+  .venda-grade { grid-template-columns: minmax(0, 1fr) 380px; }
+  .venda-resumo { position: sticky; top: 7.5rem; }
+}

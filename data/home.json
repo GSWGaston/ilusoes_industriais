@@ -1076,7 +1076,7 @@
             },
             {
               "nome": "Venda suas cartas",
-              "url": "./#buylist"
+              "url": "venda.html"
             }
           ]
         }
@@ -1096,7 +1096,7 @@
     },
     {
       "imagem": "img/banners/buylist.svg",
-      "url": "./#buylist",
+      "url": "venda.html",
       "alt": "Venda suas cartas: avaliamos na hora, receba em dinheiro ou crédito na loja. Pokémon, Magic, Yu-Gi-Oh! e Lorcana. Como funciona."
     }
   ]

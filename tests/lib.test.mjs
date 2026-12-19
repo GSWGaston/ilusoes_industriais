@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, paginas, data, adicionar, mudarQtd, totais, filtrarTabuleiro } from '../js/lib.js';
+import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, paginas, data, adicionar, mudarQtd, totais, filtrarTabuleiro, oferta } from '../js/lib.js';
 
 const dados = JSON.parse(readFileSync(new URL('../data/home.json', import.meta.url)));
 const { horarios } = dados.loja;
@@ -81,4 +81,9 @@ test('boardgames: jogadores, categoria, busca, estoque e ordem', () => {
   assert.deepEqual(filtrarTabuleiro(j, { busca: 'galapagos', estoque: true }).map((x) => x.nome), ['Azul']);
   assert.deepEqual(filtrarTabuleiro(j, { ordem: 'menor' }).map((x) => x.nome), ['Dixit', 'Azul', 'Catan']);
   assert.equal(filtrarTabuleiro(j, { categoria: 'Party' }).length, 1);
+});
+
+test('oferta da buylist: metade em dinheiro, +15% em crédito', () => {
+  assert.deepEqual(oferta(100), { dinheiro: 50, credito: 57.5 });
+  assert.deepEqual(oferta(887.9), { dinheiro: 443.95, credito: 510.54 });
 });

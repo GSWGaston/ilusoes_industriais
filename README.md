@@ -32,6 +32,7 @@ node --test
 | `acessorios.html` | Mesmo molde: abas Sleeves e Dragon Shield (ambas com a caixa "Mini (Yu-Gi-Oh!, Vanguard)", itens com `"mini": true`), Deck boxes, Fichários e pastas, Dados e marcadores, Playmats; filtro por marca. Os links do menu Acessórios abrem já na aba (`?categoria=…`). Dados em `data/acessorios.json` |
 | `torneios.html` | Agenda completa (link "Ver todos os torneios" e menu Loja): eventos de `data/home.json` agrupados por mês, filtro por jogo (`?jogo=magic`) e "Só com vagas abertas". O card é o mesmo da home, em `js/eventos.js` |
 | `prevendas.html` | Mesmo molde das páginas de produtos, abas por jogo. Itens com `lancamento` (data) mostram a data, "Reservas: N" e o botão Reservar. Dados em `data/prevendas.json` |
+| `venda.html` | Venda suas cartas (buylist): busca nas cartas de `data/estoque.json` por jogo, edição, idioma e estado; mostra a oferta em dinheiro (50% do preço de venda) e em crédito (+15%), regra em `oferta()` de `js/lib.js`. A lista fica no navegador (`localStorage` `vendaLista`); o envio é só demonstração |
 | `carrinho.html` | Carrinho: itens com quantidade (limitada ao estoque), opção de sleeve, frete, cupom e resumo do pedido |
 | `js/carrinho.js` | Monta a página do carrinho. Os itens ficam guardados no navegador (`localStorage`); o resumo que abre no ícone do carrinho vem de `js/comum.js` |
 | `js/estoque.js` | Monta a página de estoque. O estado dos filtros fica no endereço (`?jogo=magic&colecao=...`) |
