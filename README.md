@@ -30,6 +30,7 @@ node --test
 | `boardgames.html` | Jogos de tabuleiro: abas por categoria, filtros (quantos vão jogar, editora, estoque), paginação. Dados em `data/boardgames.json`, montada por `js/produtos.js` |
 | `funko.html`, `mangas.html`, `figures.html` | Mesmo molde do boardgames (sem o filtro de jogadores). Dados em `data/funko.json`, `data/mangas.json`, `data/figures.json`; o `<main>` diz qual arquivo e os textos (`data-dados`, `data-um`, `data-varios`, `data-foto`, `data-todas`). Cada item: `categoria` (vira aba), `editora` (coleção/editora/fabricante), `detalhes` (linha curta), `imagem` (foto) |
 | `acessorios.html` | Mesmo molde: abas Sleeves e Dragon Shield (ambas com a caixa "Mini (Yu-Gi-Oh!, Vanguard)", itens com `"mini": true`), Deck boxes, Fichários e pastas, Dados e marcadores, Playmats; filtro por marca. Os links do menu Acessórios abrem já na aba (`?categoria=…`). Dados em `data/acessorios.json` |
+| `torneios.html` | Agenda completa (link "Ver todos os torneios" e menu Loja): eventos de `data/home.json` agrupados por mês, filtro por jogo (`?jogo=magic`) e "Só com vagas abertas". O card é o mesmo da home, em `js/eventos.js` |
 | `carrinho.html` | Carrinho: itens com quantidade (limitada ao estoque), opção de sleeve, frete, cupom e resumo do pedido |
 | `js/carrinho.js` | Monta a página do carrinho. Os itens ficam guardados no navegador (`localStorage`); o resumo que abre no ícone do carrinho vem de `js/comum.js` |
 | `js/estoque.js` | Monta a página de estoque. O estado dos filtros fica no endereço (`?jogo=magic&colecao=...`) |

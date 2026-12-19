@@ -685,3 +685,9 @@ body:has(.pagina-carrinho) .mini { display: none !important; }
 .bg .btn { width: 100%; }
 @media (min-width: 640px) { .bg-grade { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 960px) { .bg-grade { grid-template-columns: repeat(5, 1fr); } }
+
+/* ---------- Torneios ---------- */
+.pagina-torneios { padding-block: 1.5rem 3rem; }
+.tr-vagas { display: inline-flex; margin: .2rem 0 .5rem; }
+.tr-mes { margin-top: 1.8rem; }
+.tr-mes h2 { font-size: 1.5rem; margin-bottom: .8rem; }

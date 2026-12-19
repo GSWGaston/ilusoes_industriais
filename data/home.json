@@ -173,6 +173,18 @@
       "url": "#"
     },
     {
+      "id": "ev14",
+      "tipo": "livre",
+      "jogo": "outros",
+      "titulo": "Partidas livres – mesas abertas",
+      "formato": "Todos os jogos",
+      "data": "2027-01-06T13:00",
+      "preco": 0,
+      "vagasTotal": 0,
+      "vagasRestantes": 0,
+      "url": "#"
+    },
+    {
       "id": "ev7",
       "tipo": "torneio",
       "jogo": "pokemon",
@@ -182,6 +194,18 @@
       "preco": 160,
       "vagasTotal": 40,
       "vagasRestantes": 3,
+      "url": "#"
+    },
+    {
+      "id": "ev12",
+      "tipo": "torneio",
+      "jogo": "magic",
+      "titulo": "Friday Night Magic",
+      "formato": "Modern",
+      "data": "2027-01-09T19:30",
+      "preco": 25,
+      "vagasTotal": 32,
+      "vagasRestantes": 18,
       "url": "#"
     },
     {
@@ -209,6 +233,78 @@
       "destaque": true,
       "descricao": "Torneio oficial de capítulo, com deck próprio. Premiação em boosters e carta promocional para todos os participantes.",
       "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "ev11",
+      "tipo": "torneio",
+      "jogo": "yugioh",
+      "titulo": "Torneio Semanal OTS",
+      "formato": "Advanced",
+      "data": "2027-01-17T15:00",
+      "preco": 25,
+      "vagasTotal": 32,
+      "vagasRestantes": 14,
+      "url": "#"
+    },
+    {
+      "id": "ev13",
+      "tipo": "torneio",
+      "jogo": "magic",
+      "titulo": "Commander Night",
+      "formato": "Commander",
+      "data": "2027-01-20T19:00",
+      "preco": 20,
+      "vagasTotal": 24,
+      "vagasRestantes": 24,
+      "url": "#"
+    },
+    {
+      "id": "ev10",
+      "tipo": "torneio",
+      "jogo": "pokemon",
+      "titulo": "Liga Pokémon – Desafio de Liga",
+      "formato": "Standard",
+      "data": "2027-01-23T14:00",
+      "preco": 30,
+      "vagasTotal": 38,
+      "vagasRestantes": 20,
+      "url": "#"
+    },
+    {
+      "id": "ev15",
+      "tipo": "torneio",
+      "jogo": "lorcana",
+      "titulo": "Lorcana – Torneio da Loja",
+      "formato": "Core Constructed",
+      "data": "2027-01-30T15:00",
+      "preco": 30,
+      "vagasTotal": 24,
+      "vagasRestantes": 24,
+      "url": "#"
+    },
+    {
+      "id": "ev16",
+      "tipo": "torneio",
+      "jogo": "yugioh",
+      "titulo": "Regional Yu-Gi-Oh! – Classificatório",
+      "formato": "Advanced",
+      "data": "2027-02-06T14:00",
+      "preco": 80,
+      "vagasTotal": 64,
+      "vagasRestantes": 40,
+      "url": "#"
+    },
+    {
+      "id": "ev17",
+      "tipo": "torneio",
+      "jogo": "pokemon",
+      "titulo": "Pré-release – Coleção de fevereiro",
+      "formato": "Selado",
+      "data": "2027-02-13T13:00",
+      "preco": 160,
+      "vagasTotal": 40,
+      "vagasRestantes": 40,
       "url": "#"
     }
   ],
@@ -976,7 +1072,7 @@
             },
             {
               "nome": "Torneios e eventos",
-              "url": "./#agenda"
+              "url": "torneios.html"
             },
             {
               "nome": "Venda suas cartas",
