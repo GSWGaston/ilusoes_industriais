@@ -51,8 +51,8 @@ Os textos do JSON passam por escape antes de virar HTML, então dá para ligar u
 
 ## O que é placeholder
 
-- Logo, endereço, telefone, e-mail, WhatsApp, Instagram e Discord são de exemplo.
-- Todas as imagens: logo, arte de fundo do topo (`.hero-arte` no CSS), arte de cada jogo (`imagem` em `jogos`), produtos e cartas.
+- Endereço, telefone, e-mail, WhatsApp, Instagram e Discord são de exemplo.
+- Todas as imagens: arte de fundo do topo (`.hero-arte` no CSS), arte de cada jogo (`imagem` em `jogos`), produtos e cartas.
 - O botão “Adicionar ao carrinho” só conta itens no ícone do carrinho; o carrinho de verdade vem da plataforma da loja.
 - CNPJ e formas de pagamento do rodapé.
 - Todos os links (`#`) para páginas internas, carrinho e conta.
