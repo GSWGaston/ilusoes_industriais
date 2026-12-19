@@ -4,7 +4,8 @@
       "id": "a1",
       "nome": "Shield Central Mini - Roxo",
       "editora": "Central",
-      "categoria": "Sleeves small",
+      "categoria": "Sleeves",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -19,7 +20,8 @@
       "id": "a2",
       "nome": "Just Sleeves Japanese Size - Amarelo",
       "editora": "Gamegenic",
-      "categoria": "Sleeves small",
+      "categoria": "Sleeves",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -34,7 +36,8 @@
       "id": "a3",
       "nome": "Just Sleeves Japanese Size - Azul",
       "editora": "Gamegenic",
-      "categoria": "Sleeves small",
+      "categoria": "Sleeves",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -49,7 +52,8 @@
       "id": "a4",
       "nome": "Prime Japanese Size - Amarelo",
       "editora": "Gamegenic",
-      "categoria": "Sleeves small",
+      "categoria": "Sleeves",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -64,7 +68,8 @@
       "id": "a5",
       "nome": "Prime Japanese Size - Azul",
       "editora": "Gamegenic",
-      "categoria": "Sleeves small",
+      "categoria": "Sleeves",
+      "mini": true,
       "detalhes": [
         "60 unidades",
         "62×89 mm"
@@ -79,7 +84,7 @@
       "id": "a6",
       "nome": "Central Shield Básico",
       "editora": "Central",
-      "categoria": "Sleeves padrão",
+      "categoria": "Sleeves",
       "detalhes": [
         "65 unidades",
         "66×91 mm"
@@ -94,7 +99,7 @@
       "id": "a7",
       "nome": "Central Fit Padrão - Side Loading",
       "editora": "Central",
-      "categoria": "Sleeves padrão",
+      "categoria": "Sleeves",
       "detalhes": [
         "100 unidades",
         "Perfect fit"
@@ -109,7 +114,7 @@
       "id": "a8",
       "nome": "PROTEcards Padrão",
       "editora": "PROTEcards",
-      "categoria": "Sleeves padrão",
+      "categoria": "Sleeves",
       "detalhes": [
         "100 unidades",
         "66×91 mm"
@@ -124,7 +129,7 @@
       "id": "a9",
       "nome": "Shield Central Matte Padrão - Verde",
       "editora": "Central",
-      "categoria": "Sleeves padrão",
+      "categoria": "Sleeves",
       "detalhes": [
         "100 unidades",
         "66×91 mm"
@@ -139,7 +144,7 @@
       "id": "a10",
       "nome": "Shield Central Matte Padrão - Vermelho",
       "editora": "Central",
-      "categoria": "Sleeves padrão",
+      "categoria": "Sleeves",
       "detalhes": [
         "100 unidades",
         "66×91 mm"

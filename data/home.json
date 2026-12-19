@@ -502,7 +502,7 @@
       "nome": "Sleeves",
       "descricao": "Protetores para todos os tamanhos",
       "imagem": "img/outros/sleeves.webp",
-      "url": "acessorios.html?categoria=Sleeves+padr%C3%A3o"
+      "url": "acessorios.html?categoria=Sleeves"
     },
     {
       "id": "playmats",
@@ -893,11 +893,11 @@
           "links": [
             {
               "nome": "Sleeves tamanho small (Yu-Gi-Oh!)",
-              "url": "acessorios.html?categoria=Sleeves+small"
+              "url": "acessorios.html?categoria=Sleeves&mini=1"
             },
             {
               "nome": "Sleeves e protetores (Magic e Pokémon)",
-              "url": "acessorios.html?categoria=Sleeves+padr%C3%A3o"
+              "url": "acessorios.html?categoria=Sleeves"
             },
             {
               "nome": "Dragon Shield standard (Magic e Pokémon)",
