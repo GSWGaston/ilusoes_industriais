@@ -56,21 +56,19 @@
   <main id="conteudo">
     <noscript><p class="container aviso">Ative o JavaScript para ver a agenda, os lançamentos e as cartas.</p></noscript>
 
-    <!-- 2. Hero: chamada + evento em destaque + atalhos por intenção -->
+    <!-- 2. Hero: carrossel de eventos e promoções + atalhos por intenção -->
     <section class="hero" aria-labelledby="hero-titulo">
-      <div class="hero-arte" aria-hidden="true"><span>arte do hero</span></div>
       <div class="container">
-        <div class="hero-in">
-          <div class="hero-txt">
-            <h1 id="hero-titulo">O maior ponto de encontro de TCG no centro de Porto Alegre</h1>
-            <p>Cartas, torneios toda semana, mesas livres e comunidade.</p>
-            <div class="hero-botoes">
-              <a class="btn" href="#agenda">Ver agenda de torneios</a>
-              <a class="btn btn-sec" href="#cartas">Comprar cartas</a>
-            </div>
+        <h1 id="hero-titulo" class="sr">Ilusões Industriais: cartas, torneios e cultura geek no centro de Porto Alegre</h1>
+        <section class="carrossel" aria-roledescription="carrossel" aria-label="Eventos e promoções">
+          <div class="carrossel-trilho" id="carrossel-trilho"></div>
+          <button type="button" class="carrossel-seta ant" aria-label="Banner anterior">‹</button>
+          <button type="button" class="carrossel-seta prox" aria-label="Próximo banner">›</button>
+          <div class="carrossel-ctrl">
+            <button type="button" class="carrossel-pausa" aria-label="Pausar troca automática">❚❚</button>
+            <div class="carrossel-pontos" id="carrossel-pontos"></div>
           </div>
-          <article id="destaque" class="destaque" aria-label="Evento em destaque"></article>
-        </div>
+        </section>
 
         <ul class="intencoes">
           <li><a href="#agenda">

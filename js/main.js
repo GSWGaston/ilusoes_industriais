@@ -1,24 +1,46 @@
 import { brl, data, diaCurto, ddmm, hora, statusVagas, futuros, filtrarCartas } from './lib.js';
 import { $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips, itemDeCarta } from './comum.js';
 
-// ---------- Hero: evento em destaque ----------
 const proximos = futuros(D.eventos, agora);
-const dest = proximos.find((e) => e.destaque) ?? proximos[0];
-if (dest) {
-  const d = data(dest.data), s = statusVagas(dest);
-  $('#destaque').innerHTML = `
-    <p class="destaque-rotulo">Evento em destaque</p>
-    <h2>${esc(dest.titulo)}</h2>
-    <p class="destaque-quando"><time datetime="${esc(dest.data)}">${diaCurto(d)}, ${ddmm(d)} às ${hora(d)}</time> · ${esc(dest.formato)} · ${brl(dest.preco)}</p>
-    ${dest.descricao ? `<p class="destaque-desc">${esc(dest.descricao)}</p>` : ''}
-    <div class="destaque-pe">
-      ${imagem(dest.imagem, dest.titulo, 'destaque-img', 'arte do evento')}
-      <div>
-        <p class="st-${s.classe}">${esc(s.rotulo)}</p>
-        <a class="btn" href="${esc(dest.url)}" aria-label="Inscrever-se: ${esc(dest.titulo)}">Inscrever-se</a>
-      </div>
-    </div>`;
-} else $('#destaque').remove();
+
+// ---------- Hero: carrossel de banners ----------
+const banners = D.banners ?? [];
+const trilho = $('#carrossel-trilho');
+if (banners.length) {
+  trilho.innerHTML = banners.map((b, i) => `
+    <div class="carrossel-slide" role="group" aria-roledescription="banner" aria-label="${i + 1} de ${banners.length}">
+      <a href="${esc(b.url)}">${b.imagem
+        ? `<img src="${esc(b.imagem)}" alt="${esc(b.alt)}" width="1500" height="450"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async">`
+        : `<div class="ph">${esc(b.alt)}</div>`}</a>
+    </div>`).join('');
+  $('#carrossel-pontos').innerHTML = banners.map((_, i) =>
+    `<button type="button" data-ir="${i}" aria-label="Mostrar banner ${i + 1}"></button>`).join('');
+  const slides = [...trilho.children], pontos = [...$('#carrossel-pontos').children];
+  const carrossel = $('.carrossel'), pausa = $('.carrossel-pausa');
+  let atual = 0, pausado = matchMedia('(prefers-reduced-motion: reduce)').matches, parado = false, timer;
+  const ir = (n) => {
+    atual = (n + slides.length) % slides.length;
+    trilho.style.transform = `translateX(${-100 * atual}%)`;
+    slides.forEach((s, i) => { s.inert = i !== atual; s.setAttribute('aria-hidden', i !== atual); });
+    pontos.forEach((p, i) => p.setAttribute('aria-current', i === atual));
+  };
+  // Troca a cada 6 s, menos quando pausado, com o mouse em cima ou com o foco dentro.
+  const tocar = () => { clearInterval(timer); if (!pausado && !parado && slides.length > 1) timer = setInterval(() => ir(atual + 1), 6000); };
+  const marcarPausa = () => {
+    pausa.textContent = pausado ? '▶' : '❚❚';
+    pausa.setAttribute('aria-label', pausado ? 'Retomar troca automática' : 'Pausar troca automática');
+  };
+  pausa.addEventListener('click', () => { pausado = !pausado; marcarPausa(); tocar(); });
+  $('.carrossel-seta.ant').addEventListener('click', () => { ir(atual - 1); tocar(); });
+  $('.carrossel-seta.prox').addEventListener('click', () => { ir(atual + 1); tocar(); });
+  $('#carrossel-pontos').addEventListener('click', (e) => { const b = e.target.closest('[data-ir]'); if (b) { ir(+b.dataset.ir); tocar(); } });
+  carrossel.addEventListener('mouseenter', () => { parado = true; tocar(); });
+  carrossel.addEventListener('mouseleave', () => { parado = false; tocar(); });
+  carrossel.addEventListener('focusin', () => { parado = true; tocar(); });
+  carrossel.addEventListener('focusout', (e) => { if (!carrossel.contains(e.relatedTarget)) { parado = false; tocar(); } });
+  if (slides.length < 2) carrossel.classList.add('so-um');
+  ir(0); marcarPausa(); tocar();
+} else $('.carrossel').remove();
 
 // ---------- Agenda ----------
 function renderAgenda(filtro = 'todos') {

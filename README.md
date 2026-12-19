@@ -71,3 +71,7 @@ O carrinho funciona só no navegador: adicionar, mudar quantidade e remover iten
 - **Cupom**: nenhum código é aceito.
 - **Finalizar compra**: só mostra uma mensagem.
 - **Sleeve**: preço por carta em `loja.sleevePreco` no `data/home.json` (exemplo: R$ 1,00).
+
+## Banners do topo da home
+
+O carrossel do topo da home lê a lista `banners` do `data/home.json`: `imagem`, `url` e `alt` (texto que descreve o banner, inclusive o que está escrito nele). A proporção é 10:3, por exemplo 1500×450. Os três banners em `img/banners/` são exemplos.

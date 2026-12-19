@@ -974,5 +974,22 @@
         }
       ]
     }
+  ],
+  "banners": [
+    {
+      "imagem": "img/banners/torneio-lorcana.svg",
+      "url": "./#agenda",
+      "alt": "Set Championship de Lorcana: torneio oficial no sábado, 16/01, às 14h. Core Constructed, inscrição R$ 120,00. Todo participante ganha booster e carta promocional. Garanta sua vaga."
+    },
+    {
+      "imagem": "img/banners/pre-venda.svg",
+      "url": "./#lancamentos",
+      "alt": "Pré-venda aberta: reserve os lançamentos. Boosters, latas e coleções especiais; retire na loja no dia do lançamento ou receba em casa. Ver pré-vendas."
+    },
+    {
+      "imagem": "img/banners/buylist.svg",
+      "url": "./#buylist",
+      "alt": "Venda suas cartas: avaliamos na hora, receba em dinheiro ou crédito na loja. Pokémon, Magic, Yu-Gi-Oh! e Lorcana. Como funciona."
+    }
   ]
 }
