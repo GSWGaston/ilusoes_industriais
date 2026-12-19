@@ -27,6 +27,8 @@ node --test
 | `index.html` | Estrutura da página e textos fixos (hero, buylist, “como funciona”) |
 | `estoque.html` | Página de estoque: abas por jogo, filtros avançados, grade ou lista, paginação. Clicar numa carta abre uma janela com todas as versões dela (edição, idioma, condição, Foil/Promo, estoque, preço, quantidade e Comprar) |
 | `js/comum.js` | O que as duas páginas compartilham: dados da loja, menu, carrinho, busca do topo |
+| `carrinho.html` | Carrinho: itens com quantidade (limitada ao estoque), opção de sleeve, frete, cupom e resumo do pedido |
+| `js/carrinho.js` | Monta a página do carrinho. Os itens ficam guardados no navegador (`localStorage`); o resumo que abre no ícone do carrinho vem de `js/comum.js` |
 | `js/estoque.js` | Monta a página de estoque. O estado dos filtros fica no endereço (`?jogo=magic&colecao=...`) |
 | `data/estoque.json` | Cartas de exemplo do estoque (135, geradas). Campos: `jogo`, `nome`, `colecao`, `numero`, `raridade`, `tipo` (tipo do Pokémon, cor do Magic, tipo do Yu-Gi-Oh!, tinta do Lorcana), `condicao`, `idioma`, `foil`, `promo`, `quantidade` (0 = sem estoque), `preco`, `entrada`. Cartas com o mesmo `jogo` e `nome` aparecem juntas na janela como versões |
 | `css/styles.css` | Estilo. Mobile primeiro, com quebras em 640px e 960px |
@@ -60,3 +62,12 @@ Os textos do JSON passam por escape antes de virar HTML, então dá para ligar u
 - O botão “Adicionar ao carrinho” só conta itens no ícone do carrinho; o carrinho de verdade vem da plataforma da loja.
 - CNPJ e formas de pagamento do rodapé.
 - Todos os links (`#`) para páginas internas, carrinho e conta.
+
+## Carrinho (demonstração)
+
+O carrinho funciona só no navegador: adicionar, mudar quantidade e remover itens funcionam de verdade, mas não há pedido nem pagamento. Pontos que dependem da plataforma da loja:
+
+- **Frete**: qualquer CEP válido mostra um valor de exemplo (R$ 24,90).
+- **Cupom**: nenhum código é aceito.
+- **Finalizar compra**: só mostra uma mensagem.
+- **Sleeve**: preço por carta em `loja.sleevePreco` no `data/home.json` (exemplo: R$ 1,00).

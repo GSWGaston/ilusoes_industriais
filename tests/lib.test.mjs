@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, paginas, data } from '../js/lib.js';
+import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, paginas, data, adicionar, mudarQtd, totais } from '../js/lib.js';
 
 const dados = JSON.parse(readFileSync(new URL('../data/home.json', import.meta.url)));
 const { horarios } = dados.loja;
@@ -56,4 +56,15 @@ test('paginação', () => {
   assert.deepEqual(paginas(5, 1), [1, 2, '…', 5]);
   assert.deepEqual(paginas(218, 50), [1, '…', 49, 50, 51, '…', 218]);
   assert.deepEqual(paginas(3, 2), [1, 2, 3]);
+});
+
+test('carrinho: soma, limita ao estoque, remove e totaliza', () => {
+  const a = { id: 'e1', preco: 10, max: 3, carta: true }, b = { id: 'l1', preco: 50 };
+  let c = adicionar([], a, 2);
+  c = adicionar(c, a, 5);
+  assert.equal(c[0].qtd, 3);
+  c = adicionar(c, b);
+  assert.deepEqual(totais(c, { sleeve: 1, frete: 20 }), { itens: 4, subtotal: 80, cartas: 3, sleeves: 3, total: 103 });
+  assert.equal(mudarQtd(c, 'e1', 9)[0].qtd, 3);
+  assert.equal(mudarQtd(c, 'e1', 0).length, 1);
 });

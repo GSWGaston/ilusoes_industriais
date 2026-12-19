@@ -45,7 +45,8 @@
         "abre": "10:00",
         "fecha": "20:00"
       }
-    ]
+    ],
+    "sleevePreco": 1.0
   },
   "jogos": [
     {

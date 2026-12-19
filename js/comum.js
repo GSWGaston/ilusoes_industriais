@@ -1,4 +1,4 @@
-import { brl, data, statusLoja, buscar } from './lib.js';
+import { brl, data, statusLoja, buscar, adicionar, mudarQtd, totais } from './lib.js';
 
 // Partes comuns a todas as páginas: dados da loja, topo, menu, carrinho, filtros por jogo e busca.
 
@@ -79,23 +79,84 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
   });
 }
 
-// ---------- Carrinho (só o contador; o carrinho de verdade é da plataforma) ----------
-let itensCarrinho = 0;
+// ---------- Carrinho (guardado no navegador; o pedido de verdade é da plataforma) ----------
+// Item de carrinho a partir de uma carta do estoque ou dos destaques da home.
+const itemDeCarta = (c) => ({ id: c.id, nome: c.nome, preco: c.preco, max: c.quantidade, carta: true, jogo: c.jogo,
+  imagem: c.imagem, numero: c.numero, colecao: c.colecao ?? c.edicao, idioma: c.idioma, condicao: c.condicao, foil: !!c.foil, promo: !!c.promo });
+const detalhe = (i) => [i.foil && 'Foil', i.promo && 'Promo', i.condicao && `${CONDICAO[i.condicao] ?? i.condicao} (${i.condicao})`].filter(Boolean).join(' · ');
+const nomeItem = (i) => `${i.nome}${i.numero ? ` (#${i.numero})` : ''}`;
+
+let carrinho = [];
+try { carrinho = JSON.parse(localStorage.getItem('carrinho')) ?? []; } catch { /* dado estragado: começa vazio */ }
+const ouvintes = [];
+function salvarCarrinho(lista) {
+  carrinho = lista;
+  try { localStorage.setItem('carrinho', JSON.stringify(lista)); } catch { /* modo privado: vale só nesta página */ }
+  renderCarrinho();
+}
+const aoMudarCarrinho = (fn) => ouvintes.push(fn);
+const getCarrinho = () => carrinho;
+
+const lixeira = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>';
+const itens = (n) => `${n} ${n === 1 ? 'item' : 'itens'}`;
+
+function renderCarrinho() {
+  const t = totais(carrinho);
+  const badge = $('#carrinho-qtd');
+  badge.hidden = !t.itens;
+  badge.textContent = t.itens;
+  badge.setAttribute('aria-label', itens(t.itens));
+  const mini = $('#mini-carrinho');
+  mini.innerHTML = !carrinho.length
+    ? `<h2 class="mini-titulo">Seu carrinho está vazio</h2><p class="mini-vazio">Que tal dar uma olhada no <a href="estoque.html">estoque de cartas</a>?</p>`
+    : `<h2 class="mini-titulo">Resumo do carrinho <small>(${itens(t.itens)})</small></h2>
+      <ul class="mini-lista">${carrinho.map((i) => `<li>
+        ${imagem(i.imagem, '', 'mini-img', '')}
+        <div><p class="mini-nome">${i.qtd}x ${esc(nomeItem(i))}</p><p class="mini-det">${esc(detalhe(i))}</p></div>
+        <div class="mini-dir"><p class="preco">${brl(i.preco * i.qtd)}</p>
+          <button type="button" class="lixo" data-remover="${esc(i.id)}" aria-label="Remover ${esc(i.nome)}">${lixeira}</button></div>
+      </li>`).join('')}</ul>
+      <dl class="mini-totais">
+        <div><dt>Subtotal</dt><dd>${brl(t.subtotal)}</dd></div>
+        <div><dt>Retirada no balcão</dt><dd>Disponível (grátis)</dd></div>
+        <div class="mini-total"><dt>Total</dt><dd>${brl(t.total)}</dd></div>
+      </dl>
+      <a class="btn" href="carrinho.html#resumo">Finalizar compra</a>
+      <a class="btn btn-sec" href="carrinho.html">Ver meu carrinho</a>
+      <p class="mini-nota">✓ Compra segura · Retirada grátis na loja física</p>`;
+  ouvintes.forEach((fn) => fn(carrinho));
+}
+
 const avisoCarrinho = Object.assign(document.createElement('p'), { className: 'sr', role: 'status' });
 document.body.append(avisoCarrinho);
 document.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-add]');
+  const r = e.target.closest('[data-remover]');
+  if (r) {
+    const i = carrinho.find((x) => x.id === r.dataset.remover);
+    salvarCarrinho(mudarQtd(carrinho, r.dataset.remover, 0));
+    avisoCarrinho.textContent = `${i?.nome ?? 'Item'} removido do carrinho.`;
+    return;
+  }
+  const b = e.target.closest('[data-item]');
   if (!b) return;
+  const item = JSON.parse(b.dataset.item);
   // Quantidade escolhida num campo ligado ao botão (data-qtd = id do campo); sem campo, soma 1.
-  itensCarrinho += Number(b.dataset.qtd && document.getElementById(b.dataset.qtd)?.value) || 1;
-  $('#carrinho-qtd').hidden = false;
-  $('#carrinho-qtd').textContent = itensCarrinho;
-  avisoCarrinho.textContent = `${b.dataset.add} adicionado ao carrinho. ${itensCarrinho} ${itensCarrinho === 1 ? 'item' : 'itens'} no carrinho.`;
-  b.textContent = 'Adicionado ✓';
+  const q = Number(b.dataset.qtd && document.getElementById(b.dataset.qtd)?.value) || 1;
+  const antes = carrinho.find((x) => x.id === item.id)?.qtd ?? 0;
+  salvarCarrinho(adicionar(carrinho, item, q));
+  const depois = carrinho.find((x) => x.id === item.id).qtd;
+  const t = totais(carrinho);
+  avisoCarrinho.textContent = depois === antes
+    ? `${item.nome}: você já tem todo o estoque disponível no carrinho.`
+    : `${item.nome} adicionado ao carrinho. ${itens(t.itens)} no carrinho.`;
+  b.textContent = depois === antes ? 'Limite do estoque' : 'Adicionado ✓';
   setTimeout(() => { b.textContent = b.dataset.rotulo; }, 1500);
 });
-const botaoAdd = (nome, rotulo = 'Adicionar ao carrinho') =>
-  `<button type="button" class="btn btn-add" data-add="${esc(nome)}" data-rotulo="${rotulo}" aria-label="${rotulo}: ${esc(nome)}">${rotulo}</button>`;
+// Outra aba mudou o carrinho.
+addEventListener('storage', (e) => { if (e.key === 'carrinho') { try { carrinho = JSON.parse(e.newValue) ?? []; } catch { carrinho = []; } renderCarrinho(); } });
+
+const botaoAdd = (item, rotulo = 'Adicionar ao carrinho', extra = '') =>
+  `<button type="button" class="btn btn-add" data-item="${esc(JSON.stringify(item))}" data-rotulo="${rotulo}" ${extra} aria-label="${rotulo}: ${esc(item.nome)}">${rotulo}</button>`;
 
 // ---------- Chips de filtro por jogo ----------
 function chips(nome, aoMudar) {
@@ -148,4 +209,6 @@ input.addEventListener('keydown', (e) => {
 caixa.addEventListener('mousedown', (e) => { const li = e.target.closest('li'); if (li) { e.preventDefault(); ir(li); } });
 input.addEventListener('blur', () => abrir([]));
 
-export { carregarEstoque, $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips };
+renderCarrinho();
+
+export { itemDeCarta, detalhe, nomeItem, getCarrinho, salvarCarrinho, aoMudarCarrinho, lixeira, carregarEstoque, $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips };

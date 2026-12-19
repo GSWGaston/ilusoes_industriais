@@ -41,7 +41,10 @@
 
       <nav class="acoes" aria-label="Conta">
         <a href="#" class="acao"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm-8 9a8 8 0 0 1 16 0"/></svg><span>Minha conta</span></a>
-        <a href="#" class="acao"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2M9 20.5h.01M17 20.5h.01"/></svg><span>Carrinho</span><b id="carrinho-qtd" class="qtd" hidden></b></a>
+        <div class="carrinho-menu">
+          <a href="carrinho.html" class="acao" aria-describedby="carrinho-qtd"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2M9 20.5h.01M17 20.5h.01"/></svg><span>Carrinho</span><b id="carrinho-qtd" class="qtd" hidden></b></a>
+          <section id="mini-carrinho" class="mini" aria-label="Resumo do carrinho"></section>
+        </div>
         <a href="#" class="acao so-tablet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><span>Favoritos</span></a>
       </nav>
     </div>

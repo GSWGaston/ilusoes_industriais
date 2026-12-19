@@ -1,5 +1,5 @@
 import { brl, data, diaCurto, ddmm, hora, statusVagas, futuros, filtrarCartas } from './lib.js';
-import { $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips } from './comum.js';
+import { $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips, itemDeCarta } from './comum.js';
 
 // ---------- Hero: evento em destaque ----------
 const proximos = futuros(D.eventos, agora);
@@ -67,7 +67,7 @@ $('#lanc-lista').innerHTML = [...D.lancamentos].sort(porData).slice(0, 6).map((l
       <p class="produto-data">${pre ? `Chega em ${d}` : `Lançado em ${d}`}</p>
       <div class="produto-pe">
         <p class="preco">${brl(l.preco)}</p>
-        ${botaoAdd(l.nome, pre ? 'Reservar' : 'Adicionar')}
+        ${botaoAdd({ id: l.id, nome: l.nome, preco: l.preco, jogo: l.jogo, imagem: l.imagem }, pre ? 'Reservar' : 'Adicionar')}
       </div>
     </div>
   </li>`;
@@ -101,7 +101,7 @@ function renderCartas() {
           <p class="preco">${brl(c.preco)}</p>
           <p class="estoque">${c.quantidade === 1 ? 'Última unidade' : `${c.quantidade} em estoque`}</p>
         </div>
-        ${botaoAdd(c.nome)}
+        ${botaoAdd(itemDeCarta(c))}
       </div>
     </li>`;
   }).join('') || '<li class="vazio">Nenhuma carta com esses filtros.</li>';

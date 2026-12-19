@@ -75,3 +75,24 @@ export function paginas(total, atual) {
   const ps = [...new Set([1, atual - 1, atual, atual + 1, total])].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
   return ps.flatMap((n, i) => (i && n - ps[i - 1] > 1 ? ['…', n] : [n]));
 }
+
+// ---------- Carrinho ----------
+// Soma qtd ao item (ou o inclui), sem passar do estoque (max). Devolve uma lista nova.
+export function adicionar(lista, item, qtd = 1) {
+  const atual = lista.find((i) => i.id === item.id);
+  const q = Math.min((atual?.qtd ?? 0) + qtd, item.max ?? Infinity);
+  return atual ? lista.map((i) => (i.id === item.id ? { ...i, qtd: q } : i)) : [...lista, { ...item, qtd: q }];
+}
+// Define a quantidade (1..max); 0 ou menos remove o item.
+export function mudarQtd(lista, id, qtd) {
+  return qtd < 1 ? lista.filter((i) => i.id !== id)
+    : lista.map((i) => (i.id === id ? { ...i, qtd: Math.min(qtd, i.max ?? Infinity) } : i));
+}
+// Cartas avulsas (com sleeve opcional, cobrado por carta) + entrega.
+export function totais(lista, { sleeve = 0, frete = 0 } = {}) {
+  const itens = lista.reduce((s, i) => s + i.qtd, 0);
+  const subtotal = lista.reduce((s, i) => s + i.preco * i.qtd, 0);
+  const cartas = lista.filter((i) => i.carta).reduce((s, i) => s + i.qtd, 0);
+  const sleeves = sleeve * cartas;
+  return { itens, subtotal, cartas, sleeves, total: subtotal + sleeves + frete };
+}

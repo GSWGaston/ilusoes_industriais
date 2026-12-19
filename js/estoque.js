@@ -1,5 +1,5 @@
 import { brl, data, filtrarCartas, paginas } from './lib.js';
-import { carregarEstoque, $, esc, cor, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd } from './comum.js';
+import { carregarEstoque, $, esc, cor, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, itemDeCarta } from './comum.js';
 
 const cartas = await carregarEstoque();
 const form = $('#est-filtros');
@@ -117,7 +117,7 @@ function cartaHTML(c) {
           <abbr class="cond" title="${esc(CONDICAO[c.condicao] ?? c.condicao)}">${esc(c.condicao)}</abbr>
         </div>
         <p class="preco">${brl(c.preco)}</p>
-        ${tem ? botaoAdd(c.nome, 'Adicionar')
+        ${tem ? botaoAdd(itemDeCarta(c), 'Adicionar')
           : `<button type="button" class="btn btn-sec btn-add" data-avise="${esc(c.nome)}" aria-label="Avise-me quando chegar: ${esc(c.nome)}">Avise-me</button>`}
       </div>
     </div>
@@ -183,7 +183,7 @@ function abrirCarta(id) {
           <td><div class="comprar">${v.quantidade > 0
             ? `<label class="sr" for="qtd-${esc(v.id)}">Quantidade</label>
                <input id="qtd-${esc(v.id)}" type="number" min="1" max="${v.quantidade}" value="1" inputmode="numeric">
-               <button type="button" class="btn btn-add" data-add="${esc(v.nome)}" data-qtd="qtd-${esc(v.id)}" data-rotulo="Comprar"
+               <button type="button" class="btn btn-add" data-item="${esc(JSON.stringify(itemDeCarta(v)))}" data-qtd="qtd-${esc(v.id)}" data-rotulo="Comprar"
                  aria-label="Comprar ${esc(v.nome)}, ${esc(v.colecao)}, ${esc(IDIOMA[v.idioma] ?? v.idioma)}, ${esc(v.condicao)}">Comprar</button>`
             : `<button type="button" class="btn btn-sec btn-add" data-avise="${esc(v.nome)}">Avise-me</button>`}</div></td>
         </tr>`).join('')}</tbody>
