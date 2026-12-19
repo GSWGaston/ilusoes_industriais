@@ -115,6 +115,8 @@ export function filtrarTabuleiro(jogos, f = {}) {
 // ---------- Buylist ----------
 // Oferta de compra: % do preço de venda em dinheiro; crédito na loja vale +15%.
 // shortcut: percentual fixo de exemplo, trocar pela tabela real da loja (por jogo/raridade) quando existir.
+// shortcut: frete fixo de exemplo; trocar pela cotação dos Correios/plataforma quando houver backend.
+export const FRETE_EXEMPLO = 24.9;
 export const BUYLIST = { dinheiro: 0.5, bonusCredito: 0.15 };
 export function oferta(preco) {
   const dinheiro = Math.round(preco * BUYLIST.dinheiro * 100) / 100;

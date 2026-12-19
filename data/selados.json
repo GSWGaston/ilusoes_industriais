@@ -584,6 +584,66 @@
       "entrada": "2026-11-01",
       "imagem": "",
       "url": "#"
+    },
+    {
+      "id": "s90",
+      "nome": "Código online – Booster Reinado Delta (10 un.)",
+      "editora": "Códigos online",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Para o Pokémon TCG Live",
+        "Enviado por e-mail"
+      ],
+      "preco": 9.9,
+      "quantidade": 50,
+      "entrada": "2026-12-02",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s91",
+      "nome": "Código online – Elite Trainer Box",
+      "editora": "Códigos online",
+      "categoria": "Pokémon",
+      "detalhes": [
+        "Para o Pokémon TCG Live",
+        "Enviado por e-mail"
+      ],
+      "preco": 4.9,
+      "quantidade": 30,
+      "entrada": "2026-11-15",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s92",
+      "nome": "Toolkit de Iniciante – Magic Foundations",
+      "editora": "Toolkits",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Português"
+      ],
+      "preco": 149.9,
+      "quantidade": 3,
+      "entrada": "2026-11-27",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "s93",
+      "nome": "Toolkit Commander – Tarkir: Dragonstorm",
+      "editora": "Toolkits",
+      "categoria": "Magic",
+      "detalhes": [
+        "Lacrado",
+        "Inglês"
+      ],
+      "preco": 189.9,
+      "quantidade": 0,
+      "entrada": "2026-10-05",
+      "imagem": "",
+      "url": "#"
     }
   ]
 }

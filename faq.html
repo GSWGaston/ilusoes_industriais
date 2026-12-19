@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perguntas frequentes · Ilusões Industriais</title>
+  <meta name="description" content="Como comprar, formas de pagamento, retirada na loja, frete, trocas, torneios, buylist e privacidade na Ilusões Industriais.">
+  <meta name="theme-color" content="#B00E28">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="apple-touch-icon" href="img/favicon-180.png">
+  <link rel="preload" href="fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="data/home.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/faq.js"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- 1. Topo: avisos, endereço e horário, busca em destaque -->
+  <aside class="infobar" aria-label="Contato e horário">
+    <ul class="container infobar-in">
+      <li><a data-loja="whatsapp" href="#"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/></svg>WhatsApp <span data-loja="telefone"></span></a></li>
+      <li><a data-loja="mapa" href="#">Retirada na loja: <span data-loja="endereco"></span></a></li>
+      <li id="status-loja" class="status-loja"></li>
+      <li class="so-desktop">Frete para todo o Brasil</li>
+    </ul>
+  </aside>
+
+  <header class="topo">
+    <div class="container topo-in">
+      <a class="logo" href="/" aria-label="Ilusões Industriais – página inicial">
+        <img src="img/logo.png" alt="" width="200" height="85">
+      </a>
+
+      <form class="busca" role="search" action="busca.html" autocomplete="off">
+        <label class="sr" for="busca">Buscar cartas e produtos</label>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
+        <input id="busca" name="busca" type="search" placeholder="Buscar carta, edição ou produto"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="busca-lista">
+        <ul id="busca-lista" class="busca-lista" role="listbox" aria-label="Sugestões" hidden></ul>
+      </form>
+
+      <nav class="acoes" aria-label="Conta">
+        <a href="conta.html" class="acao"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm-8 9a8 8 0 0 1 16 0"/></svg><span id="conta-nome">Minha conta</span></a>
+        <div class="carrinho-menu">
+          <a href="carrinho.html" class="acao" aria-describedby="carrinho-qtd"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L20 8H6.2M9 20.5h.01M17 20.5h.01"/></svg><span>Carrinho</span><b id="carrinho-qtd" class="qtd" hidden></b></a>
+          <section id="mini-carrinho" class="mini" aria-label="Resumo do carrinho"></section>
+        </div>
+        <a href="favoritos.html" class="acao so-tablet"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><span>Favoritos</span></a>
+      </nav>
+    </div>
+
+    <nav class="menu" aria-label="Principal">
+      <ul class="container menu-in" id="menu"></ul>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="pagina-faq container">
+    <nav class="migalhas" aria-label="Você está em"><ol><li><a href="./">Home</a></li><li><span aria-current="page">Perguntas frequentes</span></li></ol></nav>
+    <div class="est-titulo"><h1>Perguntas frequentes</h1></div>
+    <section class="faq-grupo" aria-labelledby="faq-0"><h2 id="faq-0">Compras</h2><details id="como-comprar"><summary>Como comprar no site?</summary><div class="faq-resp"><p>Escolha os produtos, clique em <b>Adicionar ao carrinho</b> e, no carrinho, em <b>Finalizar compra</b>. Você informa seus dados, escolhe retirar na loja ou receber pelos Correios e paga por Pix, cartão ou boleto no ambiente seguro de pagamento.</p></div></details><details id="pagamento"><summary>Quais as formas de pagamento?</summary><div class="faq-resp"><p>Pix (aprovação na hora), cartão de crédito em até 3x sem juros e boleto (compensa em até 2 dias úteis). Os dados do cartão são digitados só no ambiente seguro do meio de pagamento, nunca no nosso site.</p></div></details><details id="reserva"><summary>Quanto tempo o produto fica reservado?</summary><div class="faq-resp"><p>Os itens ficam reservados até a confirmação do pagamento. Pedidos com boleto não pago em 3 dias úteis são cancelados.</p></div></details><details id="pre-venda"><summary>Como funciona a pré-venda?</summary><div class="faq-resp"><p>Você paga agora e garante o produto no lançamento. Avisamos por e-mail quando chegar. Se o fornecedor atrasar ou cortar a cota, devolvemos o valor ou o crédito, como preferir.</p></div></details></section><section class="faq-grupo" aria-labelledby="faq-1"><h2 id="faq-1">Entrega e retirada</h2><details id="retirada"><summary>Posso retirar na loja?</summary><div class="faq-resp"><p>Sim, sem custo. Escolha <b>Retirar no balcão</b> no carrinho e espere o e-mail de “pedido separado”. Traga um documento com foto e o número do pedido. Guardamos o pedido por 30 dias.</p></div></details><details id="frete"><summary>Vocês enviam para todo o Brasil?</summary><div class="faq-resp"><p>Sim, pelos Correios (PAC ou SEDEX). O prazo e o valor aparecem no carrinho depois que você informa o CEP. Cartas vão protegidas em sleeve e toploader.</p></div></details></section><section class="faq-grupo" aria-labelledby="faq-2"><h2 id="faq-2">Trocas e devoluções</h2><details id="trocas"><summary>Qual a política de trocas e devoluções?</summary><div class="faq-resp"><p>Compras pelo site podem ser devolvidas em até 7 dias corridos após o recebimento (direito de arrependimento), com o produto lacrado e sem uso. Produtos com defeito são trocados após análise. Fale com a gente pelo <a href="contato.html">Fale conosco</a> antes de enviar.</p></div></details><details id="condicao"><summary>O que significa a condição da carta (NM, SP, MP…)?</summary><div class="faq-resp"><p><b>NM</b> (Near Mint): quase perfeita. <b>SP</b> (Slightly Played): marcas leves de uso. <b>MP</b> (Moderately Played): desgaste visível. <b>HP</b> (Heavily Played): muito desgaste. <b>D</b>: danificada. As fotos e a condição são conferidas antes do envio.</p></div></details></section><section class="faq-grupo" aria-labelledby="faq-3"><h2 id="faq-3">Torneios e venda de cartas</h2><details id="torneios"><summary>Como me inscrevo num torneio?</summary><div class="faq-resp"><p>Na página <a href="torneios.html">Torneios e eventos</a>, escolha o evento e clique em <b>Inscrever-se</b>: o ingresso vai para o carrinho. Também dá para se inscrever no balcão, enquanto houver vagas.</p></div></details><details id="buylist"><summary>Vocês compram cartas?</summary><div class="faq-resp"><p>Sim. Em <a href="venda.html">Venda suas cartas</a> você monta a lista e vê na hora quanto pagamos, em dinheiro ou em crédito na loja (crédito vale mais). A avaliação final é feita com as cartas em mãos.</p></div></details></section><section class="faq-grupo" aria-labelledby="faq-4"><h2 id="faq-4">Conta e privacidade</h2><details id="cadastro"><summary>Preciso de cadastro para comprar?</summary><div class="faq-resp"><p>Sim, para acompanhar o pedido e guardar o histórico. Crie sua conta em <a href="entrar.html">Entrar / Cadastrar</a>.</p></div></details><details id="privacidade"><summary>Como vocês tratam meus dados?</summary><div class="faq-resp"><p>Usamos seus dados só para processar pedidos, entregas e, se você permitir, enviar novidades. Não vendemos nem compartilhamos com terceiros além do necessário para pagamento e entrega, conforme a LGPD. Você pode pedir a exclusão da sua conta a qualquer momento pelo <a href="contato.html">Fale conosco</a>.</p></div></details></section>
+    <p class="faq-fim">Não achou o que procurava? <a href="contato.html">Fale conosco</a>.</p>
+  </main>
+
+  <!-- 8. Rodapé com contato, horário e como chegar -->
+  <footer class="rodape">
+    <div class="container rodape-in">
+      <div class="rodape-marca">
+        <img class="logo-rodape" src="img/logo.png" alt="Ilusões Industriais" width="200" height="85" loading="lazy">
+        <p>Cartas, torneios e cultura geek no centro de Porto Alegre.</p>
+      </div>
+      <nav aria-labelledby="rod-atend">
+        <h2 id="rod-atend">Atendimento</h2>
+        <ul>
+          <li><a href="faq.html#como-comprar">Como comprar</a></li>
+          <li><a href="faq.html#retirada">Retirada e entrega</a></li>
+          <li><a href="faq.html#trocas">Trocas e devoluções</a></li>
+          <li><a href="faq.html#privacidade">Privacidade e cookies</a></li>
+          <li><a href="contato.html">Fale conosco</a></li>
+          <li><a href="faq.html">Perguntas frequentes</a></li>
+          <li><a href="busca.html">Busca avançada</a></li>
+          <li><a href="mapa.html">Navegue pelo site</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contato</h2>
+        <address>
+          <a data-loja="mapa" href="#"><span data-loja="endereco"></span>, <span data-loja="cidade"></span> <span class="link-seta">Como chegar</span></a>
+          <a data-loja="telefone" href="#"></a>
+          <a data-loja="email" href="#"></a>
+        </address>
+      </div>
+      <div>
+        <h2>Horário de funcionamento</h2>
+        <table class="horarios"><tbody id="horarios"></tbody></table>
+        <ul class="redes">
+          <li><a data-loja="instagram" href="#" aria-label="Instagram"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a></li>
+          <li><a data-loja="whatsapp" href="#" aria-label="WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/></svg></a></li>
+          <li><a data-loja="facebook" href="#" aria-label="Facebook"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V6.8c0-.5.4-.8.8-.8H15Z"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container rodape-pe">
+      <p>© Ilusões Industriais · CNPJ 17.153.587/0001-71</p>
+      <ul class="pagamentos" aria-label="Formas de pagamento">
+        <li>Pix</li><li>Visa</li><li>Mastercard</li><li>Elo</li><li>Boleto</li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

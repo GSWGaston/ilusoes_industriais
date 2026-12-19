@@ -1,0 +1,167 @@
+{
+  "itens": [
+    {
+      "id": "o1",
+      "nome": "Digimon Card Game – Booster BT-18",
+      "editora": "Digimon",
+      "categoria": "Outros cardgames",
+      "detalhes": [
+        "Lacrado",
+        "Inglês"
+      ],
+      "preco": 34.9,
+      "quantidade": 12,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o2",
+      "nome": "One Piece Card Game – Starter Deck Straw Hat Crew",
+      "editora": "One Piece",
+      "categoria": "Outros cardgames",
+      "detalhes": [
+        "Lacrado",
+        "Inglês"
+      ],
+      "preco": 99.9,
+      "quantidade": 4,
+      "entrada": "2026-11-22",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o3",
+      "nome": "Dragon Ball Super Fusion World – Booster",
+      "editora": "Dragon Ball",
+      "categoria": "Outros cardgames",
+      "detalhes": [
+        "Lacrado",
+        "Inglês"
+      ],
+      "preco": 29.9,
+      "quantidade": 0,
+      "entrada": "2026-10-12",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o4",
+      "nome": "Flesh and Blood – Booster",
+      "editora": "Flesh and Blood",
+      "categoria": "Outros cardgames",
+      "detalhes": [
+        "Lacrado",
+        "Inglês"
+      ],
+      "preco": 39.9,
+      "quantidade": 6,
+      "entrada": "2026-11-30",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o5",
+      "nome": "Dungeons & Dragons – Livro do Jogador (2024)",
+      "editora": "Galápagos",
+      "categoria": "RPG",
+      "detalhes": [
+        "Português",
+        "Capa dura"
+      ],
+      "preco": 299.9,
+      "quantidade": 3,
+      "entrada": "2026-11-18",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o6",
+      "nome": "Tormenta20 – Edição Jogo do Ano",
+      "editora": "Jambô",
+      "categoria": "RPG",
+      "detalhes": [
+        "Português",
+        "Capa dura"
+      ],
+      "preco": 249.9,
+      "quantidade": 2,
+      "entrada": "2026-12-09",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o7",
+      "nome": "Ordem Paranormal RPG – Livro de Regras",
+      "editora": "Jambô",
+      "categoria": "RPG",
+      "detalhes": [
+        "Português"
+      ],
+      "preco": 189.9,
+      "quantidade": 0,
+      "entrada": "2026-09-25",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o8",
+      "nome": "Kit de dados poliédricos RPG (7 peças)",
+      "editora": "Galápagos",
+      "categoria": "RPG",
+      "detalhes": [
+        "Resina",
+        "Com bolsinha"
+      ],
+      "preco": 34.9,
+      "quantidade": 15,
+      "entrada": "2026-12-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o9",
+      "nome": "Pokémon Legends: Z-A",
+      "editora": "Nintendo",
+      "categoria": "Video games",
+      "detalhes": [
+        "Nintendo Switch 2",
+        "Mídia física"
+      ],
+      "preco": 399.9,
+      "quantidade": 2,
+      "entrada": "2026-12-16",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o10",
+      "nome": "The Legend of Zelda: Tears of the Kingdom",
+      "editora": "Nintendo",
+      "categoria": "Video games",
+      "detalhes": [
+        "Nintendo Switch",
+        "Mídia física"
+      ],
+      "preco": 349.9,
+      "quantidade": 1,
+      "entrada": "2026-10-28",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "o11",
+      "nome": "Controle Pro sem fio",
+      "editora": "Nintendo",
+      "categoria": "Video games",
+      "detalhes": [
+        "Nintendo Switch"
+      ],
+      "preco": 449.9,
+      "quantidade": 0,
+      "entrada": "2026-09-12",
+      "imagem": "",
+      "url": "#"
+    }
+  ]
+}

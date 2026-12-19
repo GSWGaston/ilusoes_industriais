@@ -1,0 +1,220 @@
+{
+  "itens": [
+    {
+      "id": "c1",
+      "nome": "Boné Akatsuki bordado",
+      "editora": "Naruto",
+      "categoria": "Bonés",
+      "detalhes": [
+        "Ajustável",
+        "Algodão"
+      ],
+      "preco": 69.9,
+      "quantidade": 4,
+      "entrada": "2026-12-10",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c2",
+      "nome": "Boné Pikachu com orelhas",
+      "editora": "Pokémon",
+      "categoria": "Bonés",
+      "detalhes": [
+        "Infantil e adulto"
+      ],
+      "preco": 79.9,
+      "quantidade": 2,
+      "entrada": "2026-11-20",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c3",
+      "nome": "Boné Chapéu de Palha",
+      "editora": "One Piece",
+      "categoria": "Bonés",
+      "detalhes": [
+        "Ajustável"
+      ],
+      "preco": 64.9,
+      "quantidade": 0,
+      "entrada": "2026-10-02",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c4",
+      "nome": "Colar Relíquias da Morte",
+      "editora": "Harry Potter",
+      "categoria": "Colares",
+      "detalhes": [
+        "Metal",
+        "Corrente 45 cm"
+      ],
+      "preco": 39.9,
+      "quantidade": 6,
+      "entrada": "2026-12-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c5",
+      "nome": "Colar Triforce",
+      "editora": "The Legend of Zelda",
+      "categoria": "Colares",
+      "detalhes": [
+        "Metal dourado"
+      ],
+      "preco": 44.9,
+      "quantidade": 3,
+      "entrada": "2026-11-05",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c6",
+      "nome": "Colar Anel do Um Anel",
+      "editora": "O Senhor dos Anéis",
+      "categoria": "Colares",
+      "detalhes": [
+        "Aço inox"
+      ],
+      "preco": 59.9,
+      "quantidade": 1,
+      "entrada": "2026-09-18",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c7",
+      "nome": "Máscara Kakashi ANBU",
+      "editora": "Naruto",
+      "categoria": "Máscaras",
+      "detalhes": [
+        "Resina",
+        "Elástico ajustável"
+      ],
+      "preco": 89.9,
+      "quantidade": 2,
+      "entrada": "2026-12-12",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c8",
+      "nome": "Máscara Demon Slayer Tanjiro (Hyottoko)",
+      "editora": "Demon Slayer",
+      "categoria": "Máscaras",
+      "detalhes": [
+        "Plástico rígido"
+      ],
+      "preco": 59.9,
+      "quantidade": 5,
+      "entrada": "2026-11-28",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c9",
+      "nome": "Máscara Guy Fawkes",
+      "editora": "V de Vingança",
+      "categoria": "Máscaras",
+      "detalhes": [
+        "Plástico rígido"
+      ],
+      "preco": 34.9,
+      "quantidade": 0,
+      "entrada": "2026-08-15",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c10",
+      "nome": "Bandana Aldeia da Folha",
+      "editora": "Naruto",
+      "categoria": "Bandanas e kits ninja",
+      "detalhes": [
+        "Placa de metal",
+        "Faixa 95 cm"
+      ],
+      "preco": 39.9,
+      "quantidade": 8,
+      "entrada": "2026-12-05",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c11",
+      "nome": "Kit ninja: 4 kunais + 4 shurikens de plástico",
+      "editora": "Naruto",
+      "categoria": "Bandanas e kits ninja",
+      "detalhes": [
+        "Plástico",
+        "Para cosplay"
+      ],
+      "preco": 49.9,
+      "quantidade": 3,
+      "entrada": "2026-11-11",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c12",
+      "nome": "Bandana Aldeia da Névoa (renegado)",
+      "editora": "Naruto",
+      "categoria": "Bandanas e kits ninja",
+      "detalhes": [
+        "Placa riscada"
+      ],
+      "preco": 42.9,
+      "quantidade": 2,
+      "entrada": "2026-10-20",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c13",
+      "nome": "Peruca Nezuko com fita",
+      "editora": "Demon Slayer",
+      "categoria": "Outros acessórios",
+      "detalhes": [
+        "Fibra resistente ao calor"
+      ],
+      "preco": 119.9,
+      "quantidade": 1,
+      "entrada": "2026-12-14",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c14",
+      "nome": "Luvas Sem Dedo Saitama",
+      "editora": "One Punch Man",
+      "categoria": "Outros acessórios",
+      "detalhes": [
+        "Tamanho único"
+      ],
+      "preco": 29.9,
+      "quantidade": 4,
+      "entrada": "2026-09-30",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "c15",
+      "nome": "Varinha Harry Potter com caixa",
+      "editora": "Harry Potter",
+      "categoria": "Outros acessórios",
+      "detalhes": [
+        "Resina",
+        "Caixa colecionável"
+      ],
+      "preco": 149.9,
+      "quantidade": 2,
+      "entrada": "2026-12-08",
+      "imagem": "",
+      "url": "#"
+    }
+  ]
+}

@@ -43,6 +43,11 @@ $('#horarios').innerHTML = [1, 2, 3, 4, 5, 6, 0].map((d) => {
   return `<tr${atual}><th scope="row">${NOMES_DIA[d]}</th><td>${h?.abre ? `${h.abre}–${h.fecha}` : 'Fechado'}</td></tr>`;
 }).join('');
 
+// ---------- Conta (demonstração: o login real é da plataforma da loja) ----------
+let usuario = null;
+try { usuario = JSON.parse(localStorage.getItem('usuario')); } catch { /* dado estragado: sem login */ }
+if (usuario?.nome) $('#conta-nome').textContent = `Olá, ${usuario.nome.split(' ')[0]}`;
+
 // ---------- Menu com submenus (botão abre/fecha; no desktop abre também ao passar o mouse) ----------
 const seta = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
 $('#menu').innerHTML = D.menu.map((m, i) => {
@@ -239,4 +244,4 @@ input.addEventListener('blur', () => abrir([]));
 
 renderCarrinho();
 
-export { getFavoritos, salvarFavoritos, aoMudarFavoritos, botaoFav, coracao, itemDeCarta, detalhe, nomeItem, getCarrinho, salvarCarrinho, aoMudarCarrinho, lixeira, carregarEstoque, $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips };
+export { usuario, getFavoritos, salvarFavoritos, aoMudarFavoritos, botaoFav, coracao, itemDeCarta, detalhe, nomeItem, getCarrinho, salvarCarrinho, aoMudarCarrinho, lixeira, carregarEstoque, $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips };

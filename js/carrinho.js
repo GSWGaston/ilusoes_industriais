@@ -1,11 +1,9 @@
-import { brl, mudarQtd, totais } from './lib.js';
+import { brl, mudarQtd, totais, FRETE_EXEMPLO } from './lib.js';
 import { $, esc, imagem, CONDICAO, IDIOMA, D, jogo, botaoAdd, nomeItem, getCarrinho, salvarCarrinho, aoMudarCarrinho, lixeira } from './comum.js';
 
 // Página do carrinho: itens, sleeve, frete, cupom e resumo. Os itens vêm de comum.js (guardados no navegador).
 
 const SLEEVE = D.loja.sleevePreco ?? 1;
-// shortcut: frete fixo de exemplo; trocar pela cotação dos Correios/plataforma quando houver backend.
-const FRETE_EXEMPLO = 24.9;
 let cep = '';
 let sleeve = localStorage.getItem('sleeve') === '1';
 $('#sleeve').checked = sleeve;
@@ -115,10 +113,9 @@ $('#form-cupom').addEventListener('submit', (e) => {
 });
 
 $('#finalizar').addEventListener('click', () => {
-  const sem = $('input[name=entrega][value=correios]').checked && !cep;
-  // shortcut: o pagamento real fica na plataforma da loja; aqui só mostramos o próximo passo.
-  $('#finalizar-msg').textContent = sem ? 'Informe o CEP para calcular o frete, ou escolha retirar no balcão.'
-    : 'Site de demonstração: aqui o cliente seguiria para o pagamento.';
+  const correios = $('input[name=entrega][value=correios]').checked;
+  if (correios && !cep) { $('#finalizar-msg').textContent = 'Informe o CEP para calcular o frete, ou escolha retirar no balcão.'; return; }
+  location.href = `checkout.html?${new URLSearchParams(correios ? { entrega: 'correios', cep } : { entrega: 'balcao' })}`;
 });
 
 render();

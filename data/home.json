@@ -181,8 +181,8 @@
       "formato": "Todos os jogos",
       "data": "2027-01-06T13:00",
       "preco": 0,
-      "vagasTotal": 0,
-      "vagasRestantes": 0,
+      "vagasTotal": null,
+      "vagasRestantes": null,
       "url": "#"
     },
     {
@@ -674,7 +674,7 @@
             },
             {
               "nome": "Todas as edições",
-              "url": "estoque.html?jogo=pokemon"
+              "url": "edicoes.html?jogo=pokemon"
             }
           ]
         },
@@ -708,6 +708,10 @@
             {
               "nome": "Kits de lançamento",
               "url": "selados.html?categoria=Pok%C3%A9mon&editora=Kits+de+lan%C3%A7amento"
+            },
+            {
+              "nome": "Códigos online",
+              "url": "selados.html?categoria=Pok%C3%A9mon&editora=C%C3%B3digos+online"
             }
           ]
         }
@@ -750,7 +754,7 @@
             },
             {
               "nome": "Todas as edições",
-              "url": "estoque.html?jogo=magic"
+              "url": "edicoes.html?jogo=magic"
             }
           ]
         },
@@ -780,6 +784,10 @@
             {
               "nome": "Coleções especiais",
               "url": "selados.html?categoria=Magic&editora=Cole%C3%A7%C3%B5es+especiais"
+            },
+            {
+              "nome": "Toolkits",
+              "url": "selados.html?categoria=Magic&editora=Toolkits"
             }
           ]
         }
@@ -822,7 +830,7 @@
             },
             {
               "nome": "Todas as edições",
-              "url": "estoque.html?jogo=yugioh"
+              "url": "edicoes.html?jogo=yugioh"
             }
           ]
         },
@@ -890,7 +898,7 @@
             },
             {
               "nome": "Todas as edições",
-              "url": "estoque.html?jogo=lorcana"
+              "url": "edicoes.html?jogo=lorcana"
             }
           ]
         },
@@ -958,7 +966,7 @@
             },
             {
               "nome": "Todas as edições",
-              "url": "estoque.html?jogo=battlescenes"
+              "url": "edicoes.html?jogo=battlescenes"
             }
           ]
         },
@@ -1051,6 +1059,14 @@
             {
               "nome": "Action figures",
               "url": "figures.html"
+            },
+            {
+              "nome": "Cosplay e acessórios",
+              "url": "cosplay.html"
+            },
+            {
+              "nome": "Outros jogos (cardgames, RPG, video games)",
+              "url": "outros.html"
             }
           ]
         }

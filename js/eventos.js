@@ -7,8 +7,8 @@ export function cardEvento(e) {
     const ocupacao = e.vagasTotal ? Math.round(100 * (1 - e.vagasRestantes / e.vagasTotal)) : 0;
     const quando = `${diaCurto(d)} ${ddmm(d)}`;
     const acao = s.classe === 'esgotado'
-      ? `<a class="btn btn-sec" href="${esc(e.url)}" aria-label="Entrar na lista de espera: ${esc(e.titulo)}, ${quando}">Lista de espera</a>`
-      : `<a class="btn" href="${esc(e.url)}" aria-label="${e.tipo === 'livre' ? 'Saiba mais' : 'Inscrever-se'}: ${esc(e.titulo)}, ${quando}">${e.tipo === 'livre' ? 'Saiba mais' : 'Inscrever-se'}</a>`;
+      ? `<a class="btn btn-sec" href="torneio.html?id=${esc(e.id)}" aria-label="Entrar na lista de espera: ${esc(e.titulo)}, ${quando}">Lista de espera</a>`
+      : `<a class="btn" href="torneio.html?id=${esc(e.id)}" aria-label="${e.tipo === 'livre' ? 'Saiba mais' : 'Inscrever-se'}: ${esc(e.titulo)}, ${quando}">${e.tipo === 'livre' ? 'Saiba mais' : 'Inscrever-se'}</a>`;
     // Sem foto do evento: fundo na cor do jogo com o ícone dele (img/icones/<jogo>.svg).
     const icone = ['pokemon', 'magic', 'yugioh', 'lorcana'].includes(e.jogo) ? `<img class="ev-icone" src="img/icones/${e.jogo}.svg" alt="">` : '';
     return `<li class="ev" ${cor(j)}>
@@ -18,7 +18,7 @@ export function cardEvento(e) {
         ${tag(j)}
       </div>
       <div class="ev-corpo">
-        <h3>${esc(e.titulo)}</h3>
+        <h3><a href="torneio.html?id=${esc(e.id)}">${esc(e.titulo)}</a></h3>
         <p class="ev-formato">${e.tipo === 'livre' ? esc(e.formato) : `Formato: ${esc(e.formato)}`}</p>
         <div class="ev-vagas st-${s.classe}">
           <span>${esc(s.rotulo)}</span>

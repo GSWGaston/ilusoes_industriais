@@ -5,6 +5,8 @@ import { $, esc, imagem, agora, botaoAdd, botaoFav } from './comum.js';
 // Cada página diz no <main> de onde vêm os dados e como chamar os itens (data-dados, data-um, data-varios, data-foto).
 const cfg = document.querySelector('main').dataset;
 const { itens: jogos } = await (await fetch(cfg.dados)).json();
+// Página de detalhe: produto.html?dados=<arquivo sem .json>&id=<id>.
+const pagina = (j) => `produto.html?dados=${cfg.dados.split('/').pop().replace('.json', '')}&id=${encodeURIComponent(j.id)}`;
 const qtd = (n) => `${n} ${n === 1 ? cfg.um : cfg.varios}`;
 const form = $('#bg-filtros');
 const grade = $('#bg-grade');
@@ -97,11 +99,11 @@ function jogoHTML(j) {
     <div class="bg-img-caixa">
       ${imagem(j.imagem, j.nome, 'bg-img', esc(cfg.foto ?? 'foto'))}
       ${nova ? '<span class="selo nova">Novidade</span>' : ''}
-      ${botaoFav({ id: j.id, nome: j.nome, preco: j.preco, imagem: j.imagem, max: j.quantidade, url: `${location.pathname.split('/').pop()}?busca=${encodeURIComponent(j.nome)}` }, $('h1').textContent, [j.categoria, j.editora].join(' · '))}
+      ${botaoFav({ id: j.id, nome: j.nome, preco: j.preco, imagem: j.imagem, max: j.quantidade, url: pagina(j) }, $('h1').textContent, [j.categoria, j.editora].join(' · '))}
     </div>
     <div class="bg-txt">
       <span class="bg-cat">${esc(j.categoria)}</span>
-      <h2><a href="${esc(j.url)}">${esc(j.nome)}</a></h2>
+      <h2><a href="${esc(pagina(j))}">${esc(j.nome)}</a></h2>
       <p class="bg-editora">${esc(j.editora)}</p>
       ${detalhes(j).length ? `<ul class="bg-meta">${detalhes(j).map((d) => `<li>${d}</li>`).join('')}</ul>` : ''}
       ${j.lancamento ? `<p class="bg-lanc">Lançamento: <time datetime="${esc(j.lancamento)}">${data(j.lancamento).toLocaleDateString('pt-BR')}</time></p>` : ''}

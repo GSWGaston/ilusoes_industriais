@@ -85,8 +85,18 @@ $('#venda-itens').addEventListener('click', (e) => {
 });
 document.querySelectorAll('[name="receber"]').forEach((r) => r.addEventListener('change', renderLista));
 // shortcut: o envio só confirma na tela; o real precisa de cadastro/e-mail ou WhatsApp da loja.
+// A venda enviada fica no histórico da conta (Minhas vendas / Saldo de créditos).
 $('#venda-enviar').addEventListener('click', () => {
-  $('#venda-msg').textContent = 'Lista enviada (demonstração). Na versão final, a loja recebe a lista e responde com a avaliação.';
+  const receber = document.querySelector('[name="receber"]:checked').value;
+  const tot = lista.reduce((s, i) => s + i.dinheiro * i.qtd, 0);
+  let vendas = [];
+  try { vendas = JSON.parse(localStorage.getItem('vendas')) ?? []; } catch { /* histórico estragado: recomeça */ }
+  vendas.unshift({ numero: `V${Date.now().toString().slice(-6)}`, data: new Date().toISOString(), cartas: lista.reduce((s, i) => s + i.qtd, 0),
+    receber, valor: receber === 'credito' ? credito(tot) : tot, status: 'Aguardando avaliação na loja' });
+  localStorage.setItem('vendas', JSON.stringify(vendas));
+  lista = [];
+  salvar();
+  $('#venda-msg').innerHTML = 'Lista enviada (demonstração)! Traga as cartas à loja para a avaliação final. Acompanhe em <a href="conta.html?aba=vendas">Minhas vendas</a>.';
 });
 addEventListener('storage', (e) => { if (e.key === 'vendaLista') { lista = JSON.parse(e.newValue ?? '[]'); renderLista(); } });
 
