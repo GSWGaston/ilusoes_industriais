@@ -41,6 +41,42 @@ $('#horarios').innerHTML = [2, 3, 4, 5, 6, 0, 1].map((d) => {
   return `<tr${atual}><th scope="row">${NOMES_DIA[d]}</th><td>${h?.abre ? `${h.abre}–${h.fecha}` : 'Fechado'}</td></tr>`;
 }).join('');
 
+// ---------- Menu com submenus (botão abre/fecha; no desktop abre também ao passar o mouse) ----------
+const seta = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
+$('#menu').innerHTML = D.menu.map((m, i) => {
+  const estilo = m.cor ? `style="--c:${esc(m.cor)}"` : '';
+  if (!m.colunas) return `<li${m.destaque ? ' class="menu-destaque"' : ''}><a href="${esc(m.url)}" ${estilo}>${esc(m.nome)}</a></li>`;
+  return `<li>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="sub-${i}" ${estilo}>${esc(m.nome)}${seta}</button>
+    <div class="sub" id="sub-${i}" ${estilo} hidden><div class="container sub-in">${m.colunas.map((c) => `
+      <div><h3>${esc(c.titulo)}</h3><ul>${c.links.map((l) =>
+        `<li><a href="${esc(l.url)}"${/^Todas/.test(l.nome) ? ' data-todas' : ''}>${esc(l.nome)}</a></li>`).join('')}</ul></div>`).join('')}
+    </div></div>
+  </li>`;
+}).join('');
+const menuBtns = [...document.querySelectorAll('.menu-btn')];
+const abrirSub = (btn, abrir) => {
+  menuBtns.forEach((b) => {
+    const sim = b === btn && abrir;
+    b.setAttribute('aria-expanded', sim);
+    document.getElementById(b.getAttribute('aria-controls')).hidden = !sim;
+  });
+};
+menuBtns.forEach((b) => b.addEventListener('click', () => abrirSub(b, b.getAttribute('aria-expanded') !== 'true')));
+document.addEventListener('click', (e) => { if (!e.target.closest('.menu')) abrirSub(null, false); });
+document.addEventListener('keydown', (e) => {
+  const aberto = menuBtns.find((b) => b.getAttribute('aria-expanded') === 'true');
+  if (e.key === 'Escape' && aberto) { abrirSub(null, false); aberto.focus(); }
+});
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  let timer;
+  menuBtns.forEach((b) => {
+    const li = b.parentElement;
+    li.addEventListener('mouseenter', () => { clearTimeout(timer); abrirSub(b, true); });
+    li.addEventListener('mouseleave', () => { timer = setTimeout(() => abrirSub(null, false), 200); });
+  });
+}
+
 // ---------- Carrinho (só o contador; o carrinho de verdade é da plataforma) ----------
 let itensCarrinho = 0;
 const avisoCarrinho = Object.assign(document.createElement('p'), { className: 'sr', role: 'status' });

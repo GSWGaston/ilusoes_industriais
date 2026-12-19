@@ -34,6 +34,7 @@ node --test
 ## Dados (`data/home.json`)
 
 - `loja`: endereço, contatos e `horarios` (`dia`: 0 = domingo … 6 = sábado; `abre`/`fecha` como `null` = fechado).
+- `menu`: a barra principal. Item com `colunas` vira submenu (cada coluna tem `titulo` e `links`); item com `url` é link direto; `destaque: true` deixa em negrito; `cor` é a bolinha do jogo.
 - `jogos`: id, nome, `cor` (fundo) e `corTexto` (texto sobre a cor). A cor de cada jogo vem daqui.
 - `eventos`: o evento com `"destaque": true` (e `descricao`) aparece no cartão dourado do topo. Campos: `tipo` (`torneio` ou `livre`), `jogo`, `titulo`, `formato`, `data` (`AAAA-MM-DDTHH:MM`), `preco`, `vagasTotal` e `vagasRestantes`.
   Com 20% ou menos das vagas restando o evento aparece como “Lotando”; com 0, como “Esgotado”, com o botão de lista de espera.

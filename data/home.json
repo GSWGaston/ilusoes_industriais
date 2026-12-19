@@ -529,5 +529,418 @@
       "imagem": "",
       "url": "#"
     }
+  ],
+  "menu": [
+    {
+      "nome": "Pokémon",
+      "cor": "#F2B705",
+      "colunas": [
+        {
+          "titulo": "Cartas avulsas",
+          "links": [
+            {
+              "nome": "Todos os cards",
+              "url": "#"
+            },
+            {
+              "nome": "Reinado Delta",
+              "url": "#"
+            },
+            {
+              "nome": "Celebração de 30 Anos",
+              "url": "#"
+            },
+            {
+              "nome": "Gem Pack Volume 6",
+              "url": "#"
+            },
+            {
+              "nome": "Storm Emeralda",
+              "url": "#"
+            },
+            {
+              "nome": "Escuridão Absoluta",
+              "url": "#"
+            },
+            {
+              "nome": "Todas as edições",
+              "url": "#"
+            }
+          ]
+        },
+        {
+          "titulo": "Produtos selados",
+          "links": [
+            {
+              "nome": "Boosters",
+              "url": "#"
+            },
+            {
+              "nome": "Caixas de boosters",
+              "url": "#"
+            },
+            {
+              "nome": "Caixas e coleções especiais",
+              "url": "#"
+            },
+            {
+              "nome": "Decks",
+              "url": "#"
+            },
+            {
+              "nome": "Triple/Quad Packs",
+              "url": "#"
+            },
+            {
+              "nome": "Coleção Treinador Avançado",
+              "url": "#"
+            },
+            {
+              "nome": "Kits de lançamento",
+              "url": "#"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Magic",
+      "cor": "#E8590C",
+      "colunas": [
+        {
+          "titulo": "Cartas avulsas",
+          "links": [
+            {
+              "nome": "Todos os cards",
+              "url": "#"
+            },
+            {
+              "nome": "Star Trek",
+              "url": "#"
+            },
+            {
+              "nome": "Star Trek (Klingon Frame)",
+              "url": "#"
+            },
+            {
+              "nome": "Star Trek (Classic Enterprise)",
+              "url": "#"
+            },
+            {
+              "nome": "Star Trek (Station Land)",
+              "url": "#"
+            },
+            {
+              "nome": "Star Trek (Scene Cards)",
+              "url": "#"
+            },
+            {
+              "nome": "Stardates Cards",
+              "url": "#"
+            },
+            {
+              "nome": "Todas as edições",
+              "url": "#"
+            }
+          ]
+        },
+        {
+          "titulo": "Produtos selados",
+          "links": [
+            {
+              "nome": "Bundles (Fat Packs)",
+              "url": "#"
+            },
+            {
+              "nome": "Decks",
+              "url": "#"
+            },
+            {
+              "nome": "Caixas de boosters",
+              "url": "#"
+            },
+            {
+              "nome": "Boosters",
+              "url": "#"
+            },
+            {
+              "nome": "Kits de prerelease",
+              "url": "#"
+            },
+            {
+              "nome": "Coleções especiais",
+              "url": "#"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Yu-Gi-Oh!",
+      "cor": "#8B5CF6",
+      "colunas": [
+        {
+          "titulo": "Cartas avulsas",
+          "links": [
+            {
+              "nome": "Todos os cards",
+              "url": "#"
+            },
+            {
+              "nome": "Vencedores Gloriosos",
+              "url": "#"
+            },
+            {
+              "nome": "Maestros Magníficos",
+              "url": "#"
+            },
+            {
+              "nome": "Mais Além dos Corajosos",
+              "url": "#"
+            },
+            {
+              "nome": "Monstros Magníficos",
+              "url": "#"
+            },
+            {
+              "nome": "Legendary Arc-V Decks – Lunalight",
+              "url": "#"
+            },
+            {
+              "nome": "Legendary Arc-V Decks – Odd-Eyes",
+              "url": "#"
+            },
+            {
+              "nome": "Todas as edições",
+              "url": "#"
+            }
+          ]
+        },
+        {
+          "titulo": "Produtos selados",
+          "links": [
+            {
+              "nome": "Decks",
+              "url": "#"
+            },
+            {
+              "nome": "Boosters",
+              "url": "#"
+            },
+            {
+              "nome": "Caixas de boosters",
+              "url": "#"
+            },
+            {
+              "nome": "Latas",
+              "url": "#"
+            },
+            {
+              "nome": "Edições especiais",
+              "url": "#"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Lorcana",
+      "cor": "#3B82F6",
+      "colunas": [
+        {
+          "titulo": "Cartas avulsas",
+          "links": [
+            {
+              "nome": "Todos os cards",
+              "url": "#"
+            },
+            {
+              "nome": "Hyperia City",
+              "url": "#"
+            },
+            {
+              "nome": "Attack of the Vine!",
+              "url": "#"
+            },
+            {
+              "nome": "Wilds Unknown",
+              "url": "#"
+            },
+            {
+              "nome": "Winterspell",
+              "url": "#"
+            },
+            {
+              "nome": "Whispers in the Well",
+              "url": "#"
+            },
+            {
+              "nome": "Fabled",
+              "url": "#"
+            },
+            {
+              "nome": "Todas as edições",
+              "url": "#"
+            }
+          ]
+        },
+        {
+          "titulo": "Produtos selados",
+          "links": [
+            {
+              "nome": "Booster Box",
+              "url": "#"
+            },
+            {
+              "nome": "Booster",
+              "url": "#"
+            },
+            {
+              "nome": "Decks",
+              "url": "#"
+            },
+            {
+              "nome": "Deck Box",
+              "url": "#"
+            },
+            {
+              "nome": "Playmat",
+              "url": "#"
+            },
+            {
+              "nome": "Sleeve",
+              "url": "#"
+            },
+            {
+              "nome": "Pastas",
+              "url": "#"
+            },
+            {
+              "nome": "Produtos especiais",
+              "url": "#"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Battle Scenes",
+      "cor": "#E11D48",
+      "colunas": [
+        {
+          "titulo": "Cartas avulsas",
+          "links": [
+            {
+              "nome": "Todos os cards",
+              "url": "#"
+            },
+            {
+              "nome": "Confronto Aracnídeo",
+              "url": "#"
+            },
+            {
+              "nome": "Forças Estelares",
+              "url": "#"
+            },
+            {
+              "nome": "Battle Royal",
+              "url": "#"
+            },
+            {
+              "nome": "Todas as edições",
+              "url": "#"
+            }
+          ]
+        },
+        {
+          "titulo": "Produtos selados",
+          "links": [
+            {
+              "nome": "Confronto Aracnídeo – Deck",
+              "url": "#"
+            },
+            {
+              "nome": "Master Box – Confronto Aracnídeo",
+              "url": "#"
+            },
+            {
+              "nome": "Master Box – Forças Estelares",
+              "url": "#"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Acessórios",
+      "cor": "#22C55E",
+      "colunas": [
+        {
+          "titulo": "Proteção",
+          "links": [
+            {
+              "nome": "Sleeves tamanho small (Yu-Gi-Oh!)",
+              "url": "#"
+            },
+            {
+              "nome": "Sleeves e protetores (Magic e Pokémon)",
+              "url": "#"
+            },
+            {
+              "nome": "Dragon Shield standard (Magic e Pokémon)",
+              "url": "#"
+            },
+            {
+              "nome": "Dragon Shield Mini (Yu-Gi-Oh!, Vanguard)",
+              "url": "#"
+            }
+          ]
+        },
+        {
+          "titulo": "Para jogar e guardar",
+          "links": [
+            {
+              "nome": "Deck boxes",
+              "url": "#"
+            },
+            {
+              "nome": "Pastas, fichários e folhas",
+              "url": "#"
+            },
+            {
+              "nome": "Dados e marcadores",
+              "url": "#"
+            },
+            {
+              "nome": "Playmats",
+              "url": "#"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Boardgames",
+      "url": "#outros"
+    },
+    {
+      "nome": "Funko Pops",
+      "url": "#outros"
+    },
+    {
+      "nome": "Pré-vendas",
+      "url": "#lancamentos",
+      "destaque": true
+    },
+    {
+      "nome": "Torneios",
+      "url": "#agenda",
+      "destaque": true
+    },
+    {
+      "nome": "Venda suas cartas",
+      "url": "#buylist",
+      "destaque": true
+    }
   ]
 }
