@@ -1,5 +1,5 @@
 import { brl, data, filtrarTabuleiro, paginas } from './lib.js';
-import { $, esc, imagem, agora, botaoAdd } from './comum.js';
+import { $, esc, imagem, agora, botaoAdd, botaoFav } from './comum.js';
 
 // Páginas de produtos (boardgames, Funko Pops, mangás, figures): categorias em abas, filtros, paginação.
 // Cada página diz no <main> de onde vêm os dados e como chamar os itens (data-dados, data-um, data-varios, data-foto).
@@ -90,6 +90,7 @@ function jogoHTML(j) {
     <div class="bg-img-caixa">
       ${imagem(j.imagem, j.nome, 'bg-img', esc(cfg.foto ?? 'foto'))}
       ${nova ? '<span class="selo nova">Novidade</span>' : ''}
+      ${botaoFav({ id: j.id, nome: j.nome, preco: j.preco, imagem: j.imagem, max: j.quantidade, url: `${location.pathname.split('/').pop()}?busca=${encodeURIComponent(j.nome)}` }, $('h1').textContent, [j.categoria, j.editora].join(' · '))}
     </div>
     <div class="bg-txt">
       <span class="bg-cat">${esc(j.categoria)}</span>

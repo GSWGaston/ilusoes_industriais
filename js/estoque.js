@@ -1,5 +1,5 @@
 import { brl, data, filtrarCartas, paginas } from './lib.js';
-import { carregarEstoque, $, esc, cor, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, itemDeCarta } from './comum.js';
+import { carregarEstoque, $, esc, cor, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, itemDeCarta, botaoFav } from './comum.js';
 
 const cartas = await carregarEstoque();
 const form = $('#est-filtros');
@@ -102,6 +102,7 @@ function cartaHTML(c) {
       <div class="ecarta-img">
         ${imagem(c.imagem, `${c.nome} – ${c.colecao}`, 'carta-img', 'imagem da carta')}
         ${c.foil ? '<span class="selo-foil">Foil</span>' : ''}${nova ? '<span class="nova">Nova</span>' : ''}
+        ${botaoFav(itemDeCarta(c), j.nome, [c.colecao, c.foil && 'Foil', IDIOMA[c.idioma], c.condicao].filter(Boolean).join(' · '))}
       </div>
       <div class="ecarta-txt">
         <h2><button type="button" class="ecarta-abrir" data-abrir="${esc(c.id)}" aria-haspopup="dialog">${esc(c.nome)}</button></h2>

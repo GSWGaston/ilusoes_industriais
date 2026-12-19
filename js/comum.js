@@ -158,6 +158,34 @@ addEventListener('storage', (e) => { if (e.key === 'carrinho') { try { carrinho 
 const botaoAdd = (item, rotulo = 'Adicionar ao carrinho', extra = '') =>
   `<button type="button" class="btn btn-add" data-item="${esc(JSON.stringify(item))}" data-rotulo="${rotulo}" ${extra} aria-label="${rotulo}: ${esc(item.nome)}">${rotulo}</button>`;
 
+// ---------- Favoritos (guardados no navegador) ----------
+// Cada favorito guarda o item do carrinho + categoria (aba da página de favoritos) + linha de detalhe + quando entrou.
+// shortcut: guarda preço e estoque do momento em que favoritou; com API real, buscar o valor atual.
+let favoritos = [];
+try { favoritos = JSON.parse(localStorage.getItem('favoritos')) ?? []; } catch { /* dado estragado: começa vazio */ }
+const ouvintesFav = [];
+const getFavoritos = () => favoritos;
+function salvarFavoritos(lista) {
+  favoritos = lista;
+  localStorage.setItem('favoritos', JSON.stringify(lista));
+  document.querySelectorAll('[data-fav]').forEach((b) => b.setAttribute('aria-pressed', favoritos.some((f) => f.id === b.dataset.fav)));
+  ouvintesFav.forEach((fn) => fn(lista));
+}
+const aoMudarFavoritos = (fn) => ouvintesFav.push(fn);
+addEventListener('storage', (e) => { if (e.key === 'favoritos') salvarFavoritos(JSON.parse(e.newValue ?? '[]')); });
+const coracao = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>';
+const botaoFav = (item, categoria, det = '') => {
+  const fav = { ...item, categoria, det };
+  return `<button type="button" class="fav" data-fav="${esc(item.id)}" data-fav-item="${esc(JSON.stringify(fav))}" aria-pressed="${favoritos.some((f) => f.id === item.id)}" aria-label="Favoritar: ${esc(item.nome)}">${coracao}</button>`;
+};
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-fav]');
+  if (!b) return;
+  const ja = favoritos.some((f) => f.id === b.dataset.fav);
+  salvarFavoritos(ja ? favoritos.filter((f) => f.id !== b.dataset.fav) : [{ ...JSON.parse(b.dataset.favItem), quando: Date.now() }, ...favoritos]);
+  avisoCarrinho.textContent = ja ? 'Removido dos favoritos.' : 'Adicionado aos favoritos.';
+});
+
 // ---------- Chips de filtro por jogo ----------
 function chips(nome, aoMudar) {
   const box = $(`[data-filtro="${nome}"]`);
@@ -211,4 +239,4 @@ input.addEventListener('blur', () => abrir([]));
 
 renderCarrinho();
 
-export { itemDeCarta, detalhe, nomeItem, getCarrinho, salvarCarrinho, aoMudarCarrinho, lixeira, carregarEstoque, $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips };
+export { getFavoritos, salvarFavoritos, aoMudarFavoritos, botaoFav, coracao, itemDeCarta, detalhe, nomeItem, getCarrinho, salvarCarrinho, aoMudarCarrinho, lixeira, carregarEstoque, $, esc, cor, tag, imagem, CONDICAO, IDIOMA, D, jogo, agora, botaoAdd, chips };
