@@ -55,7 +55,7 @@
       "cor": "#F2B705",
       "corTexto": "#2B2100",
       "url": "estoque.html?jogo=pokemon",
-      "imagem": ""
+      "imagem": "img/jogos/pokemon.webp"
     },
     {
       "id": "magic",
@@ -63,7 +63,7 @@
       "cor": "#C2410C",
       "corTexto": "#FFFFFF",
       "url": "estoque.html?jogo=magic",
-      "imagem": ""
+      "imagem": "img/jogos/magic.webp"
     },
     {
       "id": "yugioh",
@@ -71,7 +71,7 @@
       "cor": "#7C3AED",
       "corTexto": "#FFFFFF",
       "url": "estoque.html?jogo=yugioh",
-      "imagem": ""
+      "imagem": "img/jogos/yugioh.webp"
     },
     {
       "id": "lorcana",
@@ -79,7 +79,7 @@
       "cor": "#2563EB",
       "corTexto": "#FFFFFF",
       "url": "estoque.html?jogo=lorcana",
-      "imagem": ""
+      "imagem": "img/jogos/lorcana.webp"
     },
     {
       "id": "outros",
@@ -506,7 +506,7 @@
       "id": "boardgames",
       "nome": "Boardgames",
       "descricao": "Jogos de tabuleiro e expansões",
-      "imagem": "",
+      "imagem": "img/jogos/boardgames.webp",
       "url": "#"
     },
     {
