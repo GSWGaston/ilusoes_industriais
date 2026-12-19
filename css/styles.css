@@ -495,7 +495,7 @@ button.link-seta { background: none; border: 0; padding: 0; font: inherit; font-
 /* ---------- Janela de detalhes da carta ---------- */
 body:has(.modal[open]) { overflow: hidden; }
 .modal {
-  width: min(100% - 1.5rem, 980px); max-height: calc(100dvh - 1.5rem); padding: 0; overflow: auto;
+  width: min(100% - 1.5rem, 1140px); max-height: calc(100dvh - 1.5rem); padding: 0; overflow: auto;
   background: var(--superficie); color: var(--texto); border: 1px solid var(--borda); border-radius: 14px;
   box-shadow: 0 30px 80px rgb(0 0 0 / .7);
 }
@@ -517,17 +517,21 @@ body:has(.modal[open]) { overflow: hidden; }
 .modal-h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--texto2); margin-top: .5rem; }
 
 .versoes { width: 100%; align-self: stretch; border-collapse: collapse; font-size: .875rem; }
-.versoes th { text-align: left; font-size: .75rem; font-weight: 700; color: var(--texto2); padding: .5rem; background: var(--superficie2); }
-.versoes td { padding: .6rem .5rem; border-top: 1px solid var(--borda); vertical-align: middle; }
+.versoes th { text-align: left; font-size: .75rem; font-weight: 700; color: var(--texto2); padding: .5rem .4rem; background: var(--superficie2); }
+.versoes td { padding: .6rem .4rem; border-top: 1px solid var(--borda); vertical-align: middle; }
 .versoes td small { color: var(--texto2); }
 .versoes .atual { background: color-mix(in srgb, var(--c) 10%, transparent); }
 .versoes .preco { font-size: 1rem; }
 .versoes .comprar { display: flex; gap: .4rem; align-items: center; justify-content: flex-end; }
-.versoes input[type=number] { width: 4.2rem; min-height: 40px; padding: 0 .4rem; border: 1px solid var(--borda); border-radius: 6px; background: var(--fundo); color: var(--texto); font: inherit; }
+.versoes input[type=number] { width: 3.6rem; min-height: 40px; padding: 0 .4rem; border: 1px solid var(--borda); border-radius: 6px; background: var(--fundo); color: var(--texto); font: inherit; }
 .versoes .btn-add { min-height: 40px; }
+@media (min-width: 960px) {
+  .versoes th, .versoes td { white-space: nowrap; }
+  .versoes td small { margin-left: .35rem; }
+}
 
 /* No celular cada versão vira um bloco com rótulos. */
-@media (max-width: 639px) {
+@media (max-width: 959px) {
   .versoes thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .versoes, .versoes tbody, .versoes tr, .versoes td { display: block; }
   .versoes tr { border: 1px solid var(--borda); border-radius: 8px; margin-bottom: .6rem; padding: .3rem .6rem; }
@@ -537,7 +541,7 @@ body:has(.modal[open]) { overflow: hidden; }
   .versoes .comprar { justify-content: stretch; padding-top: .5rem; }
   .versoes .comprar .btn-add { flex: 1; }
 }
-@media (min-width: 760px) {
-  .modal-grade { grid-template-columns: 260px 1fr; padding: 1.75rem; }
+@media (min-width: 1200px) {
+  .modal-grade { grid-template-columns: 200px 1fr; padding: 1.75rem; }
   .modal-img { width: 100%; align-self: start; }
 }
