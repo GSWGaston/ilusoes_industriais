@@ -86,7 +86,8 @@ document.body.append(avisoCarrinho);
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-add]');
   if (!b) return;
-  itensCarrinho++;
+  // Quantidade escolhida num campo ligado ao botão (data-qtd = id do campo); sem campo, soma 1.
+  itensCarrinho += Number(b.dataset.qtd && document.getElementById(b.dataset.qtd)?.value) || 1;
   $('#carrinho-qtd').hidden = false;
   $('#carrinho-qtd').textContent = itensCarrinho;
   avisoCarrinho.textContent = `${b.dataset.add} adicionado ao carrinho. ${itensCarrinho} ${itensCarrinho === 1 ? 'item' : 'itens'} no carrinho.`;

@@ -25,10 +25,10 @@ node --test
 | Arquivo | O que tem |
 |---|---|
 | `index.html` | Estrutura da página e textos fixos (hero, buylist, “como funciona”) |
-| `estoque.html` | Página de estoque: abas por jogo, filtros avançados, grade ou lista, paginação |
+| `estoque.html` | Página de estoque: abas por jogo, filtros avançados, grade ou lista, paginação. Clicar numa carta abre uma janela com todas as versões dela (edição, idioma, condição, Foil/Promo, estoque, preço, quantidade e Comprar) |
 | `js/comum.js` | O que as duas páginas compartilham: dados da loja, menu, carrinho, busca do topo |
 | `js/estoque.js` | Monta a página de estoque. O estado dos filtros fica no endereço (`?jogo=magic&colecao=...`) |
-| `data/estoque.json` | Cartas de exemplo do estoque (135, geradas). Campos: `jogo`, `nome`, `colecao`, `numero`, `raridade`, `tipo` (tipo do Pokémon, cor do Magic, tipo do Yu-Gi-Oh!, tinta do Lorcana), `condicao`, `idioma`, `foil`, `quantidade` (0 = sem estoque), `preco`, `entrada` |
+| `data/estoque.json` | Cartas de exemplo do estoque (135, geradas). Campos: `jogo`, `nome`, `colecao`, `numero`, `raridade`, `tipo` (tipo do Pokémon, cor do Magic, tipo do Yu-Gi-Oh!, tinta do Lorcana), `condicao`, `idioma`, `foil`, `promo`, `quantidade` (0 = sem estoque), `preco`, `entrada`. Cartas com o mesmo `jogo` e `nome` aparecem juntas na janela como versões |
 | `css/styles.css` | Estilo. Mobile primeiro, com quebras em 640px e 960px |
 | `js/lib.js` | Funções puras: status de vagas, loja aberta/fechada, busca, filtros |
 | `js/main.js` | Monta as seções da home |

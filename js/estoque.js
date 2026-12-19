@@ -80,7 +80,7 @@ navs.forEach((nav) => nav.addEventListener('click', (e) => {
   f.pagina = b.dataset.pagina;
   render();
   grade.scrollIntoView({ block: 'start' });
-  grade.querySelector('a')?.focus({ preventScroll: true });
+  grade.querySelector('[data-abrir]')?.focus({ preventScroll: true });
 }));
 function renderPaginacao(total, atual) {
   const botao = (n, rotulo, conteudo = n) => `<button type="button" data-pagina="${n}" aria-label="${rotulo}">${conteudo}</button>`;
@@ -104,12 +104,13 @@ function cartaHTML(c) {
         ${c.foil ? '<span class="selo-foil">Foil</span>' : ''}${nova ? '<span class="nova">Nova</span>' : ''}
       </div>
       <div class="ecarta-txt">
-        <h2><a href="${esc(c.url)}">${esc(c.nome)}</a></h2>
+        <h2><button type="button" class="ecarta-abrir" data-abrir="${esc(c.id)}" aria-haspopup="dialog">${esc(c.nome)}</button></h2>
         <p class="carta-ed">${esc(c.colecao)} · ${esc(c.numero)}</p>
         <ul class="atributos">
           <li>${esc(c.raridade)}</li>
           <li>${esc(c.tipo)}</li>
           <li><abbr title="${esc(IDIOMA[c.idioma] ?? c.idioma)}">${esc(c.idioma)}</abbr></li>
+          ${c.promo ? '<li class="promo">Promo</li>' : ''}
         </ul>
         <div class="ecarta-linha">
           <span class="disp ${tem ? 'disp-ok' : 'disp-sem'}">${tem ? `Em estoque: ${c.quantidade} un.` : 'Sem estoque'}</span>
@@ -146,7 +147,65 @@ function render() {
   salvarNoEndereco();
 }
 
+// ---------- Janela de detalhes: todas as versões da mesma carta (edição, idioma, condição, extras) ----------
+const modal = $('#carta-modal');
+const extras = (c) => [c.foil && '<span class="selo-foil selo-inline">Foil</span>', c.promo && '<span class="selo selo-promo">Promo</span>'].filter(Boolean).join(' ') || '—';
+function abrirCarta(id) {
+  const c = cartas.find((x) => x.id === id);
+  const j = jogo[c.jogo];
+  // Mesma carta = mesmo jogo e mesmo nome; a clicada vem primeiro, depois por preço.
+  const versoes = cartas.filter((x) => x.jogo === c.jogo && x.nome === c.nome)
+    .sort((a, b) => (a.id === id ? -1 : b.id === id ? 1 : a.preco - b.preco));
+  const disponiveis = versoes.filter((v) => v.quantidade > 0);
+  const aPartir = disponiveis.length ? Math.min(...disponiveis.map((v) => v.preco)) : null;
+  $('#modal-conteudo').innerHTML = `<div class="modal-grade" ${cor(j)}>
+    <div class="modal-img">${imagem(c.imagem, `${c.nome} – ${c.colecao}`, 'carta-img', 'imagem da carta')}</div>
+    <div class="modal-info">
+      <span class="tag" ${cor(j)}>${esc(j.nome)}</span>
+      <h2 id="modal-titulo">${esc(c.nome)}</h2>
+      <p class="modal-sub">${esc(c.colecao)} · #${esc(c.numero)}</p>
+      <ul class="atributos modal-tags">
+        <li>${esc(c.raridade)}</li><li>${esc(c.tipo)}</li>
+        ${c.foil ? '<li class="foil">Foil</li>' : ''}${c.promo ? '<li class="promo">Promo</li>' : ''}
+      </ul>
+      <p class="modal-preco">${aPartir == null ? '<span class="disp disp-sem">Sem estoque no momento</span>'
+        : `<small>${disponiveis.length > 1 ? 'A partir de' : 'Preço'}</small> ${brl(aPartir)}`}</p>
+      <h3 class="modal-h3">${versoes.length === 1 ? 'Versão disponível' : `${versoes.length} versões desta carta`}</h3>
+      <table class="versoes">
+        <thead><tr><th scope="col">Edição</th><th scope="col">Idioma</th><th scope="col">Condição</th><th scope="col">Extras</th><th scope="col">Estoque</th><th scope="col">Preço</th><th scope="col"><span class="sr">Comprar</span></th></tr></thead>
+        <tbody>${versoes.map((v) => `<tr${v.id === id ? ' class="atual"' : ''}>
+          <td data-rotulo="Edição"><span>${esc(v.colecao)} <small>#${esc(v.numero)}</small></span></td>
+          <td data-rotulo="Idioma">${esc(IDIOMA[v.idioma] ?? v.idioma)}</td>
+          <td data-rotulo="Condição"><abbr class="cond" title="${esc(CONDICAO[v.condicao] ?? v.condicao)}">${esc(v.condicao)}</abbr></td>
+          <td data-rotulo="Extras">${extras(v)}</td>
+          <td data-rotulo="Estoque">${v.quantidade > 0 ? `${v.quantidade} un.` : '<span class="disp disp-sem">Sem estoque</span>'}</td>
+          <td data-rotulo="Preço" class="preco">${brl(v.preco)}</td>
+          <td><div class="comprar">${v.quantidade > 0
+            ? `<label class="sr" for="qtd-${esc(v.id)}">Quantidade</label>
+               <input id="qtd-${esc(v.id)}" type="number" min="1" max="${v.quantidade}" value="1" inputmode="numeric">
+               <button type="button" class="btn btn-add" data-add="${esc(v.nome)}" data-qtd="qtd-${esc(v.id)}" data-rotulo="Comprar"
+                 aria-label="Comprar ${esc(v.nome)}, ${esc(v.colecao)}, ${esc(IDIOMA[v.idioma] ?? v.idioma)}, ${esc(v.condicao)}">Comprar</button>`
+            : `<button type="button" class="btn btn-sec btn-add" data-avise="${esc(v.nome)}">Avise-me</button>`}</div></td>
+        </tr>`).join('')}</tbody>
+      </table>
+    </div>
+  </div>`;
+  modal.showModal();
+}
+// Quantidade nunca passa do estoque.
+modal.addEventListener('change', (e) => {
+  const q = e.target.closest('input[type=number]');
+  if (q) q.value = Math.min(Math.max(1, Math.round(q.value) || 1), Number(q.max));
+});
+modal.addEventListener('click', (e) => {
+  if (e.target === modal || e.target.closest('.modal-fechar')) modal.close(); // clique fora da janela ou no ×
+  const b = e.target.closest('[data-avise]');
+  if (b) { b.textContent = 'Vamos avisar você ✓'; b.disabled = true; }
+});
+
 grade.addEventListener('click', (e) => {
+  const abrir = e.target.closest('[data-abrir]');
+  if (abrir) abrirCarta(abrir.dataset.abrir);
   if (e.target.closest('[data-limpar]')) form.reset();
   const b = e.target.closest('[data-avise]');
   if (!b) return;

@@ -15,7 +15,8 @@
    "preco": 887.9,
    "entrada": "2026-11-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e2",
@@ -32,7 +33,8 @@
    "preco": 782.9,
    "entrada": "2026-11-19",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e3",
@@ -49,7 +51,8 @@
    "preco": 315.9,
    "entrada": "2026-11-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e4",
@@ -66,7 +69,8 @@
    "preco": 120.9,
    "entrada": "2026-12-19",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e5",
@@ -83,7 +87,8 @@
    "preco": 1089.9,
    "entrada": "2026-12-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e6",
@@ -100,7 +105,8 @@
    "preco": 7.3,
    "entrada": "2026-11-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e7",
@@ -117,7 +123,8 @@
    "preco": 417.9,
    "entrada": "2026-12-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e8",
@@ -134,7 +141,8 @@
    "preco": 2.3,
    "entrada": "2026-12-12",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e9",
@@ -151,7 +159,8 @@
    "preco": 68.9,
    "entrada": "2026-12-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e10",
@@ -168,7 +177,8 @@
    "preco": 54.9,
    "entrada": "2026-12-08",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e11",
@@ -185,7 +195,8 @@
    "preco": 23.9,
    "entrada": "2026-11-14",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e12",
@@ -202,7 +213,8 @@
    "preco": 625.9,
    "entrada": "2026-12-13",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e13",
@@ -219,7 +231,8 @@
    "preco": 751.9,
    "entrada": "2026-11-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e14",
@@ -236,7 +249,8 @@
    "preco": 1.9,
    "entrada": "2026-12-12",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e15",
@@ -253,7 +267,8 @@
    "preco": 520.9,
    "entrada": "2026-12-16",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e16",
@@ -270,7 +285,8 @@
    "preco": 60.9,
    "entrada": "2026-11-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e17",
@@ -287,7 +303,8 @@
    "preco": 856.9,
    "entrada": "2026-11-08",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e18",
@@ -304,7 +321,8 @@
    "preco": 1189.9,
    "entrada": "2026-12-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e19",
@@ -321,7 +339,8 @@
    "preco": 188.9,
    "entrada": "2026-12-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e20",
@@ -338,7 +357,8 @@
    "preco": 312.9,
    "entrada": "2026-12-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e21",
@@ -355,7 +375,8 @@
    "preco": 1999.9,
    "entrada": "2026-11-05",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e22",
@@ -372,7 +393,8 @@
    "preco": 0.9,
    "entrada": "2026-11-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e23",
@@ -389,7 +411,8 @@
    "preco": 2.5,
    "entrada": "2026-12-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e24",
@@ -406,7 +429,8 @@
    "preco": 302.9,
    "entrada": "2026-12-19",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e25",
@@ -423,7 +447,8 @@
    "preco": 1299.9,
    "entrada": "2026-11-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e26",
@@ -440,7 +465,8 @@
    "preco": 56.9,
    "entrada": "2026-11-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e27",
@@ -457,7 +483,8 @@
    "preco": 1.1,
    "entrada": "2026-11-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e28",
@@ -474,7 +501,8 @@
    "preco": 627.9,
    "entrada": "2026-12-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e29",
@@ -491,7 +519,8 @@
    "preco": 219.9,
    "entrada": "2026-11-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e30",
@@ -508,7 +537,8 @@
    "preco": 25.9,
    "entrada": "2026-12-16",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e31",
@@ -525,7 +555,8 @@
    "preco": 100.9,
    "entrada": "2026-12-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e32",
@@ -542,7 +573,8 @@
    "preco": 169.9,
    "entrada": "2026-11-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e33",
@@ -559,7 +591,8 @@
    "preco": 247.9,
    "entrada": "2026-12-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e34",
@@ -576,7 +609,8 @@
    "preco": 442.9,
    "entrada": "2026-12-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e35",
@@ -593,7 +627,8 @@
    "preco": 23.9,
    "entrada": "2026-12-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e36",
@@ -610,7 +645,8 @@
    "preco": 20.9,
    "entrada": "2026-11-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e37",
@@ -627,7 +663,8 @@
    "preco": 1358.9,
    "entrada": "2026-11-17",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e38",
@@ -644,7 +681,8 @@
    "preco": 864.9,
    "entrada": "2026-12-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e39",
@@ -661,7 +699,8 @@
    "preco": 114.9,
    "entrada": "2026-12-14",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e40",
@@ -678,7 +717,8 @@
    "preco": 21.9,
    "entrada": "2026-11-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e41",
@@ -695,7 +735,8 @@
    "preco": 395.9,
    "entrada": "2026-12-13",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e42",
@@ -712,7 +753,8 @@
    "preco": 15.9,
    "entrada": "2026-12-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e43",
@@ -729,7 +771,8 @@
    "preco": 217.9,
    "entrada": "2026-12-11",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e44",
@@ -746,7 +789,8 @@
    "preco": 678.9,
    "entrada": "2026-11-19",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e45",
@@ -763,7 +807,8 @@
    "preco": 60.9,
    "entrada": "2026-11-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e46",
@@ -780,7 +825,8 @@
    "preco": 15.9,
    "entrada": "2026-12-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e47",
@@ -797,7 +843,8 @@
    "preco": 2.6,
    "entrada": "2026-12-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e48",
@@ -814,7 +861,8 @@
    "preco": 2.0,
    "entrada": "2026-12-02",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e49",
@@ -831,7 +879,8 @@
    "preco": 99.9,
    "entrada": "2026-12-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e50",
@@ -848,7 +897,8 @@
    "preco": 3.0,
    "entrada": "2026-12-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e51",
@@ -865,7 +915,8 @@
    "preco": 86.9,
    "entrada": "2026-12-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e52",
@@ -882,7 +933,8 @@
    "preco": 36.9,
    "entrada": "2026-11-14",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e53",
@@ -899,7 +951,8 @@
    "preco": 48.9,
    "entrada": "2026-11-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e54",
@@ -916,7 +969,8 @@
    "preco": 48.9,
    "entrada": "2026-12-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e55",
@@ -933,7 +987,8 @@
    "preco": 2.6,
    "entrada": "2026-12-14",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e56",
@@ -950,7 +1005,8 @@
    "preco": 2.5,
    "entrada": "2026-11-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e57",
@@ -967,7 +1023,8 @@
    "preco": 52.9,
    "entrada": "2026-12-13",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e58",
@@ -984,7 +1041,8 @@
    "preco": 11.9,
    "entrada": "2026-12-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e59",
@@ -1001,7 +1059,8 @@
    "preco": 15.9,
    "entrada": "2026-11-11",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e60",
@@ -1018,7 +1077,8 @@
    "preco": 13.9,
    "entrada": "2026-11-16",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e61",
@@ -1035,7 +1095,8 @@
    "preco": 65.9,
    "entrada": "2026-12-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e62",
@@ -1052,7 +1113,8 @@
    "preco": 0.8,
    "entrada": "2026-12-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e63",
@@ -1069,7 +1131,8 @@
    "preco": 22.9,
    "entrada": "2026-11-05",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e64",
@@ -1086,7 +1149,8 @@
    "preco": 17.9,
    "entrada": "2026-11-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e65",
@@ -1103,7 +1167,8 @@
    "preco": 1.3,
    "entrada": "2026-12-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e66",
@@ -1120,7 +1185,8 @@
    "preco": 71.9,
    "entrada": "2026-12-02",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e67",
@@ -1137,7 +1203,8 @@
    "preco": 1.0,
    "entrada": "2026-11-11",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e68",
@@ -1154,7 +1221,8 @@
    "preco": 118.9,
    "entrada": "2026-12-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e69",
@@ -1171,7 +1239,8 @@
    "preco": 15.9,
    "entrada": "2026-11-05",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e70",
@@ -1188,7 +1257,8 @@
    "preco": 53.9,
    "entrada": "2026-12-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e71",
@@ -1205,7 +1275,8 @@
    "preco": 2.8,
    "entrada": "2026-12-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e72",
@@ -1222,7 +1293,8 @@
    "preco": 0.5,
    "entrada": "2026-12-12",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e73",
@@ -1239,7 +1311,8 @@
    "preco": 85.9,
    "entrada": "2026-12-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e74",
@@ -1256,7 +1329,8 @@
    "preco": 94.9,
    "entrada": "2026-11-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e75",
@@ -1273,7 +1347,8 @@
    "preco": 47.9,
    "entrada": "2026-11-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e76",
@@ -1290,7 +1365,8 @@
    "preco": 7.1,
    "entrada": "2026-11-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e77",
@@ -1307,7 +1383,8 @@
    "preco": 18.9,
    "entrada": "2026-11-08",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e78",
@@ -1324,7 +1401,8 @@
    "preco": 55.9,
    "entrada": "2026-12-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e79",
@@ -1341,7 +1419,8 @@
    "preco": 6.8,
    "entrada": "2026-11-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e80",
@@ -1358,7 +1437,8 @@
    "preco": 2.4,
    "entrada": "2026-11-08",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e81",
@@ -1375,7 +1455,8 @@
    "preco": 11.9,
    "entrada": "2026-11-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e82",
@@ -1392,7 +1473,8 @@
    "preco": 0.8,
    "entrada": "2026-11-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e83",
@@ -1409,7 +1491,8 @@
    "preco": 505.9,
    "entrada": "2026-11-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e84",
@@ -1426,7 +1509,8 @@
    "preco": 615.9,
    "entrada": "2026-11-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e85",
@@ -1443,7 +1527,8 @@
    "preco": 51.9,
    "entrada": "2026-11-14",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e86",
@@ -1460,7 +1545,8 @@
    "preco": 2.5,
    "entrada": "2026-12-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e87",
@@ -1477,7 +1563,8 @@
    "preco": 243.9,
    "entrada": "2026-12-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e88",
@@ -1494,7 +1581,8 @@
    "preco": 195.9,
    "entrada": "2026-12-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e89",
@@ -1511,7 +1599,8 @@
    "preco": 4.9,
    "entrada": "2026-12-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e90",
@@ -1528,7 +1617,8 @@
    "preco": 16.9,
    "entrada": "2026-11-16",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e91",
@@ -1545,7 +1635,8 @@
    "preco": 21.9,
    "entrada": "2026-12-07",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e92",
@@ -1562,7 +1653,8 @@
    "preco": 80.9,
    "entrada": "2026-11-02",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e93",
@@ -1579,7 +1671,8 @@
    "preco": 449.9,
    "entrada": "2026-12-14",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e94",
@@ -1596,7 +1689,8 @@
    "preco": 65.9,
    "entrada": "2026-12-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e95",
@@ -1613,7 +1707,8 @@
    "preco": 14.9,
    "entrada": "2026-11-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e96",
@@ -1630,7 +1725,8 @@
    "preco": 306.9,
    "entrada": "2026-11-17",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e97",
@@ -1647,7 +1743,8 @@
    "preco": 180.9,
    "entrada": "2026-12-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e98",
@@ -1664,7 +1761,8 @@
    "preco": 20.9,
    "entrada": "2026-12-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e99",
@@ -1681,7 +1779,8 @@
    "preco": 10.9,
    "entrada": "2026-11-13",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e100",
@@ -1698,7 +1797,8 @@
    "preco": 19.9,
    "entrada": "2026-12-15",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e101",
@@ -1715,7 +1815,8 @@
    "preco": 311.9,
    "entrada": "2026-11-12",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e102",
@@ -1732,7 +1833,8 @@
    "preco": 81.9,
    "entrada": "2026-12-19",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e103",
@@ -1749,7 +1851,8 @@
    "preco": 650.9,
    "entrada": "2026-11-05",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e104",
@@ -1766,7 +1869,8 @@
    "preco": 90.9,
    "entrada": "2026-11-14",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e105",
@@ -1783,7 +1887,8 @@
    "preco": 216.9,
    "entrada": "2026-11-05",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e106",
@@ -1800,7 +1905,8 @@
    "preco": 62.9,
    "entrada": "2026-12-19",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e107",
@@ -1817,7 +1923,8 @@
    "preco": 169.9,
    "entrada": "2026-12-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e108",
@@ -1834,7 +1941,8 @@
    "preco": 8.3,
    "entrada": "2026-12-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e109",
@@ -1851,7 +1959,8 @@
    "preco": 219.9,
    "entrada": "2026-12-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e110",
@@ -1868,7 +1977,8 @@
    "preco": 650.9,
    "entrada": "2026-12-02",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e111",
@@ -1885,7 +1995,8 @@
    "preco": 70.9,
    "entrada": "2026-11-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e112",
@@ -1902,7 +2013,8 @@
    "preco": 92.9,
    "entrada": "2026-12-11",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e113",
@@ -1919,7 +2031,8 @@
    "preco": 189.9,
    "entrada": "2026-11-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e114",
@@ -1936,7 +2049,8 @@
    "preco": 244.9,
    "entrada": "2026-11-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e115",
@@ -1953,7 +2067,8 @@
    "preco": 0.8,
    "entrada": "2026-11-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e116",
@@ -1970,7 +2085,8 @@
    "preco": 190.9,
    "entrada": "2026-12-04",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e117",
@@ -1987,7 +2103,8 @@
    "preco": 9.3,
    "entrada": "2026-11-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e118",
@@ -2004,7 +2121,8 @@
    "preco": 45.9,
    "entrada": "2026-12-17",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e119",
@@ -2021,7 +2139,8 @@
    "preco": 222.9,
    "entrada": "2026-11-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e120",
@@ -2038,7 +2157,8 @@
    "preco": 439.9,
    "entrada": "2026-12-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e121",
@@ -2055,7 +2175,8 @@
    "preco": 167.9,
    "entrada": "2026-11-16",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e122",
@@ -2072,7 +2193,8 @@
    "preco": 7.1,
    "entrada": "2026-12-13",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e123",
@@ -2089,7 +2211,8 @@
    "preco": 221.9,
    "entrada": "2026-12-08",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e124",
@@ -2106,7 +2229,8 @@
    "preco": 69.9,
    "entrada": "2026-12-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e125",
@@ -2123,7 +2247,8 @@
    "preco": 404.9,
    "entrada": "2026-11-17",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e126",
@@ -2140,7 +2265,8 @@
    "preco": 10.9,
    "entrada": "2026-12-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e127",
@@ -2157,7 +2283,8 @@
    "preco": 12.9,
    "entrada": "2026-11-10",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e128",
@@ -2174,7 +2301,8 @@
    "preco": 384.9,
    "entrada": "2026-11-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e129",
@@ -2191,7 +2319,8 @@
    "preco": 222.9,
    "entrada": "2026-12-01",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e130",
@@ -2208,7 +2337,8 @@
    "preco": 341.9,
    "entrada": "2026-11-06",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e131",
@@ -2225,7 +2355,8 @@
    "preco": 250.9,
    "entrada": "2026-11-09",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": true
   },
   {
    "id": "e132",
@@ -2242,7 +2373,8 @@
    "preco": 144.9,
    "entrada": "2026-11-13",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e133",
@@ -2259,7 +2391,8 @@
    "preco": 234.9,
    "entrada": "2026-12-18",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e134",
@@ -2276,7 +2409,8 @@
    "preco": 21.9,
    "entrada": "2026-11-13",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   },
   {
    "id": "e135",
@@ -2293,7 +2427,8 @@
    "preco": 415.9,
    "entrada": "2026-11-03",
    "imagem": "",
-   "url": "#"
+   "url": "#",
+   "promo": false
   }
  ]
 }
