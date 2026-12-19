@@ -167,7 +167,7 @@ section[id], [id] { scroll-margin-top: 8.5rem; }
 .ev { display: flex; flex-direction: column; overflow: hidden; background: var(--superficie); border: 1px solid var(--borda); border-radius: 12px; transition: border-color .2s; }
 .ev:hover { border-color: color-mix(in srgb, var(--c) 70%, var(--borda)); }
 /* Arte do evento: imagem do evento, ou um fundo na cor do jogo com o ícone dele até haver foto. */
-.ev-arte { position: relative; aspect-ratio: 16 / 7; display: block;
+.ev-arte { position: relative; aspect-ratio: 16 / 4.2; display: block;
   background: radial-gradient(circle at 75% 40%, color-mix(in srgb, var(--c) 70%, #fff 10%), transparent 65%),
     linear-gradient(135deg, color-mix(in srgb, var(--c) 35%, #0D0D10), #141418); }
 .ev-arte img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -175,12 +175,12 @@ section[id], [id] { scroll-margin-top: 8.5rem; }
 .ev-data { position: absolute; z-index: 1; top: .7rem; left: .7rem; padding: .25rem .55rem; border-radius: 6px; font-size: .8rem; font-weight: 700; text-transform: uppercase;
   background: rgb(10 10 12 / .8); border: 1px solid color-mix(in srgb, var(--c) 60%, transparent); color: #fff; }
 .ev-arte .tag { position: absolute; z-index: 1; left: .7rem; bottom: .6rem; }
-.ev-corpo { display: flex; flex-direction: column; gap: .3rem; padding: .8rem 1rem 1rem; flex: 1; }
+.ev-corpo { display: flex; flex-direction: column; gap: .3rem; padding: .7rem 1rem .85rem; flex: 1; }
 .ev-corpo h3 { font-size: 1.05rem; }
 .ev-formato { color: var(--texto2); font-size: .85rem; }
-.ev-vagas { margin-top: .4rem; font-size: .82rem; font-weight: 600; display: flex; flex-direction: column; gap: .35rem; }
+.ev-vagas { margin-top: .2rem; font-size: .82rem; font-weight: 600; display: flex; flex-direction: column; gap: .35rem; }
 .ev-vagas .barra { max-width: none; }
-.ev-pe { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-top: auto; padding-top: .8rem; }
+.ev-pe { display: flex; align-items: center; justify-content: space-between; gap: .8rem; margin-top: auto; padding-top: .6rem; }
 .ev-preco { font-weight: 800; font-size: 1.1rem; }
 .barra { display: block; height: 5px; width: 100%; max-width: 170px; background: #3A3A44; border-radius: 99px; overflow: hidden; }
 .barra span { display: block; height: 100%; background: var(--ok); }
