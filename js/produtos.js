@@ -1,8 +1,11 @@
 import { brl, data, filtrarTabuleiro, paginas } from './lib.js';
 import { $, esc, imagem, agora, botaoAdd } from './comum.js';
 
-// Página de boardgames: categorias em abas, filtros, paginação. Mesmo padrão da página de estoque.
-const { jogos } = await (await fetch('data/boardgames.json')).json();
+// Páginas de produtos (boardgames, Funko Pops, mangás, figures): categorias em abas, filtros, paginação.
+// Cada página diz no <main> de onde vêm os dados e como chamar os itens (data-dados, data-um, data-varios, data-foto).
+const cfg = document.querySelector('main').dataset;
+const { itens: jogos } = await (await fetch(cfg.dados)).json();
+const qtd = (n) => `${n} ${n === 1 ? cfg.um : cfg.varios}`;
 const form = $('#bg-filtros');
 const grade = $('#bg-grade');
 const navs = document.querySelectorAll('.paginacao');
@@ -36,9 +39,9 @@ $('#bg-categorias').addEventListener('click', (e) => {
 });
 
 // ---------- Filtros ----------
-form.elements.editora.innerHTML = '<option value="todos">Todas</option>' + editoras.map((e) => `<option>${esc(e)}</option>`).join('');
+form.elements.editora.innerHTML = `<option value="todos">${esc(cfg.todas ?? 'Todas')}</option>` + editoras.map((e) => `<option>${esc(e)}</option>`).join('');
 function preencherForm() {
-  for (const k of ['busca', 'ordem', 'jogadores', 'editora', 'porPagina']) form.elements[k].value = f[k];
+  for (const k of ['busca', 'ordem', 'jogadores', 'editora', 'porPagina']) if (form.elements[k]) form.elements[k].value = f[k];
   form.elements.estoque.checked = !!f.estoque;
 }
 form.addEventListener('input', (e) => {
@@ -75,23 +78,23 @@ function renderPaginacao(total, atual) {
 
 // ---------- Jogos ----------
 const jogadores = (j) => (j.jogadoresMin === j.jogadoresMax ? `${j.jogadoresMin}` : `${j.jogadoresMin}–${j.jogadoresMax}`);
+// Boardgames: jogadores, duração e idade. Outros produtos trazem a lista pronta em "detalhes".
+const detalhes = (j) => (j.jogadoresMin
+  ? [`<span aria-hidden="true">👥</span> <span class="sr">Jogadores: </span>${jogadores(j)}`, `<span aria-hidden="true">⏱</span> <span class="sr">Duração: </span>${j.tempo} min`, `<span class="sr">Idade: </span>${j.idade}+`]
+  : (j.detalhes ?? []).map(esc));
 function jogoHTML(j) {
   const tem = j.quantidade > 0;
   const nova = data(j.entrada) >= semanaAtras;
   return `<li class="bg">
     <div class="bg-img-caixa">
-      ${imagem(j.imagem, j.nome, 'bg-img', 'foto da caixa')}
-      ${nova ? '<span class="selo nova">Novo</span>' : ''}
+      ${imagem(j.imagem, j.nome, 'bg-img', esc(cfg.foto ?? 'foto'))}
+      ${nova ? '<span class="selo nova">Novidade</span>' : ''}
     </div>
     <div class="bg-txt">
       <span class="bg-cat">${esc(j.categoria)}</span>
       <h2><a href="${esc(j.url)}">${esc(j.nome)}</a></h2>
       <p class="bg-editora">${esc(j.editora)}</p>
-      <ul class="bg-meta">
-        <li><span aria-hidden="true">👥</span> <span class="sr">Jogadores: </span>${jogadores(j)}</li>
-        <li><span aria-hidden="true">⏱</span> <span class="sr">Duração: </span>${j.tempo} min</li>
-        <li><span class="sr">Idade: </span>${j.idade}+</li>
-      </ul>
+      ${detalhes(j).length ? `<ul class="bg-meta">${detalhes(j).map((d) => `<li>${d}</li>`).join('')}</ul>` : ''}
       <span class="disp ${tem ? 'disp-ok' : 'disp-sem'}">${tem ? (j.quantidade === 1 ? 'Última unidade' : `Em estoque: ${j.quantidade} un.`) : 'Sem estoque'}</span>
       <p class="preco">${brl(j.preco)}</p>
       ${tem ? botaoAdd({ id: j.id, nome: j.nome, preco: j.preco, imagem: j.imagem, max: j.quantidade }, 'Adicionar')
@@ -113,10 +116,10 @@ function render() {
   const pag = Math.min(Math.max(1, Number(f.pagina) || 1), total);
   f.pagina = String(pag);
   const ini = (pag - 1) * por, fim = Math.min(ini + por, lista.length);
-  $('#bg-total').textContent = `${lista.length} ${lista.length === 1 ? 'jogo' : 'jogos'}`;
-  $('#bg-exibindo').textContent = lista.length ? `Exibindo ${ini + 1}–${fim} de ${lista.length} ${lista.length === 1 ? 'jogo' : 'jogos'}` : '';
+  $('#bg-total').textContent = qtd(lista.length);
+  $('#bg-exibindo').textContent = lista.length ? `Exibindo ${ini + 1}–${fim} de ${qtd(lista.length)}` : '';
   grade.innerHTML = lista.slice(ini, fim).map(jogoHTML).join('')
-    || '<li class="vazio">Nenhum jogo encontrado com esses filtros. <button type="button" class="link-seta" data-limpar>Limpar filtros</button></li>';
+    || `<li class="vazio">Nenhum resultado com esses filtros. <button type="button" class="link-seta" data-limpar>Limpar filtros</button></li>`;
   renderPaginacao(total, pag);
   salvarNoEndereco();
 }

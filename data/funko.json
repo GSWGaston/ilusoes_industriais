@@ -1,0 +1,248 @@
+{
+  "itens": [
+    {
+      "id": "f1",
+      "nome": "Josuke Higashikata #1386",
+      "editora": "JoJo's Bizarre Adventure",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 169.9,
+      "quantidade": 3,
+      "entrada": "2026-12-15",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f2",
+      "nome": "Jotaro Kujo #1385",
+      "editora": "JoJo's Bizarre Adventure",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 169.9,
+      "quantidade": 1,
+      "entrada": "2026-12-06",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f3",
+      "nome": "Naruto Uzumaki #727",
+      "editora": "Naruto Shippuden",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 149.9,
+      "quantidade": 6,
+      "entrada": "2026-12-06",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f4",
+      "nome": "Kakashi Hatake #1199",
+      "editora": "Naruto Shippuden",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm",
+        "Exclusivo"
+      ],
+      "preco": 189.9,
+      "quantidade": 1,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f5",
+      "nome": "Tanjiro Kamado #867",
+      "editora": "Demon Slayer",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 169.9,
+      "quantidade": 6,
+      "entrada": "2026-12-02",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f6",
+      "nome": "Nezuko Kamado #868",
+      "editora": "Demon Slayer",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 149.9,
+      "quantidade": 3,
+      "entrada": "2026-12-06",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f7",
+      "nome": "Monkey D. Luffy #1272",
+      "editora": "One Piece",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 169.9,
+      "quantidade": 0,
+      "entrada": "2026-12-02",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f8",
+      "nome": "Goku Super Saiyajin #860",
+      "editora": "Dragon Ball Z",
+      "categoria": "Anime",
+      "detalhes": [
+        "Vinil · 9,5 cm",
+        "Exclusivo"
+      ],
+      "preco": 169.9,
+      "quantidade": 4,
+      "entrada": "2026-12-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f9",
+      "nome": "Pikachu #353",
+      "editora": "Pokémon",
+      "categoria": "Games",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 149.9,
+      "quantidade": 3,
+      "entrada": "2026-12-07",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f10",
+      "nome": "Master Chief #7",
+      "editora": "Halo",
+      "categoria": "Games",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 169.9,
+      "quantidade": 2,
+      "entrada": "2026-12-16",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f11",
+      "nome": "Kratos #1253",
+      "editora": "God of War",
+      "categoria": "Games",
+      "detalhes": [
+        "Vinil · 9,5 cm",
+        "Exclusivo"
+      ],
+      "preco": 169.9,
+      "quantidade": 3,
+      "entrada": "2026-12-09",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f12",
+      "nome": "Homem-Aranha #1157",
+      "editora": "Marvel",
+      "categoria": "Filmes",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 169.9,
+      "quantidade": 0,
+      "entrada": "2026-12-09",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f13",
+      "nome": "Darth Vader #343",
+      "editora": "Star Wars",
+      "categoria": "Filmes",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 129.9,
+      "quantidade": 4,
+      "entrada": "2026-12-10",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f14",
+      "nome": "Harry Potter #01",
+      "editora": "Harry Potter",
+      "categoria": "Filmes",
+      "detalhes": [
+        "Vinil · 9,5 cm",
+        "Exclusivo"
+      ],
+      "preco": 209.9,
+      "quantidade": 0,
+      "entrada": "2026-12-13",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f15",
+      "nome": "Eleven #1238",
+      "editora": "Stranger Things",
+      "categoria": "Séries",
+      "detalhes": [
+        "Vinil · 9,5 cm",
+        "Exclusivo"
+      ],
+      "preco": 189.9,
+      "quantidade": 3,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f16",
+      "nome": "Wandinha #1309",
+      "editora": "Wandinha",
+      "categoria": "Séries",
+      "detalhes": [
+        "Vinil · 9,5 cm"
+      ],
+      "preco": 169.9,
+      "quantidade": 0,
+      "entrada": "2026-12-07",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "f17",
+      "nome": "Freddie Mercury #92",
+      "editora": "Queen",
+      "categoria": "Música",
+      "detalhes": [
+        "Vinil · 9,5 cm",
+        "Exclusivo"
+      ],
+      "preco": 169.9,
+      "quantidade": 3,
+      "entrada": "2026-12-13",
+      "imagem": "",
+      "url": "#"
+    }
+  ]
+}

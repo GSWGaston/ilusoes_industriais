@@ -1,0 +1,409 @@
+{
+  "itens": [
+    {
+      "id": "m1",
+      "nome": "Fullmetal Alchemist – Vol. 01",
+      "editora": "JBC",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Hiromu Arakawa",
+        "Vol. 1"
+      ],
+      "preco": 54.9,
+      "quantidade": 3,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m2",
+      "nome": "One Piece – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Eiichiro Oda",
+        "Vol. 1"
+      ],
+      "preco": 39.9,
+      "quantidade": 6,
+      "entrada": "2026-12-09",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m3",
+      "nome": "Naruto Gold – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Masashi Kishimoto",
+        "Vol. 1"
+      ],
+      "preco": 44.9,
+      "quantidade": 2,
+      "entrada": "2026-12-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m4",
+      "nome": "Naruto Gold – Vol. 02",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Masashi Kishimoto",
+        "Vol. 2"
+      ],
+      "preco": 54.9,
+      "quantidade": 0,
+      "entrada": "2026-12-05",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m5",
+      "nome": "Jujutsu Kaisen – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Gege Akutami",
+        "Vol. 1"
+      ],
+      "preco": 34.9,
+      "quantidade": 0,
+      "entrada": "2026-12-02",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m6",
+      "nome": "Jujutsu Kaisen – Vol. 02",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Gege Akutami",
+        "Vol. 2"
+      ],
+      "preco": 54.9,
+      "quantidade": 3,
+      "entrada": "2026-12-06",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m7",
+      "nome": "Chainsaw Man – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Tatsuki Fujimoto",
+        "Vol. 1"
+      ],
+      "preco": 39.9,
+      "quantidade": 3,
+      "entrada": "2026-12-17",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m8",
+      "nome": "Demon Slayer – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Koyoharu Gotouge",
+        "Vol. 1"
+      ],
+      "preco": 39.9,
+      "quantidade": 3,
+      "entrada": "2026-12-13",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m9",
+      "nome": "Demon Slayer – Vol. 02",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Koyoharu Gotouge",
+        "Vol. 2"
+      ],
+      "preco": 34.9,
+      "quantidade": 3,
+      "entrada": "2026-12-14",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m10",
+      "nome": "Berserk – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Seinen",
+      "detalhes": [
+        "Kentaro Miura",
+        "Vol. 1"
+      ],
+      "preco": 34.9,
+      "quantidade": 2,
+      "entrada": "2026-12-10",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m11",
+      "nome": "Vagabond – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Seinen",
+      "detalhes": [
+        "Takehiko Inoue",
+        "Vol. 1"
+      ],
+      "preco": 34.9,
+      "quantidade": 1,
+      "entrada": "2026-12-06",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m12",
+      "nome": "Vinland Saga – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Seinen",
+      "detalhes": [
+        "Makoto Yukimura",
+        "Vol. 1"
+      ],
+      "preco": 34.9,
+      "quantidade": 0,
+      "entrada": "2026-12-05",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m13",
+      "nome": "Vinland Saga – Vol. 02",
+      "editora": "Panini",
+      "categoria": "Seinen",
+      "detalhes": [
+        "Makoto Yukimura",
+        "Vol. 2"
+      ],
+      "preco": 39.9,
+      "quantidade": 3,
+      "entrada": "2026-12-09",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m14",
+      "nome": "Fruits Basket – Vol. 01",
+      "editora": "JBC",
+      "categoria": "Shojo",
+      "detalhes": [
+        "Natsuki Takaya",
+        "Vol. 1"
+      ],
+      "preco": 44.9,
+      "quantidade": 2,
+      "entrada": "2026-12-13",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m15",
+      "nome": "Fruits Basket – Vol. 02",
+      "editora": "JBC",
+      "categoria": "Shojo",
+      "detalhes": [
+        "Natsuki Takaya",
+        "Vol. 2"
+      ],
+      "preco": 34.9,
+      "quantidade": 0,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m16",
+      "nome": "Sailor Moon – Vol. 01",
+      "editora": "JBC",
+      "categoria": "Shojo",
+      "detalhes": [
+        "Naoko Takeuchi",
+        "Vol. 1"
+      ],
+      "preco": 39.9,
+      "quantidade": 0,
+      "entrada": "2026-12-12",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m17",
+      "nome": "Sailor Moon – Vol. 02",
+      "editora": "JBC",
+      "categoria": "Shojo",
+      "detalhes": [
+        "Naoko Takeuchi",
+        "Vol. 2"
+      ],
+      "preco": 44.9,
+      "quantidade": 4,
+      "entrada": "2026-12-15",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m18",
+      "nome": "Spy x Family – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Tatsuya Endo",
+        "Vol. 1"
+      ],
+      "preco": 54.9,
+      "quantidade": 4,
+      "entrada": "2026-12-05",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m19",
+      "nome": "Spy x Family – Vol. 02",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Tatsuya Endo",
+        "Vol. 2"
+      ],
+      "preco": 54.9,
+      "quantidade": 1,
+      "entrada": "2026-12-05",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m20",
+      "nome": "Frieren – Vol. 01",
+      "editora": "JBC",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Kanehito Yamada",
+        "Vol. 1"
+      ],
+      "preco": 39.9,
+      "quantidade": 4,
+      "entrada": "2026-12-08",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m21",
+      "nome": "Frieren – Vol. 02",
+      "editora": "JBC",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Kanehito Yamada",
+        "Vol. 2"
+      ],
+      "preco": 39.9,
+      "quantidade": 1,
+      "entrada": "2026-12-18",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m22",
+      "nome": "Blue Lock – Vol. 01",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Muneyuki Kaneshiro",
+        "Vol. 1"
+      ],
+      "preco": 54.9,
+      "quantidade": 3,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m23",
+      "nome": "Blue Lock – Vol. 02",
+      "editora": "Panini",
+      "categoria": "Shonen",
+      "detalhes": [
+        "Muneyuki Kaneshiro",
+        "Vol. 2"
+      ],
+      "preco": 54.9,
+      "quantidade": 0,
+      "entrada": "2026-12-04",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m24",
+      "nome": "Dungeon Meshi – Vol. 01",
+      "editora": "NewPOP",
+      "categoria": "Seinen",
+      "detalhes": [
+        "Ryoko Kui",
+        "Vol. 1"
+      ],
+      "preco": 44.9,
+      "quantidade": 1,
+      "entrada": "2026-12-13",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m25",
+      "nome": "Dungeon Meshi – Vol. 02",
+      "editora": "NewPOP",
+      "categoria": "Seinen",
+      "detalhes": [
+        "Ryoko Kui",
+        "Vol. 2"
+      ],
+      "preco": 44.9,
+      "quantidade": 3,
+      "entrada": "2026-12-16",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m26",
+      "nome": "Junji Ito: Uzumaki – Vol. 01",
+      "editora": "Devir",
+      "categoria": "Terror",
+      "detalhes": [
+        "Junji Ito",
+        "Vol. 1"
+      ],
+      "preco": 119.9,
+      "quantidade": 1,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "m27",
+      "nome": "Junji Ito: Uzumaki – Vol. 02",
+      "editora": "Devir",
+      "categoria": "Terror",
+      "detalhes": [
+        "Junji Ito",
+        "Vol. 2"
+      ],
+      "preco": 119.9,
+      "quantidade": 1,
+      "entrada": "2026-12-08",
+      "imagem": "",
+      "url": "#"
+    }
+  ]
+}

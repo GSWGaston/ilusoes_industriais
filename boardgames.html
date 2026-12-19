@@ -10,7 +10,7 @@
   <link rel="preload" href="data/home.json" as="fetch" crossorigin>
   <link rel="preload" href="data/boardgames.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
-  <script type="module" src="js/boardgames.js"></script>
+  <script type="module" src="js/produtos.js"></script>
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -54,7 +54,7 @@
     </nav>
   </header>
 
-  <main id="conteudo" class="pagina-estoque pagina-tabuleiro">
+  <main id="conteudo" class="pagina-estoque pagina-tabuleiro" data-dados="data/boardgames.json" data-um="jogo" data-varios="jogos" data-foto="foto da caixa">
     <div class="container">
       <nav class="migalhas" aria-label="Você está em">
         <ol><li><a href="./">Home</a></li><li><span aria-current="page">Boardgames</span></li></ol>

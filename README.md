@@ -27,7 +27,8 @@ node --test
 | `index.html` | Estrutura da página e textos fixos (hero, buylist, “como funciona”) |
 | `estoque.html` | Página de estoque: abas por jogo, filtros avançados, grade ou lista, paginação. Clicar numa carta abre uma janela com todas as versões dela (edição, idioma, condição, Foil/Promo, estoque, preço, quantidade e Comprar) |
 | `js/comum.js` | O que as duas páginas compartilham: dados da loja, menu, carrinho, busca do topo |
-| `boardgames.html` | Jogos de tabuleiro: abas por categoria, filtros (quantos vão jogar, editora, estoque), paginação. Dados em `data/boardgames.json`, montada por `js/boardgames.js` |
+| `boardgames.html` | Jogos de tabuleiro: abas por categoria, filtros (quantos vão jogar, editora, estoque), paginação. Dados em `data/boardgames.json`, montada por `js/produtos.js` |
+| `funko.html`, `mangas.html`, `figures.html` | Mesmo molde do boardgames (sem o filtro de jogadores). Dados em `data/funko.json`, `data/mangas.json`, `data/figures.json`; o `<main>` diz qual arquivo e os textos (`data-dados`, `data-um`, `data-varios`, `data-foto`, `data-todas`). Cada item: `categoria` (vira aba), `editora` (coleção/editora/fabricante), `detalhes` (linha curta), `imagem` (foto) |
 | `carrinho.html` | Carrinho: itens com quantidade (limitada ao estoque), opção de sleeve, frete, cupom e resumo do pedido |
 | `js/carrinho.js` | Monta a página do carrinho. Os itens ficam guardados no navegador (`localStorage`); o resumo que abre no ícone do carrinho vem de `js/comum.js` |
 | `js/estoque.js` | Monta a página de estoque. O estado dos filtros fica no endereço (`?jogo=magic&colecao=...`) |

@@ -1,0 +1,214 @@
+{
+  "itens": [
+    {
+      "id": "g1",
+      "nome": "Gyro Zeppeli & Valkyrie",
+      "editora": "Medicos",
+      "categoria": "Estátuas e escala",
+      "detalhes": [
+        "JoJo's Bizarre Adventure",
+        "Estátua"
+      ],
+      "preco": 1899.9,
+      "quantidade": 3,
+      "entrada": "2026-12-18",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g2",
+      "nome": "Luffy Gear 5",
+      "editora": "Banpresto",
+      "categoria": "Prize figures",
+      "detalhes": [
+        "One Piece",
+        "Prize figure"
+      ],
+      "preco": 189.9,
+      "quantidade": 6,
+      "entrada": "2026-12-03",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g3",
+      "nome": "Zoro – Grandista",
+      "editora": "Banpresto",
+      "categoria": "Prize figures",
+      "detalhes": [
+        "One Piece",
+        "Prize figure"
+      ],
+      "preco": 189.9,
+      "quantidade": 2,
+      "entrada": "2026-12-07",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g4",
+      "nome": "Goku Ultra Instinct",
+      "editora": "Bandai",
+      "categoria": "Action figures",
+      "detalhes": [
+        "Dragon Ball Super",
+        "S.H.Figuarts"
+      ],
+      "preco": 489.9,
+      "quantidade": 1,
+      "entrada": "2026-12-01",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g5",
+      "nome": "Vegeta Super Saiyajin",
+      "editora": "Bandai",
+      "categoria": "Action figures",
+      "detalhes": [
+        "Dragon Ball Z",
+        "S.H.Figuarts"
+      ],
+      "preco": 489.9,
+      "quantidade": 0,
+      "entrada": "2026-12-09",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g6",
+      "nome": "Gojo Satoru",
+      "editora": "Good Smile",
+      "categoria": "Nendoroids",
+      "detalhes": [
+        "Jujutsu Kaisen",
+        "Nendoroid"
+      ],
+      "preco": 389.9,
+      "quantidade": 3,
+      "entrada": "2026-12-15",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g7",
+      "nome": "Frieren",
+      "editora": "Good Smile",
+      "categoria": "Nendoroids",
+      "detalhes": [
+        "Frieren",
+        "Nendoroid"
+      ],
+      "preco": 389.9,
+      "quantidade": 1,
+      "entrada": "2026-12-02",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g8",
+      "nome": "Makima",
+      "editora": "Good Smile",
+      "categoria": "Estátuas e escala",
+      "detalhes": [
+        "Chainsaw Man",
+        "Escala 1/7"
+      ],
+      "preco": 1299.9,
+      "quantidade": 0,
+      "entrada": "2026-12-06",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g9",
+      "nome": "Miku Hatsune",
+      "editora": "Good Smile",
+      "categoria": "Action figures",
+      "detalhes": [
+        "Vocaloid",
+        "figma"
+      ],
+      "preco": 549.9,
+      "quantidade": 2,
+      "entrada": "2026-12-12",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g10",
+      "nome": "Homem-Aranha",
+      "editora": "Hasbro",
+      "categoria": "Action figures",
+      "detalhes": [
+        "Marvel",
+        "Marvel Legends"
+      ],
+      "preco": 229.9,
+      "quantidade": 4,
+      "entrada": "2026-12-05",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g11",
+      "nome": "Batman",
+      "editora": "McFarlane",
+      "categoria": "Action figures",
+      "detalhes": [
+        "DC",
+        "Action figure 18 cm"
+      ],
+      "preco": 199.9,
+      "quantidade": 0,
+      "entrada": "2026-12-12",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g12",
+      "nome": "Link",
+      "editora": "Good Smile",
+      "categoria": "Action figures",
+      "detalhes": [
+        "Zelda",
+        "figma"
+      ],
+      "preco": 549.9,
+      "quantidade": 1,
+      "entrada": "2026-12-15",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g13",
+      "nome": "Guts – Cavaleiro Negro",
+      "editora": "Max Factory",
+      "categoria": "Action figures",
+      "detalhes": [
+        "Berserk",
+        "figma"
+      ],
+      "preco": 549.9,
+      "quantidade": 2,
+      "entrada": "2026-12-17",
+      "imagem": "",
+      "url": "#"
+    },
+    {
+      "id": "g14",
+      "nome": "Rem",
+      "editora": "Banpresto",
+      "categoria": "Prize figures",
+      "detalhes": [
+        "Re:Zero",
+        "Prize figure"
+      ],
+      "preco": 189.9,
+      "quantidade": 4,
+      "entrada": "2026-12-05",
+      "imagem": "",
+      "url": "#"
+    }
+  ]
+}

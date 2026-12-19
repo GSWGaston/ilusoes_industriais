@@ -523,7 +523,7 @@
       "nome": "Funko Pops",
       "descricao": "Pops de anime, games e filmes",
       "imagem": "img/outros/funko.webp",
-      "url": "#",
+      "url": "funko.html",
       "inteira": true
     },
     {
@@ -531,7 +531,7 @@
       "nome": "Mangás",
       "descricao": "Volumes avulsos e coleções",
       "imagem": "img/outros/manga.webp",
-      "url": "#",
+      "url": "mangas.html",
       "foco": "50% 0%"
     },
     {
@@ -539,7 +539,7 @@
       "nome": "Figures",
       "descricao": "Action figures e estátuas",
       "imagem": "img/outros/figures.webp",
-      "url": "#",
+      "url": "figures.html",
       "foco": "50% 8%"
     }
   ],
@@ -945,15 +945,15 @@
             },
             {
               "nome": "Funko Pops",
-              "url": "./#outros"
+              "url": "funko.html"
             },
             {
               "nome": "Mangás",
-              "url": "./#outros"
+              "url": "mangas.html"
             },
             {
               "nome": "Action figures",
-              "url": "./#outros"
+              "url": "figures.html"
             }
           ]
         }
