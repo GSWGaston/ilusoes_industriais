@@ -96,9 +96,10 @@ function jogoHTML(j) {
       <h2><a href="${esc(j.url)}">${esc(j.nome)}</a></h2>
       <p class="bg-editora">${esc(j.editora)}</p>
       ${detalhes(j).length ? `<ul class="bg-meta">${detalhes(j).map((d) => `<li>${d}</li>`).join('')}</ul>` : ''}
-      <span class="disp ${tem ? 'disp-ok' : 'disp-sem'}">${tem ? (j.quantidade === 1 ? 'Última unidade' : `Em estoque: ${j.quantidade} un.`) : 'Sem estoque'}</span>
+      ${j.lancamento ? `<p class="bg-lanc">Lançamento: <time datetime="${esc(j.lancamento)}">${data(j.lancamento).toLocaleDateString('pt-BR')}</time></p>` : ''}
+      <span class="disp ${tem ? 'disp-ok' : 'disp-sem'}">${tem ? (j.quantidade === 1 ? `Última ${j.lancamento ? 'reserva' : 'unidade'}` : `${j.lancamento ? 'Reservas' : 'Em estoque'}: ${j.quantidade} un.`) : (j.lancamento ? 'Reservas esgotadas' : 'Sem estoque')}</span>
       <p class="preco">${brl(j.preco)}</p>
-      ${tem ? botaoAdd({ id: j.id, nome: j.nome, preco: j.preco, imagem: j.imagem, max: j.quantidade }, 'Adicionar')
+      ${tem ? botaoAdd({ id: j.id, nome: j.nome, preco: j.preco, imagem: j.imagem, max: j.quantidade }, j.lancamento ? 'Reservar' : 'Adicionar')
         : `<button type="button" class="btn btn-sec btn-add" data-avise="${esc(j.nome)}" aria-label="Avise-me quando chegar: ${esc(j.nome)}">Avise-me</button>`}
     </div>
   </li>`;

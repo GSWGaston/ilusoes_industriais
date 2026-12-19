@@ -691,3 +691,4 @@ body:has(.pagina-carrinho) .mini { display: none !important; }
 .tr-vagas { display: inline-flex; margin: .2rem 0 .5rem; }
 .tr-mes { margin-top: 1.8rem; }
 .tr-mes h2 { font-size: 1.5rem; margin-bottom: .8rem; }
+.bg-lanc { font-size: .85rem; font-weight: 600; color: var(--ouro); margin: .2rem 0; }
