@@ -386,6 +386,7 @@ section[id], [id] { scroll-margin-top: 8.5rem; }
 .aba:hover { background: var(--superficie2); }
 .aba[aria-pressed="true"] { background: var(--vermelho); border-color: var(--vermelho); color: #fff; }
 .aba[aria-pressed="true"] small { color: #fff; }
+.aba[aria-pressed="true"]::before { box-shadow: 0 0 0 2px #fff; }
 
 .filtros-box { margin-top: 1rem; background: var(--superficie); border: 1px solid var(--borda); border-radius: var(--raio); }
 .filtros-box summary { cursor: pointer; padding: .8rem 1rem; font-weight: 700; list-style-position: inside; }

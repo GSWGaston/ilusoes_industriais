@@ -161,7 +161,7 @@ const botaoAdd = (item, rotulo = 'Adicionar ao carrinho', extra = '') =>
 // ---------- Chips de filtro por jogo ----------
 function chips(nome, aoMudar) {
   const box = $(`[data-filtro="${nome}"]`);
-  const opcoes = [{ id: 'todos', nome: 'Todos' }, ...D.jogos.filter((j) => j.id !== 'outros')];
+  const opcoes = [{ id: 'todos', nome: 'Todos' }, ...D.jogos.filter((j) => j.id !== 'outros' && j.home !== false)];
   box.innerHTML = opcoes.map((j) =>
     `<button type="button" class="chip" data-jogo="${j.id}" aria-pressed="${j.id === 'todos'}" ${j.cor ? cor(j) : ''}>${esc(j.nome)}</button>`).join('');
   box.addEventListener('click', (e) => {

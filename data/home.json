@@ -82,6 +82,15 @@
       "imagem": "img/jogos/lorcana.webp"
     },
     {
+      "id": "battlescenes",
+      "nome": "Battle Scenes",
+      "cor": "#E11D48",
+      "corTexto": "#fff",
+      "url": "estoque.html?jogo=battlescenes",
+      "imagem": "",
+      "home": false
+    },
+    {
       "id": "outros",
       "nome": "Outros",
       "cor": "#15803D",

@@ -80,7 +80,7 @@ chips('agenda', renderAgenda);
 
 // ---------- Atalhos por jogo (+ boardgames) ----------
 const bg = D.outros.find((o) => o.id === 'boardgames');
-const atalhos = [...D.jogos.filter((j) => j.id !== 'outros'),
+const atalhos = [...D.jogos.filter((j) => j.id !== 'outros' && j.home !== false),
   ...(bg ? [{ ...jogo.outros, id: 'atalho-boardgames', nome: bg.nome, url: bg.url, imagem: bg.imagem }] : [])];
 $('#jogos-lista').innerHTML = atalhos.map((j) => `
   <li class="jogo" ${cor(j)} id="${esc(j.id)}">
