@@ -29,6 +29,7 @@ node --test
 | `js/lib.js` | Funções puras: status de vagas, loja aberta/fechada, busca, filtros |
 | `js/main.js` | Lê o JSON e monta cada seção, os filtros e o autocomplete da busca |
 | `data/home.json` | **Todos os dados de exemplo.** É o arquivo para trocar pelos dados reais |
+| `img/padrao-tcg.svg` | Padrão de fundo com os ícones dos 4 jogos, adaptado ao tema escuro (opacidade 4,5%). Os ícones originais ficam em `img/icones/` |
 | `fonts/` | Barlow Condensed 700 e 800 (só caracteres latinos), usada nos títulos. Licença SIL Open Font License 1.1 |
 
 ## Dados (`data/home.json`)

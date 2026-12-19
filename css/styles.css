@@ -25,7 +25,8 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: var(--fundo); }
+/* Padrão com os ícones dos jogos, como no site antigo; opacidade baixa para não brigar com o conteúdo. */
+body { margin: 0; background: var(--fundo) url("../img/padrao-tcg.svg") 0 0 / 270px repeat; }
 img { display: block; max-width: 100%; }
 a { color: inherit; }
 h1, h2, h3 { line-height: 1.15; margin: 0; }
