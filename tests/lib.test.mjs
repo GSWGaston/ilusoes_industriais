@@ -15,12 +15,12 @@ test('status de vagas', () => {
 });
 
 test('loja aberta/fechada', () => {
-  // Sábado 19/12/2026: abre 10h, fecha 20h.
-  assert.equal(statusLoja(horarios, data('2026-12-19T15:00')).texto, 'Aberto agora · até 20h');
-  assert.equal(statusLoja(horarios, data('2026-12-19T08:00')).texto, 'Fechado · abre hoje às 10h');
-  // Sábado 21h -> dom e seg fechados -> terça.
-  assert.equal(statusLoja(horarios, data('2026-12-19T21:00')).texto, 'Fechado · abre ter às 13h');
-  assert.equal(statusLoja(horarios, data('2026-12-21T12:00')).texto, 'Fechado · abre amanhã às 13h');
+  // Sábado 19/12/2026: abre 11h, fecha 21h.
+  assert.equal(statusLoja(horarios, data('2026-12-19T15:00')).texto, 'Aberto agora · até 21h');
+  assert.equal(statusLoja(horarios, data('2026-12-19T08:00')).texto, 'Fechado · abre hoje às 11h');
+  // Sábado 22h -> domingo fechado -> segunda.
+  assert.equal(statusLoja(horarios, data('2026-12-19T22:00')).texto, 'Fechado · abre seg às 11h');
+  assert.equal(statusLoja(horarios, data('2026-12-20T12:00')).texto, 'Fechado · abre amanhã às 11h');
 });
 
 test('eventos futuros em ordem', () => {
