@@ -48,16 +48,30 @@ const normal = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLower
 export function buscar(cartas, termo, limite = 6) {
   const t = normal(termo.trim());
   if (t.length < 2) return [];
-  return cartas.filter((c) => normal(`${c.nome} ${c.edicao}`).includes(t)).slice(0, limite);
+  return cartas.filter((c) => normal(`${c.nome} ${c.colecao ?? c.edicao}`).includes(t)).slice(0, limite);
 }
 
-export function filtrarCartas(cartas, { jogo = 'todos', idioma = 'todos', ordem = 'valor' } = {}) {
-  const ordens = {
-    valor: (a, b) => b.preco - a.preco,
-    novas: (a, b) => data(b.entrada) - data(a.entrada),
-    menor: (a, b) => a.preco - b.preco,
-  };
+const ORDENS = {
+  valor: (a, b) => b.preco - a.preco,
+  menor: (a, b) => a.preco - b.preco,
+  novas: (a, b) => data(b.entrada) - data(a.entrada),
+  az: (a, b) => a.nome.localeCompare(b.nome, 'pt-BR'),
+  za: (a, b) => b.nome.localeCompare(a.nome, 'pt-BR'),
+};
+const CAMPOS = ['jogo', 'idioma', 'raridade', 'tipo', 'colecao', 'condicao'];
+
+// Filtros com valor 'todos' (ou vazio) não restringem. `estoque` deixa só quantidade > 0; `busca` procura no nome e na coleção.
+export function filtrarCartas(cartas, f = {}) {
+  const t = normal((f.busca ?? '').trim());
   return cartas
-    .filter((c) => (jogo === 'todos' || c.jogo === jogo) && (idioma === 'todos' || c.idioma === idioma))
-    .sort(ordens[ordem]);
+    .filter((c) => CAMPOS.every((k) => !f[k] || f[k] === 'todos' || c[k] === f[k]))
+    .filter((c) => !f.estoque || c.quantidade > 0)
+    .filter((c) => !t || normal(`${c.nome} ${c.colecao ?? c.edicao}`).includes(t))
+    .sort(ORDENS[f.ordem ?? 'valor']);
+}
+
+// Números de página a mostrar: primeira, última e vizinhas da atual, com '…' nos saltos.
+export function paginas(total, atual) {
+  const ps = [...new Set([1, atual - 1, atual, atual + 1, total])].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
+  return ps.flatMap((n, i) => (i && n - ps[i - 1] > 1 ? ['…', n] : [n]));
 }

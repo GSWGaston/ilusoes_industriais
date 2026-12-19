@@ -53,7 +53,7 @@
       "nome": "Pokémon",
       "cor": "#F2B705",
       "corTexto": "#2B2100",
-      "url": "#pokemon",
+      "url": "estoque.html?jogo=pokemon",
       "imagem": ""
     },
     {
@@ -61,7 +61,7 @@
       "nome": "Magic",
       "cor": "#C2410C",
       "corTexto": "#FFFFFF",
-      "url": "#magic",
+      "url": "estoque.html?jogo=magic",
       "imagem": ""
     },
     {
@@ -69,7 +69,7 @@
       "nome": "Yu-Gi-Oh!",
       "cor": "#7C3AED",
       "corTexto": "#FFFFFF",
-      "url": "#yugioh",
+      "url": "estoque.html?jogo=yugioh",
       "imagem": ""
     },
     {
@@ -77,7 +77,7 @@
       "nome": "Lorcana",
       "cor": "#2563EB",
       "corTexto": "#FFFFFF",
-      "url": "#lorcana",
+      "url": "estoque.html?jogo=lorcana",
       "imagem": ""
     },
     {
@@ -540,31 +540,31 @@
           "links": [
             {
               "nome": "Todos os cards",
-              "url": "#"
+              "url": "estoque.html?jogo=pokemon"
             },
             {
               "nome": "Reinado Delta",
-              "url": "#"
+              "url": "estoque.html?jogo=pokemon&colecao=Reinado+Delta"
             },
             {
               "nome": "Celebração de 30 Anos",
-              "url": "#"
+              "url": "estoque.html?jogo=pokemon&colecao=Celebra%C3%A7%C3%A3o+de+30+Anos"
             },
             {
               "nome": "Gem Pack Volume 6",
-              "url": "#"
+              "url": "estoque.html?jogo=pokemon&colecao=Gem+Pack+Volume+6"
             },
             {
               "nome": "Storm Emeralda",
-              "url": "#"
+              "url": "estoque.html?jogo=pokemon&colecao=Storm+Emeralda"
             },
             {
               "nome": "Escuridão Absoluta",
-              "url": "#"
+              "url": "estoque.html?jogo=pokemon&colecao=Escurid%C3%A3o+Absoluta"
             },
             {
               "nome": "Todas as edições",
-              "url": "#"
+              "url": "estoque.html?jogo=pokemon"
             }
           ]
         },
@@ -612,35 +612,35 @@
           "links": [
             {
               "nome": "Todos os cards",
-              "url": "#"
+              "url": "estoque.html?jogo=magic"
             },
             {
               "nome": "Star Trek",
-              "url": "#"
+              "url": "estoque.html?jogo=magic&colecao=Star+Trek"
             },
             {
               "nome": "Star Trek (Klingon Frame)",
-              "url": "#"
+              "url": "estoque.html?jogo=magic&colecao=Star+Trek+%28Klingon+Frame%29"
             },
             {
               "nome": "Star Trek (Classic Enterprise)",
-              "url": "#"
+              "url": "estoque.html?jogo=magic&colecao=Star+Trek+%28Classic+Enterprise%29"
             },
             {
               "nome": "Star Trek (Station Land)",
-              "url": "#"
+              "url": "estoque.html?jogo=magic&colecao=Star+Trek+%28Station+Land%29"
             },
             {
               "nome": "Star Trek (Scene Cards)",
-              "url": "#"
+              "url": "estoque.html?jogo=magic&colecao=Star+Trek+%28Scene+Cards%29"
             },
             {
               "nome": "Stardates Cards",
-              "url": "#"
+              "url": "estoque.html?jogo=magic&colecao=Stardates+Cards"
             },
             {
               "nome": "Todas as edições",
-              "url": "#"
+              "url": "estoque.html?jogo=magic"
             }
           ]
         },
@@ -684,35 +684,35 @@
           "links": [
             {
               "nome": "Todos os cards",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh"
             },
             {
               "nome": "Vencedores Gloriosos",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh&colecao=Vencedores+Gloriosos"
             },
             {
               "nome": "Maestros Magníficos",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh&colecao=Maestros+Magn%C3%ADficos"
             },
             {
               "nome": "Mais Além dos Corajosos",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh&colecao=Mais+Al%C3%A9m+dos+Corajosos"
             },
             {
               "nome": "Monstros Magníficos",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh&colecao=Monstros+Magn%C3%ADficos"
             },
             {
               "nome": "Legendary Arc-V Decks – Lunalight",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh&colecao=Legendary+Arc-V+Decks+%E2%80%93+Lunalight"
             },
             {
               "nome": "Legendary Arc-V Decks – Odd-Eyes",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh&colecao=Legendary+Arc-V+Decks+%E2%80%93+Odd-Eyes"
             },
             {
               "nome": "Todas as edições",
-              "url": "#"
+              "url": "estoque.html?jogo=yugioh"
             }
           ]
         },
@@ -752,35 +752,35 @@
           "links": [
             {
               "nome": "Todos os cards",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana"
             },
             {
               "nome": "Hyperia City",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana&colecao=Hyperia+City"
             },
             {
               "nome": "Attack of the Vine!",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana&colecao=Attack+of+the+Vine%21"
             },
             {
               "nome": "Wilds Unknown",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana&colecao=Wilds+Unknown"
             },
             {
               "nome": "Winterspell",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana&colecao=Winterspell"
             },
             {
               "nome": "Whispers in the Well",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana&colecao=Whispers+in+the+Well"
             },
             {
               "nome": "Fabled",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana&colecao=Fabled"
             },
             {
               "nome": "Todas as edições",
-              "url": "#"
+              "url": "estoque.html?jogo=lorcana"
             }
           ]
         },
@@ -832,23 +832,23 @@
           "links": [
             {
               "nome": "Todos os cards",
-              "url": "#"
+              "url": "estoque.html?jogo=battlescenes"
             },
             {
               "nome": "Confronto Aracnídeo",
-              "url": "#"
+              "url": "estoque.html?jogo=battlescenes&colecao=Confronto+Aracn%C3%ADdeo"
             },
             {
               "nome": "Forças Estelares",
-              "url": "#"
+              "url": "estoque.html?jogo=battlescenes&colecao=For%C3%A7as+Estelares"
             },
             {
               "nome": "Battle Royal",
-              "url": "#"
+              "url": "estoque.html?jogo=battlescenes&colecao=Battle+Royal"
             },
             {
               "nome": "Todas as edições",
-              "url": "#"
+              "url": "estoque.html?jogo=battlescenes"
             }
           ]
         },
@@ -921,25 +921,30 @@
     },
     {
       "nome": "Boardgames",
-      "url": "#outros"
+      "url": "./#outros"
     },
     {
       "nome": "Funko Pops",
-      "url": "#outros"
+      "url": "./#outros"
+    },
+    {
+      "nome": "Estoque",
+      "url": "estoque.html",
+      "destaque": true
     },
     {
       "nome": "Pré-vendas",
-      "url": "#lancamentos",
+      "url": "./#lancamentos",
       "destaque": true
     },
     {
       "nome": "Torneios",
-      "url": "#agenda",
+      "url": "./#agenda",
       "destaque": true
     },
     {
       "nome": "Venda suas cartas",
-      "url": "#buylist",
+      "url": "./#buylist",
       "destaque": true
     }
   ]

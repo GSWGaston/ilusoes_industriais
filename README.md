@@ -11,7 +11,7 @@ O `fetch` do JSON não funciona abrindo o arquivo direto (`file://`). Suba um se
 python3 -m http.server 8080
 ```
 
-Depois abra http://localhost:8080. Para ver os dados de exemplo como se fosse outra data e hora, use `?hoje=`, por exemplo
+Depois abra http://localhost:8080 (home) ou http://localhost:8080/estoque.html (estoque de cartas). Para ver os dados de exemplo como se fosse outra data e hora, use `?hoje=`, por exemplo
 http://localhost:8080/?hoje=2026-12-19T15:00. Os eventos já passados somem da agenda.
 
 Testes das funções de lógica (vagas, horário da loja, busca, filtros):
@@ -25,9 +25,13 @@ node --test
 | Arquivo | O que tem |
 |---|---|
 | `index.html` | Estrutura da página e textos fixos (hero, buylist, “como funciona”) |
+| `estoque.html` | Página de estoque: abas por jogo, filtros avançados, grade ou lista, paginação |
+| `js/comum.js` | O que as duas páginas compartilham: dados da loja, menu, carrinho, busca do topo |
+| `js/estoque.js` | Monta a página de estoque. O estado dos filtros fica no endereço (`?jogo=magic&colecao=...`) |
+| `data/estoque.json` | Cartas de exemplo do estoque (135, geradas). Campos: `jogo`, `nome`, `colecao`, `numero`, `raridade`, `tipo` (tipo do Pokémon, cor do Magic, tipo do Yu-Gi-Oh!, tinta do Lorcana), `condicao`, `idioma`, `foil`, `quantidade` (0 = sem estoque), `preco`, `entrada` |
 | `css/styles.css` | Estilo. Mobile primeiro, com quebras em 640px e 960px |
 | `js/lib.js` | Funções puras: status de vagas, loja aberta/fechada, busca, filtros |
-| `js/main.js` | Lê o JSON e monta cada seção, os filtros e o autocomplete da busca |
+| `js/main.js` | Monta as seções da home |
 | `data/home.json` | **Todos os dados de exemplo.** É o arquivo para trocar pelos dados reais |
 | `img/padrao-tcg.svg` | Padrão de fundo com os ícones dos 4 jogos, adaptado ao tema escuro (opacidade 4,5%). Os ícones originais ficam em `img/icones/` |
 | `fonts/` | Barlow Condensed 700 e 800 (só caracteres latinos), usada nos títulos. Licença SIL Open Font License 1.1 |

@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, data } from '../js/lib.js';
+import { statusVagas, statusLoja, futuros, buscar, filtrarCartas, paginas, data } from '../js/lib.js';
 
 const dados = JSON.parse(readFileSync(new URL('../data/home.json', import.meta.url)));
 const { horarios } = dados.loja;
@@ -38,4 +38,22 @@ test('filtro e ordem das cartas', () => {
   const r = filtrarCartas(dados.cartas, { jogo: 'magic', ordem: 'valor' });
   assert.deepEqual(r.map((c) => c.id), ['c5', 'c4', 'c6']);
   assert.ok(filtrarCartas(dados.cartas, { idioma: 'JP' }).every((c) => c.idioma === 'JP'));
+});
+
+test('filtros avançados do estoque', () => {
+  const { cartas } = JSON.parse(readFileSync(new URL('../data/estoque.json', import.meta.url)));
+  const f = { jogo: 'pokemon', condicao: 'NM', idioma: 'PT', estoque: true, ordem: 'az' };
+  const r = filtrarCartas(cartas, f);
+  assert.ok(r.length > 0);
+  assert.ok(r.every((c) => c.jogo === 'pokemon' && c.condicao === 'NM' && c.idioma === 'PT' && c.quantidade > 0));
+  assert.ok(r.every((c, i) => !i || r[i - 1].nome.localeCompare(c.nome, 'pt-BR') <= 0));
+  assert.ok(filtrarCartas(cartas, { busca: 'CHARIZARD' }).every((c) => c.nome.startsWith('Charizard')));
+  assert.equal(filtrarCartas(cartas, { jogo: 'todos' }).length, cartas.length);
+});
+
+test('paginação', () => {
+  assert.deepEqual(paginas(1, 1), [1]);
+  assert.deepEqual(paginas(5, 1), [1, 2, '…', 5]);
+  assert.deepEqual(paginas(218, 50), [1, '…', 49, 50, 51, '…', 218]);
+  assert.deepEqual(paginas(3, 2), [1, 2, 3]);
 });

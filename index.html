@@ -30,10 +30,10 @@
         <img src="img/logo.png" alt="" width="200" height="85">
       </a>
 
-      <form class="busca" role="search" action="#" autocomplete="off">
+      <form class="busca" role="search" action="estoque.html" autocomplete="off">
         <label class="sr" for="busca">Buscar cartas e produtos</label>
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg>
-        <input id="busca" type="search" placeholder="Buscar carta, edição ou produto"
+        <input id="busca" name="busca" type="search" placeholder="Buscar carta, edição ou produto"
                role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="busca-lista">
         <ul id="busca-lista" class="busca-lista" role="listbox" aria-label="Sugestões" hidden></ul>
       </form>
@@ -73,7 +73,7 @@
           <li><a href="#agenda">
             <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/></svg>
             <span><strong>Jogar na loja</strong><small>Torneios e mesas livres</small></span></a></li>
-          <li><a href="#cartas">
+          <li><a href="estoque.html">
             <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="7" y="3" width="12" height="17" rx="2"/><path d="M4 7v12a2 2 0 0 0 2 2h9"/></svg>
             <span><strong>Comprar cartas avulsas</strong><small>Com edição, condição e idioma</small></span></a></li>
           <li><a href="#buylist">
@@ -126,7 +126,7 @@
       <div class="container">
         <div class="secao-topo">
           <h2 id="cartas-titulo">Cartas em destaque</h2>
-          <a class="link-seta" href="#">Ir ao catálogo</a>
+          <a class="link-seta" href="estoque.html">Ir ao estoque</a>
         </div>
         <div class="filtros">
           <div class="chips" role="group" aria-label="Filtrar cartas por jogo" data-filtro="cartas"></div>
